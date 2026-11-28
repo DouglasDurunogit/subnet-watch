@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-11-28T17:49:50Z, block 9607010
+# ALARMS - generated 2026-11-28T23:37:35Z, block 9608749
 
-window: first_seen in [2026-11-28T16:35:23Z, 2026-11-28T17:50:23Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-11-28T22:22:57Z, 2026-11-28T23:37:57Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,34 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn71:burn_drop:0.959` | 71 | BURN_DROP | P0 | 2026-11-28T17:50:23Z | sn71 burn fell 0.999 -> 0.959 - miners can earn again |
-| `sn91:burn_drop:0.950` | 91 | BURN_DROP | P0 | 2026-11-28T17:50:23Z | sn91 burn fell 1.000 -> 0.950 - miners can earn again |
-| `sn25:release:v2026.11.28-1110821730` | 25 | RELEASE | P1 | 2026-11-28T17:50:23Z | sn25 released v2026.11.28-1110821730 |
-| `sn91:scoring_commit:2026-11-28T16:13:48Z` | 91 | SCORING_COMMIT | P1 | 2026-11-28T17:50:23Z | sn91 commit touches scoring: fix(marketcast): the MarketCast pod runs the validator's shipped rele… |
-| `sn120:scoring_commit:2026-11-28T13:30:30Z` | 120 | SCORING_COMMIT | P1 | 2026-11-28T17:50:23Z | sn120 commit touches scoring: Model merge_after_confirm in miner-facing Params |
-| `sn129:scoring_commit:2026-11-28T13:53:13Z` | 129 | SCORING_COMMIT | P1 | 2026-11-28T17:50:23Z | sn129 commit touches scoring: Pin validator build 84 and give the one time move to 0.11.0 (#248) |
+| `sn2:burn_drop:0.268` | 2 | BURN_DROP | P0 | 2026-11-28T23:37:57Z | sn2 burn fell 1.000 -> 0.268 - miners can earn again |
+| `sn15:scoring_commit:2026-11-28T22:11:46Z` | 15 | SCORING_COMMIT | P1 | 2026-11-28T23:37:57Z | sn15 commit touches scoring: refactor: split validator main.py into cohesive modules and tighten s… |
+| `sn25:release:v2026.11.28-1111074470` | 25 | RELEASE | P1 | 2026-11-28T23:37:57Z | sn25 released v2026.11.28-1111074470 |
+| `sn82:scoring_commit:2026-11-28T18:51:11Z` | 82 | SCORING_COMMIT | P1 | 2026-11-28T23:37:57Z | sn82 commit touches scoring: Release faster miner reporting, proxy attribution, and daily assignmen |
+| `sn91:scoring_commit:2026-11-28T22:42:54Z` | 91 | SCORING_COMMIT | P1 | 2026-11-28T23:37:57Z | sn91 commit touches scoring: feat(eval): scoring pad mask — short histories masked, not edge-padde… |
+| `sn93:scoring_commit:2026-11-28T21:13:06Z` | 93 | SCORING_COMMIT | P1 | 2026-11-28T23:37:57Z | sn93 commit touches scoring: feat(validator)!: score briefs as separate requirements with complian… |
 
 ### detail
 
-- **`sn71:burn_drop:0.959`** - sn71 burn fell 0.999 -> 0.959 - miners can earn again
+- **`sn2:burn_drop:0.268`** - sn2 burn fell 1.000 -> 0.268 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn91:burn_drop:0.950`** - sn91 burn fell 1.000 -> 0.950 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn25:release:v2026.11.28-1110821730`** - sn25 released v2026.11.28-1110821730
-  - published 2026-11-28T16:21:21Z (was v2026.11.27-1110314090)
-- **`sn91:scoring_commit:2026-11-28T16:13:48Z`** - sn91 commit touches scoring: fix(marketcast): the MarketCast pod runs the validator's shipped rele…
+- **`sn15:scoring_commit:2026-11-28T22:11:46Z`** - sn15 commit touches scoring: refactor: split validator main.py into cohesive modules and tighten s…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-11-28T13:30:30Z`** - sn120 commit touches scoring: Model merge_after_confirm in miner-facing Params
+- **`sn25:release:v2026.11.28-1111074470`** - sn25 released v2026.11.28-1111074470
+  - published 2026-11-28T23:22:39Z (was v2026.11.28-1110821730)
+- **`sn82:scoring_commit:2026-11-28T18:51:11Z`** - sn82 commit touches scoring: Release faster miner reporting, proxy attribution, and daily assignmen
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn129:scoring_commit:2026-11-28T13:53:13Z`** - sn129 commit touches scoring: Pin validator build 84 and give the one time move to 0.11.0 (#248)
+- **`sn91:scoring_commit:2026-11-28T22:42:54Z`** - sn91 commit touches scoring: feat(eval): scoring pad mask — short histories masked, not edge-padde…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn93:scoring_commit:2026-11-28T21:13:06Z`** - sn93 commit touches scoring: feat(validator)!: score briefs as separate requirements with complian…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn57:burn_drop:0.000` | 57 | BURN_DROP | 2026-11-21T21:47:24Z | sn57 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn122:burn_drop:0.115` | 122 | BURN_DROP | 2026-11-21T21:47:24Z | sn122 burn fell 1.000 -> 0.115 - miners can earn again |
 | `sn37:burn_drop:0.738` | 37 | BURN_DROP | 2026-11-22T22:26:39Z | sn37 burn fell 0.997 -> 0.738 - miners can earn again |
 | `sn2:burn_drop:0.881` | 2 | BURN_DROP | 2026-11-24T10:13:41Z | sn2 burn fell 1.000 -> 0.881 - miners can earn again |
 | `sn40:burn_drop:0.000` | 40 | BURN_DROP | 2026-11-25T23:12:10Z | sn40 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -48,10 +46,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn35:burn_drop:0.700` | 35 | BURN_DROP | 2026-11-28T09:29:51Z | sn35 burn fell 1.000 -> 0.700 - miners can earn again |
 | `sn76:burn_drop:0.950` | 76 | BURN_DROP | 2026-11-28T09:29:51Z | sn76 burn fell 0.999 -> 0.950 - miners can earn again |
 | `sn130:new_subnet:b9604508` | 130 | NEW_SUBNET | 2026-11-28T09:29:51Z | NEW SUBNET sn130 "sha" first seen |
-| `sn92:scoring_commit:2026-11-21T15:13:22Z` | 92 | SCORING_COMMIT | 2026-11-21T21:47:24Z | sn92 commit touches scoring: Add verified public development roster to the REAX yardstick |
-| `sn111:scoring_commit:2026-11-21T20:43:24Z` | 111 | SCORING_COMMIT | 2026-11-21T21:47:24Z | sn111 commit touches scoring: Complete scientific result worker delivery and source-task scoring |
-| `sn116:scoring_commit:2026-11-21T17:00:53Z` | 116 | SCORING_COMMIT | 2026-11-21T21:47:24Z | sn116 commit touches scoring: DATA: the door holds verified inference snapshots' predictions.json c… |
-| `sn117:release:everycli v1.2.6` | 117 | RELEASE | 2026-11-21T21:47:24Z | sn117 released everycli v1.2.6 |
+| `sn71:burn_drop:0.959` | 71 | BURN_DROP | 2026-11-28T17:50:23Z | sn71 burn fell 0.999 -> 0.959 - miners can earn again |
+| `sn91:burn_drop:0.950` | 91 | BURN_DROP | 2026-11-28T17:50:23Z | sn91 burn fell 1.000 -> 0.950 - miners can earn again |
 | `sn91:scoring_commit:2026-11-22T01:37:02Z` | 91 | SCORING_COMMIT | 2026-11-22T01:42:02Z | sn91 commit touches scoring: tests(laned): W5d scorer acceptance tests (tests only) (#539) |
 | `sn25:release:v2026.11.22-1105365180` | 25 | RELEASE | 2026-11-22T08:53:59Z | sn25 released v2026.11.22-1105365180 |
 | `sn53:scoring_commit:2026-11-22T02:53:53Z` | 53 | SCORING_COMMIT | 2026-11-22T08:53:59Z | sn53 commit touches scoring: docs(im): one-pager matches today — no per-response proof verified (T… |
@@ -201,6 +197,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:scoring_commit:2026-11-28T05:25:21Z` | 91 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn91 commit touches scoring: feat(lanes): miner-visible queue reasons and settled verdicts (WB27) … |
 | `sn111:release:v2.1.0` | 111 | RELEASE | 2026-11-28T09:29:51Z | sn111 released v2.1.0 |
 | `sn117:release:everycli v1.3.5` | 117 | RELEASE | 2026-11-28T09:29:51Z | sn117 released everycli v1.3.5 |
+| `sn25:release:v2026.11.28-1110821730` | 25 | RELEASE | 2026-11-28T17:50:23Z | sn25 released v2026.11.28-1110821730 |
+| `sn91:scoring_commit:2026-11-28T16:13:48Z` | 91 | SCORING_COMMIT | 2026-11-28T17:50:23Z | sn91 commit touches scoring: fix(marketcast): the MarketCast pod runs the validator's shipped rele… |
+| `sn120:scoring_commit:2026-11-28T13:30:30Z` | 120 | SCORING_COMMIT | 2026-11-28T17:50:23Z | sn120 commit touches scoring: Model merge_after_confirm in miner-facing Params |
+| `sn129:scoring_commit:2026-11-28T13:53:13Z` | 129 | SCORING_COMMIT | 2026-11-28T17:50:23Z | sn129 commit touches scoring: Pin validator build 84 and give the one time move to 0.11.0 (#248) |
 | `sn99:readme_task_diff:99418d103a242136` | 99 | README_TASK_DIFF | 2026-11-22T17:04:41Z | sn99 README task/scoring sections changed |
 | `sn21:readme_task_diff:b07e6d388638dba8` | 21 | README_TASK_DIFF | 2026-11-23T03:01:39Z | sn21 README task/scoring sections changed |
 | `sn39:readme_task_diff:5cdeac4cf1a1b4ef` | 39 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn39 README task/scoring sections changed |

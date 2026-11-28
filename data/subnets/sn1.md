@@ -1,25 +1,25 @@
 # sn1 - Apex (α)
 
-snapshot_utc: 2026-11-28T17:49:50Z  |  block: 9607010  |  row_status: ok
+snapshot_utc: 2026-11-28T23:37:35Z  |  block: 9608749  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.56005415529944**
-- registration cost: 0.000631274 TAO (0.11403333536 USD), open=True
+- miner_burn: **0.5573377120308578**
+- registration cost: 0.0005 TAO (0.090825 USD), open=True
 - tempo: 99.0  |  max_uids: 256  |  active: 13  |  free: 0
-- subnet age: 1126.3 days  |  registered at block 1497824
+- subnet age: 1126.5 days  |  registered at block 1497824
 - weights_version: 21706  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 515.3725813914682** (uid 129) <- the only figure quotable as achievable
-- median_miner_usd_day: 499.50649978671794
-- top_miner_usd_day: 1615.3475537840357 (uid 248, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 564.5997912639284** (uid 205) <- the only figure quotable as achievable
+- median_miner_usd_day: 511.64787649122707
+- top_miner_usd_day: 1611.7239058940986 (uid 248, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 4  |  gini: 0.3526353135061726  |  top1_share: 0.5600689728838906  |  top10_share: 1.0
-- owner_incentive_share: 0.5600689728838906 (independent check on miner_burn; disagreement 0.0)
+- earners: 4  |  gini: 0.360568559831538  |  top1_share: 0.5573442793053988  |  top10_share: 1.0
+- owner_incentive_share: 0.5573442793053988 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
@@ -36,13 +36,13 @@ snapshot_utc: 2026-11-28T17:49:50Z  |  block: 9607010  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 475.4212 USD/day  |  payback on registration: 0.0 days
+- net margin: 402.467 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 56.6 (rank 16), confidence 0.85 - hardware requirement unknown
-- components: income 24.36 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 39.6 (rank 40), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
+- components: income 23.7 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: RELEASE 24d ago
 
 ## On-chain description

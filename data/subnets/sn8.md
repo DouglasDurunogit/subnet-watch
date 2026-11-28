@@ -1,24 +1,24 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-11-28T17:49:50Z  |  block: 9607010  |  row_status: ok
+snapshot_utc: 2026-11-28T23:37:35Z  |  block: 9608749  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.09032 USD), open=True
+- registration cost: 0.0005 TAO (0.090825 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 35  |  free: 0
-- subnet age: 1129.1 days  |  registered at block 1477264
+- subnet age: 1129.4 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.531116402101254** (uid 87) <- the only figure quotable as achievable
-- median_miner_usd_day: 1.1483373015759406
-- top_miner_usd_day: 20800.981880746593 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.547669275770117** (uid 87) <- the only figure quotable as achievable
+- median_miner_usd_day: 1.1607519568275875
+- top_miner_usd_day: 21023.92635938021 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 21  |  gini: 0.9356885698717992  |  top1_share: 0.8301685024213631  |  top10_share: 0.9997097419758934
+- earners: 21  |  gini: 0.935681295234603  |  top1_share: 0.8300921187308086  |  top10_share: 0.9997097419758932
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,7 +36,7 @@ snapshot_utc: 2026-11-28T17:49:50Z  |  block: 9607010  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.0708 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.0584 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 

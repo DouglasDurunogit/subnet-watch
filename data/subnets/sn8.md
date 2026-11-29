@@ -1,24 +1,24 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-11-29T03:58:30Z  |  block: 9610053  |  row_status: ok
+snapshot_utc: 2026-11-29T13:14:42Z  |  block: 9612834  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.09052500000000001 USD), open=True
+- registration cost: 0.0005 TAO (0.08996 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 34  |  free: 0
-- subnet age: 1129.6 days  |  registered at block 1477264
+- subnet age: 1129.9 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.539701136701762** (uid 87) <- the only figure quotable as achievable
-- median_miner_usd_day: 1.1547758525263214
-- top_miner_usd_day: 20914.145465104208 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.5207201204564662** (uid 87) <- the only figure quotable as achievable
+- median_miner_usd_day: 1.1405400903423497
+- top_miner_usd_day: 20656.321576190297 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 20  |  gini: 0.9324882751035  |  top1_share: 0.830031011778365  |  top10_share: 0.9997250187140042
+- earners: 20  |  gini: 0.9324882751034997  |  top1_share: 0.830031011778365  |  top10_share: 0.9997250187140042
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,7 +36,7 @@ snapshot_utc: 2026-11-29T03:58:30Z  |  block: 9610053  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.0644 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.0786 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 

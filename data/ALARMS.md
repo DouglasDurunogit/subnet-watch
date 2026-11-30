@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-11-30T02:52:26Z, block 9616923
+# ALARMS - generated 2026-11-30T13:24:07Z, block 9620081
 
-window: first_seen in [2026-11-30T01:37:47Z, 2026-11-30T02:52:47Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-11-30T12:09:34Z, 2026-11-30T13:24:34Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,24 +9,51 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn11:release:v1.0.1` | 11 | RELEASE | P1 | 2026-11-30T02:52:47Z | sn11 released v1.0.1 |
-| `sn11:scoring_commit:2026-11-30T01:50:56Z` | 11 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no… |
-| `sn39:scoring_commit:2026-11-30T02:12:53Z` | 39 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30 |
-| `sn71:scoring_commit:2026-11-30T02:22:19Z` | 71 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations |
-| `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | P2 | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
+| `sn131:new_subnet:b9620081` | 131 | NEW_SUBNET | P0 | 2026-11-30T13:24:34Z | NEW SUBNET sn131 "ssa" first seen |
+| `sn14:scoring_commit:2026-11-30T12:26:30Z` | 14 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn14 commit touches scoring: docs: verify the eval-cost wallet before paying |
+| `sn27:scoring_commit:2026-11-30T06:20:17Z` | 27 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn27 commit touches scoring: Merge pull request #3 from Komms-protocol/task/release-key |
+| `sn32:scoring_commit:2026-11-30T04:09:20Z` | 32 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@72e… |
+| `sn35:scoring_commit:2026-11-30T09:32:41Z` | 35 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn35 commit touches scoring: The changelog and the guides: a reward on hold, a change of hotkey, r… |
+| `sn51:release:executor-v1.204` | 51 | RELEASE | P1 | 2026-11-30T13:24:34Z | sn51 released executor-v1.204 |
+| `sn51:scoring_commit:2026-11-30T10:43:10Z` | 51 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn51 commit touches scoring: DAH-7229 - [P4] Validation: an unproven node stays held whatever stop… |
+| `sn70:release:validator-v0.10.0` | 70 | RELEASE | P1 | 2026-11-30T13:24:34Z | sn70 released validator-v0.10.0 |
+| `sn71:scoring_commit:2026-11-30T08:56:25Z` | 71 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn71 commit touches scoring: Merge pull request #1486 from leadpoet/perf/share-verified-refill-poll |
+| `sn81:scoring_commit:2026-11-30T10:29:15Z` | 81 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn81 commit touches scoring: Merge pull request #614 from reliquadotai/fix/miner-emission-split |
+| `sn91:scoring_commit:2026-11-30T10:18:52Z` | 91 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn91 commit touches scoring: feat(bench): joint multivariate scoring for GIFT-Eval/BOOM/TIME/FEV (… |
+| `sn116:release:archive/pre-overhaul-2026-11-30` | 116 | RELEASE | P1 | 2026-11-30T13:24:34Z | sn116 released archive/pre-overhaul-2026-11-30 |
+| `sn127:release:Release acb7f22` | 127 | RELEASE | P1 | 2026-11-30T13:24:34Z | sn127 released Release acb7f22 |
+| `sn129:scoring_commit:2026-11-30T05:59:28Z` | 129 | SCORING_COMMIT | P1 | 2026-11-30T13:24:34Z | sn129 commit touches scoring: Pin validator build 85 (#249) |
 
 ### detail
 
-- **`sn11:release:v1.0.1`** - sn11 released v1.0.1
-  - published 2026-11-30T01:51:07Z (was v0.7.8)
-- **`sn11:scoring_commit:2026-11-30T01:50:56Z`** - sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no…
+- **`sn131:new_subnet:b9620081`** - NEW SUBNET sn131 "ssa" first seen
+  - burn=0.0 reg=0.999999999 TAO repo=NONE
+- **`sn14:scoring_commit:2026-11-30T12:26:30Z`** - sn14 commit touches scoring: docs: verify the eval-cost wallet before paying
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn39:scoring_commit:2026-11-30T02:12:53Z`** - sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30
+- **`sn27:scoring_commit:2026-11-30T06:20:17Z`** - sn27 commit touches scoring: Merge pull request #3 from Komms-protocol/task/release-key
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-11-30T02:22:19Z`** - sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations
+- **`sn32:scoring_commit:2026-11-30T04:09:20Z`** - sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@72e…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn39:readme_task_diff:be53f5c900ae8b04`** - sn39 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn35:scoring_commit:2026-11-30T09:32:41Z`** - sn35 commit touches scoring: The changelog and the guides: a reward on hold, a change of hotkey, r…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn51:release:executor-v1.204`** - sn51 released executor-v1.204
+  - published 2026-11-30T09:30:21Z (was executor-v1.202)
+- **`sn51:scoring_commit:2026-11-30T10:43:10Z`** - sn51 commit touches scoring: DAH-7229 - [P4] Validation: an unproven node stays held whatever stop…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn70:release:validator-v0.10.0`** - sn70 released validator-v0.10.0
+  - published 2026-11-30T03:25:07Z (was validator-v0.9.0)
+- **`sn71:scoring_commit:2026-11-30T08:56:25Z`** - sn71 commit touches scoring: Merge pull request #1486 from leadpoet/perf/share-verified-refill-poll
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn81:scoring_commit:2026-11-30T10:29:15Z`** - sn81 commit touches scoring: Merge pull request #614 from reliquadotai/fix/miner-emission-split
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn91:scoring_commit:2026-11-30T10:18:52Z`** - sn91 commit touches scoring: feat(bench): joint multivariate scoring for GIFT-Eval/BOOM/TIME/FEV (…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:release:archive/pre-overhaul-2026-11-30`** - sn116 released archive/pre-overhaul-2026-11-30
+  - published 2026-11-30T03:49:25Z (was worker-images-v5 (DEVELOPMENT))
+- **`sn127:release:Release acb7f22`** - sn127 released Release acb7f22
+  - published 2026-11-30T03:48:27Z (was Release d92abe3)
+- **`sn129:scoring_commit:2026-11-30T05:59:28Z`** - sn129 commit touches scoring: Pin validator build 85 (#249)
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -47,22 +74,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn2:burn_drop:0.268` | 2 | BURN_DROP | 2026-11-28T23:37:57Z | sn2 burn fell 1.000 -> 0.268 - miners can earn again |
 | `sn91:burn_drop:0.959` | 91 | BURN_DROP | 2026-11-29T03:58:57Z | sn91 burn fell 1.000 -> 0.959 - miners can earn again |
 | `sn107:mechanism_added:1to2` | 107 | MECHANISM_ADDED | 2026-11-29T13:15:07Z | sn107 now runs 2 incentive mechanisms (was 1) |
-| `sn21:scoring_commit:2026-11-22T09:08:18Z` | 21 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn21 commit touches scoring: docs(scoring): the exact calculation written down (periods, measured … |
-| `sn70:release:Miner image image-v2026.11.22b (v0.7.0, ` | 70 | RELEASE | 2026-11-23T03:01:39Z | sn70 released Miner image image-v2026.11.22b (v0.7.0, protocol v4) |
-| `sn70:scoring_commit:2026-11-22T21:38:33Z` | 70 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn70 commit touches scoring: docs: the validator guide's v4 READY line in the order the validator … |
-| `sn71:scoring_commit:2026-11-22T22:55:58Z` | 71 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn71 commit touches scoring: Preserve a normal execution attempt after verified zero-cost installe… |
-| `sn91:scoring_commit:2026-11-23T02:43:11Z` | 91 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn91 commit touches scoring: fix(laned): W0c list WB16 as a verification WP (D40 option (a) is tod… |
-| `sn111:scoring_commit:2026-11-22T23:52:08Z` | 111 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn111 commit touches scoring: Verify arbiter-confirmed source corrections after unresolved independ… |
-| `sn12:release:miner-testing-2026-11-23-45138900060-7-1` | 12 | RELEASE | 2026-11-23T12:19:17Z | sn12 released miner-testing-2026-11-23-45138900060-7-1: feat: preserve commitment envelopes written by others (#878) |
-| `sn42:release:v0.6.26` | 42 | RELEASE | 2026-11-23T12:19:17Z | sn42 released v0.6.26 |
-| `sn42:scoring_commit:2026-11-23T07:20:49Z` | 42 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn42 commit touches scoring: release 0.6.26: the miner stats answer reads the votes once |
-| `sn51:release:watchtower-v1.2.4` | 51 | RELEASE | 2026-11-23T12:19:17Z | sn51 released watchtower-v1.2.4 |
-| `sn51:scoring_commit:2026-11-23T11:36:21Z` | 51 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn51 commit touches scoring: DAH-6582 - Executor and validator: update a bundled binary (#2377) |
-| `sn56:scoring_commit:2026-11-23T11:33:11Z` | 56 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn56 commit touches scoring: Build and publish the quant evaluator image in CI (#1450) |
-| `sn71:scoring_commit:2026-11-23T11:53:12Z` | 71 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn71 commit touches scoring: Set the verified AWS region for the pilot worker |
-| `sn91:scoring_commit:2026-11-23T10:27:12Z` | 91 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn91 commit touches scoring: feat(laned): W7d satellite verifies the rev6.6 armed context set (#750 |
-| `sn94:scoring_commit:2026-11-23T09:00:13Z` | 94 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn94 commit touches scoring: Count a fresh pass from the challenge, not the verdict (AB#947) (#691) |
-| `sn99:scoring_commit:2026-11-23T09:28:54Z` | 99 | SCORING_COMMIT | 2026-11-23T12:19:17Z | sn99 commit touches scoring: A champion is evaluated on benchmarks added after it, rebuilt as admi… |
 | `sn12:release:validator-staging-2026-11-23-45269217986` | 12 | RELEASE | 2026-11-24T00:11:22Z | sn12 released validator-staging-2026-11-23-45269217986-635-1: feat: executor download cache (#879) |
 | `sn18:release:Release 2.1.5` | 18 | RELEASE | 2026-11-24T00:11:22Z | sn18 released Release 2.1.5 |
 | `sn28:release:v0.6.0` | 28 | RELEASE | 2026-11-24T00:11:22Z | sn28 released v0.6.0 |
@@ -214,7 +225,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn81:scoring_commit:2026-11-29T15:10:25Z` | 81 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn81 commit touches scoring: build(sandbox): pin reliquary-sandbox ab63f37, Harbor tasks of custom… |
 | `sn90:scoring_commit:2026-11-29T14:11:27Z` | 90 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn90 commit touches scoring: docs(attestation): record verified Intel-PCK adapter (#22) |
 | `sn120:release:v2-live-cac896e4` | 120 | RELEASE | 2026-11-29T21:24:59Z | sn120 released v2-live-cac896e4 |
-| `sn21:readme_task_diff:b07e6d388638dba8` | 21 | README_TASK_DIFF | 2026-11-23T03:01:39Z | sn21 README task/scoring sections changed |
+| `sn11:release:v1.0.1` | 11 | RELEASE | 2026-11-30T02:52:47Z | sn11 released v1.0.1 |
+| `sn11:scoring_commit:2026-11-30T01:50:56Z` | 11 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no… |
+| `sn39:scoring_commit:2026-11-30T02:12:53Z` | 39 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30 |
+| `sn71:scoring_commit:2026-11-30T02:22:19Z` | 71 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations |
 | `sn39:readme_task_diff:5cdeac4cf1a1b4ef` | 39 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn39 README task/scoring sections changed |
 | `sn82:readme_task_diff:123c16fec7afb63e` | 82 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn82 README task/scoring sections changed |
 | `sn91:readme_task_diff:fd8a0ae169ba905a` | 91 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn91 README task/scoring sections changed |
@@ -228,6 +242,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn37:readme_task_diff:f65f6f7a75609304` | 37 | README_TASK_DIFF | 2026-11-28T09:29:51Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
+| `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

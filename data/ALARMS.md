@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-11-29T21:24:34Z, block 9615284
+# ALARMS - generated 2026-11-30T02:52:26Z, block 9616923
 
-window: first_seen in [2026-11-29T20:09:59Z, 2026-11-29T21:24:59Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-11-30T01:37:47Z, 2026-11-30T02:52:47Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,45 +9,29 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn27:scoring_commit:2026-11-29T16:37:24Z` | 27 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn27 commit touches scoring: Merge pull request #2 from Komms-protocol/task/light-validator |
-| `sn42:release:v0.6.30` | 42 | RELEASE | P1 | 2026-11-29T21:24:59Z | sn42 released v0.6.30 |
-| `sn51:scoring_commit:2026-11-29T13:35:39Z` | 51 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn51 commit touches scoring: DAH-7077 - [P2] Validator: never wipe a volume a backup or restore is… |
-| `sn70:release:validator-v0.9.0` | 70 | RELEASE | P1 | 2026-11-29T21:24:59Z | sn70 released validator-v0.9.0 |
-| `sn70:scoring_commit:2026-11-27T18:20:40Z` | 70 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn70 commit touches scoring: walk: miner guide as a new miner follows it; status shows provider ch… |
-| `sn71:scoring_commit:2026-11-29T18:55:09Z` | 71 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn71 commit touches scoring: Merge pull request #1445 from leadpoet/fix/verify-exposed-node-reason… |
-| `sn81:scoring_commit:2026-11-29T15:10:25Z` | 81 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn81 commit touches scoring: build(sandbox): pin reliquary-sandbox ab63f37, Harbor tasks of custom… |
-| `sn90:scoring_commit:2026-11-29T14:11:27Z` | 90 | SCORING_COMMIT | P1 | 2026-11-29T21:24:59Z | sn90 commit touches scoring: docs(attestation): record verified Intel-PCK adapter (#22) |
-| `sn120:release:v2-live-cac896e4` | 120 | RELEASE | P1 | 2026-11-29T21:24:59Z | sn120 released v2-live-cac896e4 |
-| `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | P2 | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
+| `sn11:release:v1.0.1` | 11 | RELEASE | P1 | 2026-11-30T02:52:47Z | sn11 released v1.0.1 |
+| `sn11:scoring_commit:2026-11-30T01:50:56Z` | 11 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no… |
+| `sn39:scoring_commit:2026-11-30T02:12:53Z` | 39 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30 |
+| `sn71:scoring_commit:2026-11-30T02:22:19Z` | 71 | SCORING_COMMIT | P1 | 2026-11-30T02:52:47Z | sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations |
+| `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | P2 | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
 
 ### detail
 
-- **`sn27:scoring_commit:2026-11-29T16:37:24Z`** - sn27 commit touches scoring: Merge pull request #2 from Komms-protocol/task/light-validator
+- **`sn11:release:v1.0.1`** - sn11 released v1.0.1
+  - published 2026-11-30T01:51:07Z (was v0.7.8)
+- **`sn11:scoring_commit:2026-11-30T01:50:56Z`** - sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.30`** - sn42 released v0.6.30
-  - published 2026-11-29T17:45:51Z (was v0.6.29)
-- **`sn51:scoring_commit:2026-11-29T13:35:39Z`** - sn51 commit touches scoring: DAH-7077 - [P2] Validator: never wipe a volume a backup or restore is…
+- **`sn39:scoring_commit:2026-11-30T02:12:53Z`** - sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:validator-v0.9.0`** - sn70 released validator-v0.9.0
-  - published 2026-11-29T17:23:27Z (was image-v2026.11.24 (SUPERSEDED by image-v2026.11.24b, do not use))
-- **`sn70:scoring_commit:2026-11-27T18:20:40Z`** - sn70 commit touches scoring: walk: miner guide as a new miner follows it; status shows provider ch…
+- **`sn71:scoring_commit:2026-11-30T02:22:19Z`** - sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-11-29T18:55:09Z`** - sn71 commit touches scoring: Merge pull request #1445 from leadpoet/fix/verify-exposed-node-reason…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-11-29T15:10:25Z`** - sn81 commit touches scoring: build(sandbox): pin reliquary-sandbox ab63f37, Harbor tasks of custom…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn90:scoring_commit:2026-11-29T14:11:27Z`** - sn90 commit touches scoring: docs(attestation): record verified Intel-PCK adapter (#22)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:release:v2-live-cac896e4`** - sn120 released v2-live-cac896e4
-  - published 2026-11-29T17:42:52Z (was SN120 math prior v1 (811,609 problems))
-- **`sn42:readme_task_diff:bbc018b89979dd8f`** - sn42 README task/scoring sections changed
+- **`sn39:readme_task_diff:be53f5c900ae8b04`** - sn39 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn37:burn_drop:0.738` | 37 | BURN_DROP | 2026-11-22T22:26:39Z | sn37 burn fell 0.997 -> 0.738 - miners can earn again |
 | `sn2:burn_drop:0.881` | 2 | BURN_DROP | 2026-11-24T10:13:41Z | sn2 burn fell 1.000 -> 0.881 - miners can earn again |
 | `sn40:burn_drop:0.000` | 40 | BURN_DROP | 2026-11-25T23:12:10Z | sn40 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.500` | 121 | BURN_DROP | 2026-11-25T23:12:10Z | sn121 burn fell 1.000 -> 0.500 - miners can earn again |
@@ -63,9 +47,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn2:burn_drop:0.268` | 2 | BURN_DROP | 2026-11-28T23:37:57Z | sn2 burn fell 1.000 -> 0.268 - miners can earn again |
 | `sn91:burn_drop:0.959` | 91 | BURN_DROP | 2026-11-29T03:58:57Z | sn91 burn fell 1.000 -> 0.959 - miners can earn again |
 | `sn107:mechanism_added:1to2` | 107 | MECHANISM_ADDED | 2026-11-29T13:15:07Z | sn107 now runs 2 incentive mechanisms (was 1) |
-| `sn70:release:build-v2026.11.22: ci: 90-minute limits ` | 70 | RELEASE | 2026-11-22T22:26:39Z | sn70 released build-v2026.11.22: ci: 90-minute limits for the test jobs |
-| `sn71:scoring_commit:2026-11-22T20:43:38Z` | 71 | SCORING_COMMIT | 2026-11-22T22:26:39Z | sn71 commit touches scoring: Stop assigning execution to a validator missing the sandbox installer |
-| `sn91:scoring_commit:2026-11-22T22:00:58Z` | 91 | SCORING_COMMIT | 2026-11-22T22:26:39Z | sn91 commit touches scoring: docs(laned): WB20 lane B in MINER, INTERFACE, AGENT_MINING and VALIDA… |
 | `sn21:scoring_commit:2026-11-22T09:08:18Z` | 21 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn21 commit touches scoring: docs(scoring): the exact calculation written down (periods, measured … |
 | `sn70:release:Miner image image-v2026.11.22b (v0.7.0, ` | 70 | RELEASE | 2026-11-23T03:01:39Z | sn70 released Miner image image-v2026.11.22b (v0.7.0, protocol v4) |
 | `sn70:scoring_commit:2026-11-22T21:38:33Z` | 70 | SCORING_COMMIT | 2026-11-23T03:01:39Z | sn70 commit touches scoring: docs: the validator guide's v4 READY line in the order the validator … |
@@ -224,6 +205,15 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:scoring_commit:2026-11-29T11:47:00Z` | 91 | SCORING_COMMIT | 2026-11-29T13:15:07Z | sn91 commit touches scoring: Lane D T7: measure 32k–128k on the eval host that scores lane D (#1026 |
 | `sn93:scoring_commit:2026-11-29T06:41:47Z` | 93 | SCORING_COMMIT | 2026-11-29T13:15:07Z | sn93 commit touches scoring: fix(validator): bound the unpaid cap baseline by max_count (#184) |
 | `sn107:scoring_commit:2026-11-29T05:24:02Z` | 107 | SCORING_COMMIT | 2026-11-29T13:15:07Z | sn107 commit touches scoring: Merge pull request #44 from minos-protocol/feat/im2-app-miners-treasur |
+| `sn27:scoring_commit:2026-11-29T16:37:24Z` | 27 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn27 commit touches scoring: Merge pull request #2 from Komms-protocol/task/light-validator |
+| `sn42:release:v0.6.30` | 42 | RELEASE | 2026-11-29T21:24:59Z | sn42 released v0.6.30 |
+| `sn51:scoring_commit:2026-11-29T13:35:39Z` | 51 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn51 commit touches scoring: DAH-7077 - [P2] Validator: never wipe a volume a backup or restore is… |
+| `sn70:release:validator-v0.9.0` | 70 | RELEASE | 2026-11-29T21:24:59Z | sn70 released validator-v0.9.0 |
+| `sn70:scoring_commit:2026-11-27T18:20:40Z` | 70 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn70 commit touches scoring: walk: miner guide as a new miner follows it; status shows provider ch… |
+| `sn71:scoring_commit:2026-11-29T18:55:09Z` | 71 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn71 commit touches scoring: Merge pull request #1445 from leadpoet/fix/verify-exposed-node-reason… |
+| `sn81:scoring_commit:2026-11-29T15:10:25Z` | 81 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn81 commit touches scoring: build(sandbox): pin reliquary-sandbox ab63f37, Harbor tasks of custom… |
+| `sn90:scoring_commit:2026-11-29T14:11:27Z` | 90 | SCORING_COMMIT | 2026-11-29T21:24:59Z | sn90 commit touches scoring: docs(attestation): record verified Intel-PCK adapter (#22) |
+| `sn120:release:v2-live-cac896e4` | 120 | RELEASE | 2026-11-29T21:24:59Z | sn120 released v2-live-cac896e4 |
 | `sn21:readme_task_diff:b07e6d388638dba8` | 21 | README_TASK_DIFF | 2026-11-23T03:01:39Z | sn21 README task/scoring sections changed |
 | `sn39:readme_task_diff:5cdeac4cf1a1b4ef` | 39 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn39 README task/scoring sections changed |
 | `sn82:readme_task_diff:123c16fec7afb63e` | 82 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn82 README task/scoring sections changed |
@@ -237,6 +227,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn124:readme_task_diff:0e536c389e88ce2e` | 124 | README_TASK_DIFF | 2026-11-27T00:03:58Z | sn124 README task/scoring sections changed |
 | `sn37:readme_task_diff:f65f6f7a75609304` | 37 | README_TASK_DIFF | 2026-11-28T09:29:51Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
+| `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

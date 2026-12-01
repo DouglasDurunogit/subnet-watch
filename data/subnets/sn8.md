@@ -1,24 +1,24 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-12-01T04:04:10Z  |  block: 9624482  |  row_status: ok
+snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.092945 USD), open=True
+- registration cost: 0.0005 TAO (0.09186 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 34  |  free: 0
-- subnet age: 1131.6 days  |  registered at block 1477264
+- subnet age: 1132.3 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.173765093302877** (uid 87) <- the only figure quotable as achievable
-- median_miner_usd_day: 1.173765093302877
-- top_miner_usd_day: 19831.54376141431 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.1577414250056828** (uid 87) <- the only figure quotable as achievable
+- median_miner_usd_day: 1.1577414250056828
+- top_miner_usd_day: 19551.551271687636 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 20  |  gini: 0.9269079188561651  |  top1_share: 0.774272882805817  |  top10_share: 0.9997097641451791
+- earners: 20  |  gini: 0.9268712574850297  |  top1_share: 0.7739062690944641  |  top10_share: 0.9997097641451791
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,24 +26,24 @@ snapshot_utc: 2026-12-01T04:04:10Z  |  block: 9624482  |  row_status: ok
 - on-chain URL: `https://github.com/taoshidev/vanta-network`
 - resolved URL: `https://github.com/taoshidev/vanta-network`
 - status: **ok** 
-- README: 10525 bytes, sha 0c8645084b112aa8
+- README: 10525 bytes, sha 02280eeb1c6235a4
 - latest release: (none) 
-- last commit: 2026-11-24T23:04:03Z
-- scoring-related commit: Put new regular miners on the static drawdown rules until Grow (#979) 2026-11-13T23:26:20Z
+- last commit: 2026-12-01T19:09:01Z
+- scoring-related commit: Bugfix: standard miners who register mid week and begin earning the s… 2026-12-01T18:58:07Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.0454 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.0614 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 82), confidence 0.85 - hardware requirement unknown
-- components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
-- freshness basis: SCORING_COMMIT 17d ago
+- score: 39.3 (rank 48), confidence 0.85 - hardware requirement unknown
+- components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
+- freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description
 

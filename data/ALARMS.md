@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-01T04:04:10Z, block 9624482
+# ALARMS - generated 2026-12-01T22:31:04Z, block 9630016
 
-window: first_seen in [2026-12-01T02:49:44Z, 2026-12-01T04:04:44Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-01T21:16:33Z, 2026-12-01T22:31:33Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,66 +9,83 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn55:burn_drop:0.000` | 55 | BURN_DROP | P0 | 2026-12-01T04:04:44Z | sn55 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn102:burn_drop:0.250` | 102 | BURN_DROP | P0 | 2026-12-01T04:04:44Z | sn102 burn fell 1.000 -> 0.250 - miners can earn again |
-| `sn1:release:v4.8.0` | 1 | RELEASE | P1 | 2026-12-01T04:04:44Z | sn1 released v4.8.0 |
-| `sn7:scoring_commit:2026-11-30T22:38:38Z` | 7 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn7 commit touches scoring: miners can track orders & updated scoring; IDR (Idle Decay Rate) impl… |
-| `sn12:release:miner-staging-2026-11-30-46514291669-468` | 12 | RELEASE | P1 | 2026-12-01T04:04:44Z | sn12 released miner-staging-2026-11-30-46514291669-468-1: feat: miner download cache (#890) |
-| `sn12:scoring_commit:2026-11-30T21:12:38Z` | 12 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn12 commit touches scoring: feat: miner download cache (#890) |
-| `sn27:scoring_commit:2026-11-30T16:43:15Z` | 27 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn27 commit touches scoring: Merge pull request #4 from Komms-protocol/task/miner-operators |
-| `sn32:scoring_commit:2026-11-30T05:15:10Z` | 32 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@c0c… |
-| `sn35:release:TTedu 0.5.0` | 35 | RELEASE | P1 | 2026-12-01T04:04:44Z | sn35 released TTedu 0.5.0 |
-| `sn35:scoring_commit:2026-11-30T19:29:04Z` | 35 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn35 commit touches scoring: The agency guide: a hold can cover all rewards of an agency (#9) |
-| `sn42:release:v0.6.31` | 42 | RELEASE | P1 | 2026-12-01T04:04:44Z | sn42 released v0.6.31 |
-| `sn51:scoring_commit:2026-12-01T03:52:28Z` | 51 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn51 commit touches scoring: DAH-7419 - [P2] Validator: no unrented incentive for nodes whose fill… |
-| `sn70:scoring_commit:2026-11-30T16:49:31Z` | 70 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn70 commit touches scoring: v0.10.1: tests run the unpaused validator; package version 0.10.1 |
-| `sn71:scoring_commit:2026-11-30T22:56:07Z` | 71 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn71 commit touches scoring: Merge remote-tracking branch 'origin/main' into verify/dec1-scale-both |
-| `sn76:release:Ormas subnet SDK 0.0.5` | 76 | RELEASE | P1 | 2026-12-01T04:04:44Z | sn76 released Ormas subnet SDK 0.0.5 |
-| `sn81:scoring_commit:2026-12-01T00:42:45Z` | 81 | SCORING_COMMIT | P1 | 2026-12-01T04:04:44Z | sn81 commit touches scoring: Merge pull request #616 from reliquadotai/feat/base-task-integration |
-| `sn7:readme_task_diff:505181cfe907e7ad` | 7 | README_TASK_DIFF | P2 | 2026-12-01T04:04:44Z | sn7 README task/scoring sections changed |
+| `sn70:mechanism_added:1to2` | 70 | MECHANISM_ADDED | P0 | 2026-12-01T22:31:33Z | sn70 now runs 2 incentive mechanisms (was 1) |
+| `sn91:burn_drop:0.500` | 91 | BURN_DROP | P0 | 2026-12-01T22:31:33Z | sn91 burn fell 1.000 -> 0.500 - miners can earn again |
+| `sn7:scoring_commit:2026-12-01T19:35:56Z` | 7 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn7 commit touches scoring: miners can get order/position id list fromsigned tensorader api endpoi |
+| `sn8:scoring_commit:2026-12-01T18:58:07Z` | 8 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn8 commit touches scoring: Bugfix: standard miners who register mid week and begin earning the s… |
+| `sn12:release:validator-runner-staging-2026-12-01-4665` | 12 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn12 released validator-runner-staging-2026-12-01-46658935931-154-1: feat: miner download cache (#890) |
+| `sn28:release:v0.6.4` | 28 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn28 released v0.6.4 |
+| `sn35:release:TTedu 0.7.2` | 35 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn35 released TTedu 0.7.2 |
+| `sn35:scoring_commit:2026-12-01T21:02:37Z` | 35 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn35 commit touches scoring: A validator tries again, then keeps its last good weights (0.7.1) (#12 |
+| `sn42:release:v0.6.32` | 42 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn42 released v0.6.32 |
+| `sn49:scoring_commit:2026-12-01T08:43:35Z` | 49 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn49 commit touches scoring: Add section on paying submission fees in miner guide |
+| `sn51:release:executor-v1.206` | 51 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn51 released executor-v1.206 |
+| `sn51:scoring_commit:2026-12-01T10:56:37Z` | 51 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn51 commit touches scoring: DAH-2834 - [P1] validator: GPU identity from the machine scrape (#2458 |
+| `sn81:scoring_commit:2026-12-01T10:56:22Z` | 81 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn81 commit touches scoring: feat(customer-env): a task guarding egress gets the guarded profile, … |
+| `sn91:scoring_commit:2026-12-01T21:29:16Z` | 91 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn91 commit touches scoring: fix(lane D): each challenger is judged from its own reveal, not the c… |
+| `sn99:scoring_commit:2026-12-01T14:19:15Z` | 99 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn99 commit touches scoring: axonry-miner: public reads tried again on timeouts; board reads the i… |
+| `sn102:release:v0.7.3` | 102 | RELEASE | P1 | 2026-12-01T22:31:33Z | sn102 released v0.7.3 |
+| `sn102:scoring_commit:2026-11-30T14:53:52Z` | 102 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn102 commit touches scoring: 🐛 fix(validator): with loss eval off, finalize no round and replay no… |
+| `sn111:scoring_commit:2026-12-01T18:02:44Z` | 111 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn111 commit touches scoring: Merge validator reliability fixes and conservative worker concurrency |
+| `sn131:scoring_commit:2026-12-01T14:50:54Z` | 131 | SCORING_COMMIT | P1 | 2026-12-01T22:31:33Z | sn131 commit touches scoring: Post the validator's full log of every job (scored, failed or unavail… |
+| `sn7:readme_task_diff:259b5f72f32b3e3e` | 7 | README_TASK_DIFF | P2 | 2026-12-01T22:31:33Z | sn7 README task/scoring sections changed |
+| `sn35:readme_task_diff:6e0492b9cd2029cf` | 35 | README_TASK_DIFF | P2 | 2026-12-01T22:31:33Z | sn35 README task/scoring sections changed |
+| `sn91:readme_task_diff:e7241830acce14a6` | 91 | README_TASK_DIFF | P2 | 2026-12-01T22:31:33Z | sn91 README task/scoring sections changed |
+| `sn131:readme_task_diff:f2e1584be0bfced6` | 131 | README_TASK_DIFF | P2 | 2026-12-01T22:31:33Z | sn131 README task/scoring sections changed |
 
 ### detail
 
-- **`sn55:burn_drop:0.000`** - sn55 burn fell 1.000 -> 0.000 - miners can earn again
+- **`sn70:mechanism_added:1to2`** - sn70 now runs 2 incentive mechanisms (was 1)
+  - A second distinct challenge now runs under this netuid.
+- **`sn91:burn_drop:0.500`** - sn91 burn fell 1.000 -> 0.500 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn102:burn_drop:0.250`** - sn102 burn fell 1.000 -> 0.250 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn1:release:v4.8.0`** - sn1 released v4.8.0
-  - published 2026-11-30T14:45:06Z (was v4.7.0)
-- **`sn7:scoring_commit:2026-11-30T22:38:38Z`** - sn7 commit touches scoring: miners can track orders & updated scoring; IDR (Idle Decay Rate) impl…
+- **`sn7:scoring_commit:2026-12-01T19:35:56Z`** - sn7 commit touches scoring: miners can get order/position id list fromsigned tensorader api endpoi
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn12:release:miner-staging-2026-11-30-46514291669-468`** - sn12 released miner-staging-2026-11-30-46514291669-468-1: feat: miner download cache (#890)
-  - published 2026-11-30T21:12:38Z (was miner-staging-2026-11-26-45857591810-467-1: fix: stop the executor's job containers in kill_executor (#884))
-- **`sn12:scoring_commit:2026-11-30T21:12:38Z`** - sn12 commit touches scoring: feat: miner download cache (#890)
+- **`sn8:scoring_commit:2026-12-01T18:58:07Z`** - sn8 commit touches scoring: Bugfix: standard miners who register mid week and begin earning the s…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn27:scoring_commit:2026-11-30T16:43:15Z`** - sn27 commit touches scoring: Merge pull request #4 from Komms-protocol/task/miner-operators
+- **`sn12:release:validator-runner-staging-2026-12-01-4665`** - sn12 released validator-runner-staging-2026-12-01-46658935931-154-1: feat: miner download cache (#890)
+  - published 2026-11-30T21:12:38Z (was miner-staging-2026-11-30-46514291669-468-1: feat: miner download cache (#890))
+- **`sn28:release:v0.6.4`** - sn28 released v0.6.4
+  - published 2026-12-01T20:33:55Z (was v0.6.1)
+- **`sn35:release:TTedu 0.7.2`** - sn35 released TTedu 0.7.2
+  - published 2026-12-01T21:37:08Z (was TTedu 0.5.0)
+- **`sn35:scoring_commit:2026-12-01T21:02:37Z`** - sn35 commit touches scoring: A validator tries again, then keeps its last good weights (0.7.1) (#12
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn32:scoring_commit:2026-11-30T05:15:10Z`** - sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@c0c…
+- **`sn42:release:v0.6.32`** - sn42 released v0.6.32
+  - published 2026-12-01T16:51:33Z (was v0.6.31)
+- **`sn49:scoring_commit:2026-12-01T08:43:35Z`** - sn49 commit touches scoring: Add section on paying submission fees in miner guide
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn35:release:TTedu 0.5.0`** - sn35 released TTedu 0.5.0
-  - published 2026-11-30T15:45:46Z (was TTedu 0.4.0)
-- **`sn35:scoring_commit:2026-11-30T19:29:04Z`** - sn35 commit touches scoring: The agency guide: a hold can cover all rewards of an agency (#9)
+- **`sn51:release:executor-v1.206`** - sn51 released executor-v1.206
+  - published 2026-12-01T16:25:45Z (was executor-v1.204)
+- **`sn51:scoring_commit:2026-12-01T10:56:37Z`** - sn51 commit touches scoring: DAH-2834 - [P1] validator: GPU identity from the machine scrape (#2458
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.31`** - sn42 released v0.6.31
-  - published 2026-11-30T21:10:34Z (was v0.6.30)
-- **`sn51:scoring_commit:2026-12-01T03:52:28Z`** - sn51 commit touches scoring: DAH-7419 - [P2] Validator: no unrented incentive for nodes whose fill…
+- **`sn81:scoring_commit:2026-12-01T10:56:22Z`** - sn81 commit touches scoring: feat(customer-env): a task guarding egress gets the guarded profile, …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:scoring_commit:2026-11-30T16:49:31Z`** - sn70 commit touches scoring: v0.10.1: tests run the unpaused validator; package version 0.10.1
+- **`sn91:scoring_commit:2026-12-01T21:29:16Z`** - sn91 commit touches scoring: fix(lane D): each challenger is judged from its own reveal, not the c…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-11-30T22:56:07Z`** - sn71 commit touches scoring: Merge remote-tracking branch 'origin/main' into verify/dec1-scale-both
+- **`sn99:scoring_commit:2026-12-01T14:19:15Z`** - sn99 commit touches scoring: axonry-miner: public reads tried again on timeouts; board reads the i…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:release:Ormas subnet SDK 0.0.5`** - sn76 released Ormas subnet SDK 0.0.5
-  - published 2026-12-01T01:35:06Z (was Ormas subnet SDK 0.0.4)
-- **`sn81:scoring_commit:2026-12-01T00:42:45Z`** - sn81 commit touches scoring: Merge pull request #616 from reliquadotai/feat/base-task-integration
+- **`sn102:release:v0.7.3`** - sn102 released v0.7.3
+  - published 2026-12-01T17:33:16Z (was v0.7.2: Merge pull request #299 from Connito-AI/feat/validator-prompt-blend)
+- **`sn102:scoring_commit:2026-11-30T14:53:52Z`** - sn102 commit touches scoring: 🐛 fix(validator): with loss eval off, finalize no round and replay no…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn7:readme_task_diff:505181cfe907e7ad`** - sn7 README task/scoring sections changed
+- **`sn111:scoring_commit:2026-12-01T18:02:44Z`** - sn111 commit touches scoring: Merge validator reliability fixes and conservative worker concurrency
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn131:scoring_commit:2026-12-01T14:50:54Z`** - sn131 commit touches scoring: Post the validator's full log of every job (scored, failed or unavail…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn7:readme_task_diff:259b5f72f32b3e3e`** - sn7 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn35:readme_task_diff:6e0492b9cd2029cf`** - sn35 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn91:readme_task_diff:e7241830acce14a6`** - sn91 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn131:readme_task_diff:f2e1584be0bfced6`** - sn131 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn2:burn_drop:0.881` | 2 | BURN_DROP | 2026-11-24T10:13:41Z | sn2 burn fell 1.000 -> 0.881 - miners can earn again |
 | `sn40:burn_drop:0.000` | 40 | BURN_DROP | 2026-11-25T23:12:10Z | sn40 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.500` | 121 | BURN_DROP | 2026-11-25T23:12:10Z | sn121 burn fell 1.000 -> 0.500 - miners can earn again |
 | `sn129:new_subnet:b9588847` | 129 | NEW_SUBNET | 2026-11-26T05:17:33Z | NEW SUBNET sn129 "va" first seen |
@@ -84,32 +101,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:burn_drop:0.959` | 91 | BURN_DROP | 2026-11-29T03:58:57Z | sn91 burn fell 1.000 -> 0.959 - miners can earn again |
 | `sn107:mechanism_added:1to2` | 107 | MECHANISM_ADDED | 2026-11-29T13:15:07Z | sn107 now runs 2 incentive mechanisms (was 1) |
 | `sn131:new_subnet:b9620081` | 131 | NEW_SUBNET | 2026-11-30T13:24:34Z | NEW SUBNET sn131 "ssa" first seen |
-| `sn51:release:executor-v1.196` | 51 | RELEASE | 2026-11-24T10:13:41Z | sn51 released executor-v1.196 |
-| `sn51:scoring_commit:2026-11-24T09:17:23Z` | 51 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn51 commit touches scoring: DAH-6847 - [P4] Validator: a GPU whose clock reset fails before a cre… |
-| `sn56:scoring_commit:2026-11-24T02:50:01Z` | 56 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn56 commit touches scoring: Bound the database use of the per-miner boss comparisons (#1464) |
-| `sn61:release:4.11.1` | 61 | RELEASE | 2026-11-24T10:13:41Z | sn61 released 4.11.1 |
-| `sn61:scoring_commit:2026-11-24T08:10:44Z` | 61 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn61 commit touches scoring: feat: update bot virus challenge configuration and incentives |
-| `sn70:scoring_commit:2026-11-24T03:24:26Z` | 70 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn70 commit touches scoring: Merge pull request #211 from fugal-ai/docs/miner-guide-missing-row |
-| `sn71:scoring_commit:2026-11-24T09:29:58Z` | 71 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn71 commit touches scoring: Authorize bounded fixed correction quotes after ordinary reward cutove |
-| `sn82:scoring_commit:2026-11-24T06:05:34Z` | 82 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn82 commit touches scoring: Document live Mainnet V2.1 scoring |
-| `sn91:scoring_commit:2026-11-24T09:25:44Z` | 91 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn91 commit touches scoring: feat(laned): WB27 lane B miner levers, 12 h legs, token/hour limits, … |
-| `sn98:scoring_commit:2026-11-24T04:57:47Z` | 98 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn98 commit touches scoring: feat: add light validator mode that copies the main validator's weigh… |
-| `sn99:scoring_commit:2026-11-23T18:56:12Z` | 99 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn99 commit touches scoring: Board: the champion's match row shows its scores on benchmarks added … |
-| `sn116:scoring_commit:2026-11-24T09:00:58Z` | 116 | SCORING_COMMIT | 2026-11-24T10:13:41Z | sn116 commit touches scoring: miner_lookup re-run charged: release LINT_DIFF_2dd8f459.diff (sha256 … |
-| `sn117:release:everycli v1.3.0` | 117 | RELEASE | 2026-11-24T10:13:41Z | sn117 released everycli v1.3.0 |
-| `sn12:release:validator-staging-2026-11-24-45412581463` | 12 | RELEASE | 2026-11-24T20:45:14Z | sn12 released validator-staging-2026-11-24-45412581463-636-1: feat: added always_on__cpu__2c__4gb executor class (#865) (#881) |
-| `sn39:scoring_commit:2026-11-24T16:04:31Z` | 39 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn39 commit touches scoring: Merge pull request #34 from kokoahdotcom/kokoah-dev/validator-setup |
-| `sn42:scoring_commit:2026-11-24T15:24:55Z` | 42 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn42 commit touches scoring: miner prompt: a community model comes from a site whose terms allow a… |
-| `sn50:release:1.16.0` | 50 | RELEASE | 2026-11-24T20:45:14Z | sn50 released 1.16.0 |
-| `sn50:scoring_commit:2026-11-24T17:12:09Z` | 50 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn50 commit touches scoring: Add a synth-miner Claude Code skill and a one-go GCP miner deploy (#35 |
-| `sn51:scoring_commit:2026-11-24T15:29:13Z` | 51 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn51 commit touches scoring: DAH-7069 - Validator: log VerifyX per-test times, wave duration and C… |
-| `sn61:scoring_commit:2026-11-24T11:24:25Z` | 61 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn61 commit touches scoring: docs: update Bot Virus challenge documentation and navigation for v2 |
-| `sn71:scoring_commit:2026-11-24T18:53:32Z` | 71 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn71 commit touches scoring: Verify retired champion weights before collection payouts start |
-| `sn91:scoring_commit:2026-11-24T13:36:13Z` | 91 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn91 commit touches scoring: feat(miner): lane-b test previews with the validators' judge_expert_s… |
-| `sn92:release:v1.2.0-rc11.post8.19` | 92 | RELEASE | 2026-11-24T20:45:14Z | sn92 released v1.2.0-rc11.post8.19 |
-| `sn99:scoring_commit:2026-11-24T15:15:25Z` | 99 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn99 commit touches scoring: Evaluation-host transfers resume a cut file instead of starting over;… |
-| `sn116:scoring_commit:2026-11-24T17:30:47Z` | 116 | SCORING_COMMIT | 2026-11-24T20:45:14Z | sn116 commit touches scoring: King hand-over: the previous king's miner starts a fresh decay clock … |
-| `sn117:release:everycli v1.3.2` | 117 | RELEASE | 2026-11-24T20:45:14Z | sn117 released everycli v1.3.2 |
+| `sn55:burn_drop:0.000` | 55 | BURN_DROP | 2026-12-01T04:04:44Z | sn55 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn102:burn_drop:0.250` | 102 | BURN_DROP | 2026-12-01T04:04:44Z | sn102 burn fell 1.000 -> 0.250 - miners can earn again |
 | `sn25:scoring_commit:2026-11-24T21:59:07Z` | 25 | SCORING_COMMIT | 2026-11-25T03:48:50Z | sn25 commit touches scoring: Merge docs/validator-rate-class-1125: the operator guide says how the… |
 | `sn51:scoring_commit:2026-11-24T23:35:30Z` | 51 | SCORING_COMMIT | 2026-11-25T03:48:50Z | sn51 commit touches scoring: DAH-6876 - [P4] Validator: our own s3fs volume plugin on current s3fs… |
 | `sn53:scoring_commit:2026-11-25T01:18:15Z` | 53 | SCORING_COMMIT | 2026-11-25T03:48:50Z | sn53 commit touches scoring: Merge pull request #68 from hanlinai/feat/miner-health-load-urls |
@@ -238,9 +231,20 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:release:archive/pre-overhaul-2026-11-30` | 116 | RELEASE | 2026-11-30T13:24:34Z | sn116 released archive/pre-overhaul-2026-11-30 |
 | `sn127:release:Release acb7f22` | 127 | RELEASE | 2026-11-30T13:24:34Z | sn127 released Release acb7f22 |
 | `sn129:scoring_commit:2026-11-30T05:59:28Z` | 129 | SCORING_COMMIT | 2026-11-30T13:24:34Z | sn129 commit touches scoring: Pin validator build 85 (#249) |
-| `sn39:readme_task_diff:5cdeac4cf1a1b4ef` | 39 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn39 README task/scoring sections changed |
-| `sn82:readme_task_diff:123c16fec7afb63e` | 82 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn82 README task/scoring sections changed |
-| `sn91:readme_task_diff:fd8a0ae169ba905a` | 91 | README_TASK_DIFF | 2026-11-24T10:13:41Z | sn91 README task/scoring sections changed |
+| `sn1:release:v4.8.0` | 1 | RELEASE | 2026-12-01T04:04:44Z | sn1 released v4.8.0 |
+| `sn7:scoring_commit:2026-11-30T22:38:38Z` | 7 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn7 commit touches scoring: miners can track orders & updated scoring; IDR (Idle Decay Rate) impl… |
+| `sn12:release:miner-staging-2026-11-30-46514291669-468` | 12 | RELEASE | 2026-12-01T04:04:44Z | sn12 released miner-staging-2026-11-30-46514291669-468-1: feat: miner download cache (#890) |
+| `sn12:scoring_commit:2026-11-30T21:12:38Z` | 12 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn12 commit touches scoring: feat: miner download cache (#890) |
+| `sn27:scoring_commit:2026-11-30T16:43:15Z` | 27 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn27 commit touches scoring: Merge pull request #4 from Komms-protocol/task/miner-operators |
+| `sn32:scoring_commit:2026-11-30T05:15:10Z` | 32 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@c0c… |
+| `sn35:release:TTedu 0.5.0` | 35 | RELEASE | 2026-12-01T04:04:44Z | sn35 released TTedu 0.5.0 |
+| `sn35:scoring_commit:2026-11-30T19:29:04Z` | 35 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn35 commit touches scoring: The agency guide: a hold can cover all rewards of an agency (#9) |
+| `sn42:release:v0.6.31` | 42 | RELEASE | 2026-12-01T04:04:44Z | sn42 released v0.6.31 |
+| `sn51:scoring_commit:2026-12-01T03:52:28Z` | 51 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn51 commit touches scoring: DAH-7419 - [P2] Validator: no unrented incentive for nodes whose fill… |
+| `sn70:scoring_commit:2026-11-30T16:49:31Z` | 70 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn70 commit touches scoring: v0.10.1: tests run the unpaused validator; package version 0.10.1 |
+| `sn71:scoring_commit:2026-11-30T22:56:07Z` | 71 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn71 commit touches scoring: Merge remote-tracking branch 'origin/main' into verify/dec1-scale-both |
+| `sn76:release:Ormas subnet SDK 0.0.5` | 76 | RELEASE | 2026-12-01T04:04:44Z | sn76 released Ormas subnet SDK 0.0.5 |
+| `sn81:scoring_commit:2026-12-01T00:42:45Z` | 81 | SCORING_COMMIT | 2026-12-01T04:04:44Z | sn81 commit touches scoring: Merge pull request #616 from reliquadotai/feat/base-task-integration |
 | `sn91:readme_task_diff:412ce547772ecf5b` | 91 | README_TASK_DIFF | 2026-11-25T03:48:50Z | sn91 README task/scoring sections changed |
 | `sn40:readme_task_diff:2cd1a56dd0799e4e` | 40 | README_TASK_DIFF | 2026-11-25T14:12:53Z | sn40 README task/scoring sections changed |
 | `sn91:readme_task_diff:3ebcee68f1d40f73` | 91 | README_TASK_DIFF | 2026-11-25T14:12:53Z | sn91 README task/scoring sections changed |
@@ -252,6 +256,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
 | `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
+| `sn7:readme_task_diff:505181cfe907e7ad` | 7 | README_TASK_DIFF | 2026-12-01T04:04:44Z | sn7 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

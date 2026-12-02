@@ -1,25 +1,25 @@
 # sn1 - Apex (α)
 
-snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
+snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.4193859484512359**
-- registration cost: 0.0005 TAO (0.09186 USD), open=True
+- miner_burn: **0.4279451556503773**
+- registration cost: 0.000571052 TAO (0.10506785748 USD), open=True
 - tempo: 99.0  |  max_uids: 256  |  active: 14  |  free: 0
-- subnet age: 1129.5 days  |  registered at block 1497824
+- subnet age: 1130.3 days  |  registered at block 1497824
 - weights_version: 21706  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 566.9227634317875** (uid 65) <- the only figure quotable as achievable
-- median_miner_usd_day: 559.2071427726479
-- top_miner_usd_day: 1204.8643079306564 (uid 248, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 565.4568554619361** (uid 151) <- the only figure quotable as achievable
+- median_miner_usd_day: 556.6303807114398
+- top_miner_usd_day: 1213.4239430277753 (uid 248, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 5  |  gini: 0.3039309039858389  |  top1_share: 0.41939815662577057  |  top10_share: 1.0
-- owner_incentive_share: 0.4193981566257706 (independent check on miner_burn; disagreement 0.0)
+- earners: 5  |  gini: 0.31804919733870474  |  top1_share: 0.42795885979368853  |  top10_share: 1.0
+- owner_incentive_share: 0.4279588597936886 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
@@ -27,8 +27,8 @@ snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 - resolved URL: `https://github.com/macrocosm-os/apex`
 - status: **ok** 
 - README: 9490 bytes, sha 338249d54a2bb1dc
-- latest release: v4.8.0 2026-11-30T14:45:06Z
-- last commit: 2026-11-30T14:45:01Z
+- latest release: v4.8.1 2026-12-02T15:16:32Z
+- last commit: 2026-12-02T15:16:27Z
 - scoring-related commit: (none) 
 
 ## Resources
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 550.988 USD/day  |  payback on registration: 0.0 days
+- net margin: 401.0437 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 69.0 (rank 6), confidence 0.85 - hardware requirement unknown
-- components: income 24.94 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: RELEASE 0.8d ago
+- score: 67.9 (rank 8), confidence 0.85 - hardware requirement unknown
+- components: income 23.69 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: RELEASE 0.0d ago
 
 ## On-chain description
 

@@ -1,24 +1,24 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
+snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.273925603 TAO (50.32561178316 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 33  |  free: 0
-- subnet age: 8.6 days  |  registered at block 9568319
+- registration cost: 0.125463966 TAO (23.084115104340004 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 60  |  free: 0
+- subnet age: 9.4 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 365.1379947827512** (uid 5) <- the only figure quotable as achievable
-- median_miner_usd_day: 46.95603183955175
-- top_miner_usd_day: 365.1379947827512 (uid 5, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 172.79024532595764** (uid 194) <- the only figure quotable as achievable
+- median_miner_usd_day: 26.22221633747995
+- top_miner_usd_day: 172.79024532595764 (uid 194, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 28  |  gini: 0.5688045089830802  |  top1_share: 0.16384310134310134  |  top10_share: 0.7841269841269842
+- earners: 56  |  gini: 0.5229066069956425  |  top1_share: 0.07731061646972612  |  top10_share: 0.5184269182620378
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,9 +26,9 @@ snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 21078 bytes, sha 729ee20acdbefaea
+- README: 24584 bytes, sha fdd0784863b34f6d
 - latest release: (none) 
-- last commit: 2026-12-01T19:35:56Z
+- last commit: 2026-12-02T01:11:27Z
 - scoring-related commit: miners can get order/position id list fromsigned tensorader api endpoint 2026-12-01T19:35:56Z
 
 ## Resources
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 38.7369 USD/day  |  payback on registration: 1.3 days
+- net margin: 18.003 USD/day  |  payback on registration: 1.28 days
 
 ## Score
 
 - gate: **OK** 
-- score: 59.8 (rank 18), confidence 0.85 - hardware requirement unknown
-- components: income 14.54 / freshness 35.0 / resource 11.25 / registration 9.57
+- score: 57.3 (rank 20), confidence 0.85 - hardware requirement unknown
+- components: income 11.63 / freshness 35.0 / resource 11.25 / registration 9.57
 - freshness basis: subnet is 9 days old
 
 ## On-chain description
@@ -62,11 +62,11 @@ snapshot_utc: 2026-12-01T22:31:04Z  |  block: 9630016  |  row_status: ok
 
 ---
 
-- [Intro](#Intro)
+- [Intro](#intro)
 - [Installation](#installation)
-- [Mining](#Mining)
-- [Scoring](#Scoring)
-- [Disclaimer](#Disclaimer)
+- [Mining](#mining)
+- [Scoring](#scoring)
+- [Disclaimer](#disclaimer)
 - [License](#license)
 
 ## Intro
@@ -212,4 +212,4 @@ Supported pairs are `BTCUSDT` and `XAUUSDT`. `size` is a fraction of current fun
 The response returns `order_id`. Keep it. Cancel and order lookup use this id. `position_id` is omitted while the order is still resting. If the limit fills immediately,
 ```
 
-_(truncated at 6000 of 21078 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 24584 chars - read the full file at https://github.com/Tensorader/subnet)_

@@ -1,24 +1,24 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
+snapshot_utc: 2026-12-03T19:27:57Z  |  block: 9643492  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (183.98999981601003 USD), open=True
+- registration cost: 1.932516187 TAO (332.06425641221006 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
-- subnet age: 759.8 days  |  registered at block 4165565
+- subnet age: 760.8 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 3318.871686653689** (uid 185) <- the only figure quotable as achievable
-- median_miner_usd_day: 1659.4991491614808
-- top_miner_usd_day: 3318.871686653689 (uid 185, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 3144.539349989428** (uid 185) <- the only figure quotable as achievable
+- median_miner_usd_day: 1572.32965552632
+- top_miner_usd_day: 3144.539349989428 (uid 185, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 4  |  gini: 0.14999084444715716  |  top1_share: 0.3999908444471572  |  top10_share: 1.0
+- earners: 4  |  gini: 0.14999084444715738  |  top1_share: 0.39999084444715727  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,9 +26,9 @@ snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 - on-chain URL: `https://github.com/unarbos/teutonic`
 - resolved URL: `https://github.com/unarbos/teutonic`
 - status: **ok** 
-- README: 8468 bytes, sha 27738717aa786836
+- README: 8133 bytes, sha 13d2886c59eaccfe
 - latest release: (none) 
-- last commit: 2026-11-20T12:14:39Z
+- last commit: 2026-12-03T15:11:22Z
 - scoring-related commit: Retry incomplete R2 reads and prefetch evaluation text 2026-11-19T16:08:05Z
 
 ## Resources
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1651.28 USD/day  |  payback on registration: 0.11 days
+- net margin: 1564.1105 USD/day  |  payback on registration: 0.21 days
 
 ## Score
 
 - gate: **OK** 
-- score: 60.8 (rank 16), confidence 0.85 - hardware requirement unknown
-- components: income 29.27 / freshness 21.0 / resource 11.25 / registration 9.96
-- freshness basis: SCORING_COMMIT 13d ago
+- score: 60.5 (rank 15), confidence 0.85 - hardware requirement unknown
+- components: income 29.05 / freshness 21.0 / resource 11.25 / registration 9.93
+- freshness basis: SCORING_COMMIT 14d ago
 
 ## On-chain description
 
@@ -223,4 +223,4 @@ teutonic-miner submit \
 List saved hotkeys and select the d
 ```
 
-_(truncated at 6000 of 8468 chars - read the full file at https://github.com/unarbos/teutonic)_
+_(truncated at 6000 of 8133 chars - read the full file at https://github.com/unarbos/teutonic)_

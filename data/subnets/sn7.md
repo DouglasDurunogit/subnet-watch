@@ -1,24 +1,24 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
+snapshot_utc: 2026-12-03T19:27:57Z  |  block: 9643492  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.125463966 TAO (23.084115104340004 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 60  |  free: 0
-- subnet age: 9.4 days  |  registered at block 9568319
+- registration cost: 0.162112392 TAO (27.85577231736 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 81  |  free: 0
+- subnet age: 10.4 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 172.79024532595764** (uid 194) <- the only figure quotable as achievable
-- median_miner_usd_day: 26.22221633747995
-- top_miner_usd_day: 172.79024532595764 (uid 194, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 94.55787933588009** (uid 114) <- the only figure quotable as achievable
+- median_miner_usd_day: 20.895471783720247
+- top_miner_usd_day: 94.55787933588009 (uid 114, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 56  |  gini: 0.5229066069956425  |  top1_share: 0.07731061646972612  |  top10_share: 0.5184269182620378
+- earners: 77  |  gini: 0.47368048510015814  |  top1_share: 0.04919008870093586  |  top10_share: 0.34414741759667794
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,9 +26,9 @@ snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 24584 bytes, sha fdd0784863b34f6d
+- README: 25456 bytes, sha f608ca1c893b9c51
 - latest release: (none) 
-- last commit: 2026-12-02T01:11:27Z
+- last commit: 2026-12-03T02:50:52Z
 - scoring-related commit: miners can get order/position id list fromsigned tensorader api endpoint 2026-12-01T19:35:56Z
 
 ## Resources
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-02T17:52:23Z  |  block: 9635823  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 18.003 USD/day  |  payback on registration: 1.28 days
+- net margin: 12.6763 USD/day  |  payback on registration: 2.2 days
 
 ## Score
 
 - gate: **OK** 
-- score: 57.3 (rank 20), confidence 0.85 - hardware requirement unknown
-- components: income 11.63 / freshness 35.0 / resource 11.25 / registration 9.57
-- freshness basis: subnet is 9 days old
+- score: 56.0 (rank 22), confidence 0.85 - hardware requirement unknown
+- components: income 10.33 / freshness 35.0 / resource 11.25 / registration 9.27
+- freshness basis: subnet is 10 days old
 
 ## On-chain description
 
@@ -138,7 +138,7 @@ pm2 start neurons/validator.py \
     # --subtensor.network test
 ```
 
-The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.5.0`). It does not read `/miners/equity-histories`. Eligible raw scores are normalized and submitted with `set_weights`. If no miner is eligible, `set_weights` is skipped.
+The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.5.0`). Eligible raw scores are normalized and submitted with `set_weights`. If no miner is eligible, `set_weights` is skipped.
 
 
 
@@ -187,29 +187,7 @@ Send that signature in hex, with these headers:
 | `X-Tensorader-Signature` | Hex signature of the message |
 | `Idempotency-Key` | Required on `POST /positions`. Reuse it to replay the same body safely |
 
-Supported pairs are `BTCUSDT` and `XAUUSDT`. `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters).
-
-#### Submit an order
-
-`POST /positions` with `action` `open`. A resting limit comes back as `position_status: ordered`. A limit that crosses the market fills immediately and comes back as `opened`.
-
-```json
-{
-  "client_order_id": "btc-long-1",
-  "action": "open",
-  "pair": "BTCUSDT",
-  "order_type": "limit",
-  "side": "long",
-  "size": "0.05",
-  "limit_price": "90000.00000000",
-  "leverage": 2,
-  "take_profit": "94500.00000000",
-  "stop_loss": "88200.00000000",
-  "created_at": "2026-11-30T12:00:00Z"
-}
+The only supported pair is `BTCUSDT`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters). If the API has no fresh market price (for example while its exchange feed reconnects), the open is rejected with `price_stale` (503) and nothing is recorded, so resending the same order is safe. Transient errors (`price_stale`, `rate_limited`, `metagraph_unavailable`) carry `retryable: true`, `retry
 ```
 
-The response returns `order_id`. Keep it. Cancel and order lookup use this id. `position_id` is omitted while the order is still resting. If the limit fills immediately,
-```
-
-_(truncated at 6000 of 24584 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 25456 chars - read the full file at https://github.com/Tensorader/subnet)_

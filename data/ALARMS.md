@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-04T10:00:11Z, block 9647853
+# ALARMS - generated 2026-12-04T18:58:58Z, block 9650546
 
-window: first_seen in [2026-12-04T08:45:37Z, 2026-12-04T10:00:37Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-04T17:44:32Z, 2026-12-04T18:59:32Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,64 +9,41 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn70:burn_drop:0.750` | 70 | BURN_DROP | P0 | 2026-12-04T10:00:37Z | sn70 burn fell 1.000 -> 0.750 - miners can earn again |
-| `sn81:burn_drop:0.955` | 81 | BURN_DROP | P0 | 2026-12-04T10:00:37Z | sn81 burn fell 0.992 -> 0.955 - miners can earn again |
-| `sn129:burn_drop:0.000` | 129 | BURN_DROP | P0 | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn131:burn_drop:0.400` | 131 | BURN_DROP | P0 | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
-| `sn28:release:v0.6.3` | 28 | RELEASE | P1 | 2026-12-04T10:00:37Z | sn28 released v0.6.3 |
-| `sn37:scoring_commit:2026-12-04T03:43:11Z` | 37 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn37 commit touches scoring: Review Finney 498 for public miner Axon serving (#47) |
-| `sn51:scoring_commit:2026-12-04T08:07:43Z` | 51 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn51 commit touches scoring: Validator: full check scheduling for filler nodes (#2598) |
-| `sn67:scoring_commit:2026-12-03T14:11:44Z` | 67 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261203.post6 |
-| `sn70:release:validator-v0.12.5` | 70 | RELEASE | P1 | 2026-12-04T10:00:37Z | sn70 released validator-v0.12.5 |
-| `sn71:scoring_commit:2026-12-04T08:27:57Z` | 71 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn71 commit touches scoring: Bound standing vault traffic and batch independently verified Base rea |
-| `sn82:scoring_commit:2026-12-04T06:51:55Z` | 82 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn82 commit touches scoring: Merge pull request #17 from Vora-Inc/cursor/finney-runtime-498-miner-… |
-| `sn127:release:Release 32bbe28` | 127 | RELEASE | P1 | 2026-12-04T10:00:37Z | sn127 released Release 32bbe28 |
-| `sn132:scoring_commit:2026-12-04T05:02:07Z` | 132 | SCORING_COMMIT | P1 | 2026-12-04T10:00:37Z | sn132 commit touches scoring: Show and search miner UIDs on the subnet leaderboard |
-| `sn37:readme_task_diff:cbd05a56a96453d3` | 37 | README_TASK_DIFF | P2 | 2026-12-04T10:00:37Z | sn37 README task/scoring sections changed |
-| `sn91:readme_task_diff:46e17e242550e320` | 91 | README_TASK_DIFF | P2 | 2026-12-04T10:00:37Z | sn91 README task/scoring sections changed |
-| `sn131:readme_task_diff:a0ab0ba455cc47fb` | 131 | README_TASK_DIFF | P2 | 2026-12-04T10:00:37Z | sn131 README task/scoring sections changed |
+| `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | P0 | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
+| `sn3:scoring_commit:2026-12-04T14:19:06Z` | 3 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads |
+| `sn37:scoring_commit:2026-12-04T10:49:39Z` | 37 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48) |
+| `sn56:scoring_commit:2026-12-04T14:04:51Z` | 56 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#… |
+| `sn71:scoring_commit:2026-12-04T18:23:58Z` | 71 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn71 commit touches scoring: Gate finite evaluation draws on measured case progress |
+| `sn102:release:v0.7.5` | 102 | RELEASE | P1 | 2026-12-04T18:59:32Z | sn102 released v0.7.5 |
+| `sn132:scoring_commit:2026-12-04T16:57:25Z` | 132 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort |
+| `sn37:readme_task_diff:df75d9b85e9d3466` | 37 | README_TASK_DIFF | P2 | 2026-12-04T18:59:32Z | sn37 README task/scoring sections changed |
+| `sn131:readme_task_diff:f1794008c420190b` | 131 | README_TASK_DIFF | P2 | 2026-12-04T18:59:32Z | sn131 README task/scoring sections changed |
 
 ### detail
 
-- **`sn70:burn_drop:0.750`** - sn70 burn fell 1.000 -> 0.750 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn81:burn_drop:0.955`** - sn81 burn fell 0.992 -> 0.955 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn129:burn_drop:0.000`** - sn129 burn fell 1.000 -> 0.000 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn131:burn_drop:0.400`** - sn131 burn fell 1.000 -> 0.400 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn28:release:v0.6.3`** - sn28 released v0.6.3
-  - published 2026-12-03T20:57:14Z (was v0.6.3-dev)
-- **`sn37:scoring_commit:2026-12-04T03:43:11Z`** - sn37 commit touches scoring: Review Finney 498 for public miner Axon serving (#47)
+- **`sn133:new_subnet:b9650546`** - NEW SUBNET sn133 "signet" first seen
+  - burn=1.0 reg=0.999999999 TAO repo=https://github.com/Signtech-Lab/signet-subnet
+- **`sn3:scoring_commit:2026-12-04T14:19:06Z`** - sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-04T08:07:43Z`** - sn51 commit touches scoring: Validator: full check scheduling for filler nodes (#2598)
+- **`sn37:scoring_commit:2026-12-04T10:49:39Z`** - sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-03T14:11:44Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261203.post6
+- **`sn56:scoring_commit:2026-12-04T14:04:51Z`** - sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:validator-v0.12.5`** - sn70 released validator-v0.12.5
-  - published 2026-12-03T23:21:44Z (was validator-v0.12.3)
-- **`sn71:scoring_commit:2026-12-04T08:27:57Z`** - sn71 commit touches scoring: Bound standing vault traffic and batch independently verified Base rea
+- **`sn71:scoring_commit:2026-12-04T18:23:58Z`** - sn71 commit touches scoring: Gate finite evaluation draws on measured case progress
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-04T06:51:55Z`** - sn82 commit touches scoring: Merge pull request #17 from Vora-Inc/cursor/finney-runtime-498-miner-…
+- **`sn102:release:v0.7.5`** - sn102 released v0.7.5
+  - published 2026-12-04T18:58:28Z (was v0.7.4)
+- **`sn132:scoring_commit:2026-12-04T16:57:25Z`** - sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn127:release:Release 32bbe28`** - sn127 released Release 32bbe28
-  - published 2026-12-04T01:37:55Z (was Release d50d56f)
-- **`sn132:scoring_commit:2026-12-04T05:02:07Z`** - sn132 commit touches scoring: Show and search miner UIDs on the subnet leaderboard
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:cbd05a56a96453d3`** - sn37 README task/scoring sections changed
+- **`sn37:readme_task_diff:df75d9b85e9d3466`** - sn37 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn91:readme_task_diff:46e17e242550e320`** - sn91 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn131:readme_task_diff:a0ab0ba455cc47fb`** - sn131 README task/scoring sections changed
+- **`sn131:readme_task_diff:f1794008c420190b`** - sn131 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn71:burn_drop:0.989` | 71 | BURN_DROP | 2026-11-27T18:22:48Z | sn71 burn fell 1.000 -> 0.989 - miners can earn again |
-| `sn91:burn_drop:0.955` | 91 | BURN_DROP | 2026-11-27T18:22:48Z | sn91 burn fell 1.000 -> 0.955 - miners can earn again |
 | `sn35:burn_drop:0.700` | 35 | BURN_DROP | 2026-11-28T09:29:51Z | sn35 burn fell 1.000 -> 0.700 - miners can earn again |
 | `sn76:burn_drop:0.950` | 76 | BURN_DROP | 2026-11-28T09:29:51Z | sn76 burn fell 0.999 -> 0.950 - miners can earn again |
 | `sn130:new_subnet:b9604508` | 130 | NEW_SUBNET | 2026-11-28T09:29:51Z | NEW SUBNET sn130 "sha" first seen |
@@ -82,6 +59,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:burn_drop:0.500` | 91 | BURN_DROP | 2026-12-01T22:31:33Z | sn91 burn fell 1.000 -> 0.500 - miners can earn again |
 | `sn2:burn_drop:0.820` | 2 | BURN_DROP | 2026-12-02T17:52:55Z | sn2 burn fell 1.000 -> 0.820 - miners can earn again |
 | `sn132:new_subnet:b9635823` | 132 | NEW_SUBNET | 2026-12-02T17:52:55Z | NEW SUBNET sn132 "kitani" first seen |
+| `sn70:burn_drop:0.750` | 70 | BURN_DROP | 2026-12-04T10:00:37Z | sn70 burn fell 1.000 -> 0.750 - miners can earn again |
+| `sn81:burn_drop:0.955` | 81 | BURN_DROP | 2026-12-04T10:00:37Z | sn81 burn fell 0.992 -> 0.955 - miners can earn again |
+| `sn129:burn_drop:0.000` | 129 | BURN_DROP | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
 | `sn25:release:v2026.11.27-1110314090` | 25 | RELEASE | 2026-11-28T09:29:51Z | sn25 released v2026.11.27-1110314090 |
 | `sn25:scoring_commit:2026-11-28T01:57:12Z` | 25 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn25 commit touches scoring: Merge feat/pkg-managed-update-1128: a package-managed miner is update… |
 | `sn35:scoring_commit:2026-11-28T04:12:36Z` | 35 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn35 commit touches scoring: The validator guide says how to publish the Google app, so the YouTub… |
@@ -216,6 +197,15 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn127:release:Release d50d56f` | 127 | RELEASE | 2026-12-03T19:28:27Z | sn127 released Release d50d56f |
 | `sn129:scoring_commit:2026-12-03T07:01:32Z` | 129 | SCORING_COMMIT | 2026-12-03T19:28:27Z | sn129 commit touches scoring: Sign transcript reads with the validator hotkey (#251) |
 | `sn131:scoring_commit:2026-12-03T15:47:33Z` | 131 | SCORING_COMMIT | 2026-12-03T19:28:27Z | sn131 commit touches scoring: Update Discord invite link |
+| `sn28:release:v0.6.3` | 28 | RELEASE | 2026-12-04T10:00:37Z | sn28 released v0.6.3 |
+| `sn37:scoring_commit:2026-12-04T03:43:11Z` | 37 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn37 commit touches scoring: Review Finney 498 for public miner Axon serving (#47) |
+| `sn51:scoring_commit:2026-12-04T08:07:43Z` | 51 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn51 commit touches scoring: Validator: full check scheduling for filler nodes (#2598) |
+| `sn67:scoring_commit:2026-12-03T14:11:44Z` | 67 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261203.post6 |
+| `sn70:release:validator-v0.12.5` | 70 | RELEASE | 2026-12-04T10:00:37Z | sn70 released validator-v0.12.5 |
+| `sn71:scoring_commit:2026-12-04T08:27:57Z` | 71 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn71 commit touches scoring: Bound standing vault traffic and batch independently verified Base rea |
+| `sn82:scoring_commit:2026-12-04T06:51:55Z` | 82 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn82 commit touches scoring: Merge pull request #17 from Vora-Inc/cursor/finney-runtime-498-miner-… |
+| `sn127:release:Release 32bbe28` | 127 | RELEASE | 2026-12-04T10:00:37Z | sn127 released Release 32bbe28 |
+| `sn132:scoring_commit:2026-12-04T05:02:07Z` | 132 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn132 commit touches scoring: Show and search miner UIDs on the subnet leaderboard |
 | `sn37:readme_task_diff:f65f6f7a75609304` | 37 | README_TASK_DIFF | 2026-11-28T09:29:51Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
@@ -232,6 +222,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn7:readme_task_diff:63e99e88d982ebb3` | 7 | README_TASK_DIFF | 2026-12-03T19:28:27Z | sn7 README task/scoring sections changed |
 | `sn36:readme_task_diff:438b568c2824086b` | 36 | README_TASK_DIFF | 2026-12-03T19:28:27Z | sn36 README task/scoring sections changed |
 | `sn70:readme_task_diff:8c824d175eeefd42` | 70 | README_TASK_DIFF | 2026-12-03T19:28:27Z | sn70 README task/scoring sections changed |
+| `sn37:readme_task_diff:cbd05a56a96453d3` | 37 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn37 README task/scoring sections changed |
+| `sn91:readme_task_diff:46e17e242550e320` | 91 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn91 README task/scoring sections changed |
+| `sn131:readme_task_diff:a0ab0ba455cc47fb` | 131 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn131 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

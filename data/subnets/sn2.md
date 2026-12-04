@@ -1,25 +1,25 @@
 # sn2 - DaniLabs (β)
 
-snapshot_utc: 2026-12-03T19:27:57Z  |  block: 9643492  |  row_status: ok
+snapshot_utc: 2026-12-04T10:00:11Z  |  block: 9647853  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.8201979382429272**
-- registration cost: 0.001191777 TAO (0.20478304191000002 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 18  |  free: 0
-- subnet age: 959.6 days  |  registered at block 2734060
+- miner_burn: **0.8200059500522912**
+- registration cost: 0.0005 TAO (0.08365500000000001 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 23  |  free: 0
+- subnet age: 960.2 days  |  registered at block 2734060
 - weights_version: 11003  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 23.20714151537543** (uid 208) <- the only figure quotable as achievable
-- median_miner_usd_day: 23.136603091316537
-- top_miner_usd_day: 1263.836943863166 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 15.905338254270623** (uid 147) <- the only figure quotable as achievable
+- median_miner_usd_day: 15.905338254270623
+- top_miner_usd_day: 1229.8373704262578 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 13  |  gini: 0.7438624829929175  |  top1_share: 0.8202878202878202  |  top10_share: 0.955514520731912
-- owner_incentive_share: 0.8202878202878202 (independent check on miner_burn; disagreement 0.0001)
+- earners: 18  |  gini: 0.7649092641767301  |  top1_share: 0.8201172053841224  |  top10_share: 0.915575496749382
+- owner_incentive_share: 0.8201172053841224 (independent check on miner_burn; disagreement 0.0001)
 
 ## Repository
 
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-03T19:27:57Z  |  block: 9643492  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 14.9174 USD/day  |  payback on registration: 0.01 days
+- net margin: 7.6862 USD/day  |  payback on registration: 0.01 days
 
 ## Score
 
 - gate: **OK** 
-- score: 45.2 (rank 28), confidence 0.85 - hardware requirement unknown
-- components: income 10.93 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 43.2 (rank 38), confidence 0.85 - hardware requirement unknown
+- components: income 8.54 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: SCORING_COMMIT 23d ago
 
 ## On-chain description

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-04T18:58:58Z, block 9650546
+# ALARMS - generated 2026-12-05T01:44:26Z, block 9652573
 
-window: first_seen in [2026-12-04T17:44:32Z, 2026-12-04T18:59:32Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-05T00:29:53Z, 2026-12-05T01:44:53Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,33 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | P0 | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
-| `sn3:scoring_commit:2026-12-04T14:19:06Z` | 3 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads |
-| `sn37:scoring_commit:2026-12-04T10:49:39Z` | 37 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48) |
-| `sn56:scoring_commit:2026-12-04T14:04:51Z` | 56 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#… |
-| `sn71:scoring_commit:2026-12-04T18:23:58Z` | 71 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn71 commit touches scoring: Gate finite evaluation draws on measured case progress |
-| `sn102:release:v0.7.5` | 102 | RELEASE | P1 | 2026-12-04T18:59:32Z | sn102 released v0.7.5 |
-| `sn132:scoring_commit:2026-12-04T16:57:25Z` | 132 | SCORING_COMMIT | P1 | 2026-12-04T18:59:32Z | sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort |
-| `sn37:readme_task_diff:df75d9b85e9d3466` | 37 | README_TASK_DIFF | P2 | 2026-12-04T18:59:32Z | sn37 README task/scoring sections changed |
-| `sn131:readme_task_diff:f1794008c420190b` | 131 | README_TASK_DIFF | P2 | 2026-12-04T18:59:32Z | sn131 README task/scoring sections changed |
+| `sn25:scoring_commit:2026-12-04T22:56:35Z` | 25 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn25 commit touches scoring: Merge harden/update-sigs-1204: the miner's updater checks release sig… |
+| `sn37:scoring_commit:2026-12-04T23:14:41Z` | 37 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn37 commit touches scoring: Show verified managed SAE feedback in status accounting (#49) |
+| `sn70:release:build-v2026.12.04: Merge pull request #2` | 70 | RELEASE | P1 | 2026-12-05T01:44:53Z | sn70 released build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0 |
+| `sn71:scoring_commit:2026-12-05T00:44:59Z` | 71 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn71 commit touches scoring: Promote the verified vault boot pin |
+| `sn82:scoring_commit:2026-12-04T06:09:10Z` | 82 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn82 commit touches scoring: Refresh signed runtime approvals and verify the audit inventory |
+| `sn127:release:Release c481780` | 127 | RELEASE | P1 | 2026-12-05T01:44:53Z | sn127 released Release c481780 |
+| `sn129:scoring_commit:2026-12-04T19:15:44Z` | 129 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn129 commit touches scoring: Validators refuse submissions that break the slm rules |
+| `sn132:scoring_commit:2026-12-05T01:43:30Z` | 132 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn132 commit touches scoring: Show miner UID and software status on the public leaderboard |
 
 ### detail
 
-- **`sn133:new_subnet:b9650546`** - NEW SUBNET sn133 "signet" first seen
-  - burn=1.0 reg=0.999999999 TAO repo=https://github.com/Signtech-Lab/signet-subnet
-- **`sn3:scoring_commit:2026-12-04T14:19:06Z`** - sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads
+- **`sn25:scoring_commit:2026-12-04T22:56:35Z`** - sn25 commit touches scoring: Merge harden/update-sigs-1204: the miner's updater checks release sig…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:scoring_commit:2026-12-04T10:49:39Z`** - sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48)
+- **`sn37:scoring_commit:2026-12-04T23:14:41Z`** - sn37 commit touches scoring: Show verified managed SAE feedback in status accounting (#49)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-04T14:04:51Z`** - sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#…
+- **`sn70:release:build-v2026.12.04: Merge pull request #2`** - sn70 released build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0
+  - published 2026-12-04T22:41:54Z (was validator-v0.12.5)
+- **`sn71:scoring_commit:2026-12-05T00:44:59Z`** - sn71 commit touches scoring: Promote the verified vault boot pin
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-04T18:23:58Z`** - sn71 commit touches scoring: Gate finite evaluation draws on measured case progress
+- **`sn82:scoring_commit:2026-12-04T06:09:10Z`** - sn82 commit touches scoring: Refresh signed runtime approvals and verify the audit inventory
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn102:release:v0.7.5`** - sn102 released v0.7.5
-  - published 2026-12-04T18:58:28Z (was v0.7.4)
-- **`sn132:scoring_commit:2026-12-04T16:57:25Z`** - sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort
+- **`sn127:release:Release c481780`** - sn127 released Release c481780
+  - published 2026-12-05T01:16:52Z (was Release 32bbe28)
+- **`sn129:scoring_commit:2026-12-04T19:15:44Z`** - sn129 commit touches scoring: Validators refuse submissions that break the slm rules
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:df75d9b85e9d3466`** - sn37 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn131:readme_task_diff:f1794008c420190b`** - sn131 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn132:scoring_commit:2026-12-05T01:43:30Z`** - sn132 commit touches scoring: Show miner UID and software status on the public leaderboard
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -63,6 +60,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn81:burn_drop:0.955` | 81 | BURN_DROP | 2026-12-04T10:00:37Z | sn81 burn fell 0.992 -> 0.955 - miners can earn again |
 | `sn129:burn_drop:0.000` | 129 | BURN_DROP | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
+| `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
 | `sn25:release:v2026.11.27-1110314090` | 25 | RELEASE | 2026-11-28T09:29:51Z | sn25 released v2026.11.27-1110314090 |
 | `sn25:scoring_commit:2026-11-28T01:57:12Z` | 25 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn25 commit touches scoring: Merge feat/pkg-managed-update-1128: a package-managed miner is update… |
 | `sn35:scoring_commit:2026-11-28T04:12:36Z` | 35 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn35 commit touches scoring: The validator guide says how to publish the Google app, so the YouTub… |
@@ -206,6 +204,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn82:scoring_commit:2026-12-04T06:51:55Z` | 82 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn82 commit touches scoring: Merge pull request #17 from Vora-Inc/cursor/finney-runtime-498-miner-… |
 | `sn127:release:Release 32bbe28` | 127 | RELEASE | 2026-12-04T10:00:37Z | sn127 released Release 32bbe28 |
 | `sn132:scoring_commit:2026-12-04T05:02:07Z` | 132 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn132 commit touches scoring: Show and search miner UIDs on the subnet leaderboard |
+| `sn3:scoring_commit:2026-12-04T14:19:06Z` | 3 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads |
+| `sn37:scoring_commit:2026-12-04T10:49:39Z` | 37 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48) |
+| `sn56:scoring_commit:2026-12-04T14:04:51Z` | 56 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#… |
+| `sn71:scoring_commit:2026-12-04T18:23:58Z` | 71 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn71 commit touches scoring: Gate finite evaluation draws on measured case progress |
+| `sn102:release:v0.7.5` | 102 | RELEASE | 2026-12-04T18:59:32Z | sn102 released v0.7.5 |
+| `sn132:scoring_commit:2026-12-04T16:57:25Z` | 132 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort |
 | `sn37:readme_task_diff:f65f6f7a75609304` | 37 | README_TASK_DIFF | 2026-11-28T09:29:51Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
@@ -225,6 +229,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn37:readme_task_diff:cbd05a56a96453d3` | 37 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn37 README task/scoring sections changed |
 | `sn91:readme_task_diff:46e17e242550e320` | 91 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn91 README task/scoring sections changed |
 | `sn131:readme_task_diff:a0ab0ba455cc47fb` | 131 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn131 README task/scoring sections changed |
+| `sn37:readme_task_diff:df75d9b85e9d3466` | 37 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn37 README task/scoring sections changed |
+| `sn131:readme_task_diff:f1794008c420190b` | 131 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn131 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

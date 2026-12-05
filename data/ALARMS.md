@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-05T01:44:26Z, block 9652573
+# ALARMS - generated 2026-12-05T09:51:09Z, block 9655006
 
-window: first_seen in [2026-12-05T00:29:53Z, 2026-12-05T01:44:53Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-05T08:36:31Z, 2026-12-05T09:51:31Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,41 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:scoring_commit:2026-12-04T22:56:35Z` | 25 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn25 commit touches scoring: Merge harden/update-sigs-1204: the miner's updater checks release sig… |
-| `sn37:scoring_commit:2026-12-04T23:14:41Z` | 37 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn37 commit touches scoring: Show verified managed SAE feedback in status accounting (#49) |
-| `sn70:release:build-v2026.12.04: Merge pull request #2` | 70 | RELEASE | P1 | 2026-12-05T01:44:53Z | sn70 released build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0 |
-| `sn71:scoring_commit:2026-12-05T00:44:59Z` | 71 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn71 commit touches scoring: Promote the verified vault boot pin |
-| `sn82:scoring_commit:2026-12-04T06:09:10Z` | 82 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn82 commit touches scoring: Refresh signed runtime approvals and verify the audit inventory |
-| `sn127:release:Release c481780` | 127 | RELEASE | P1 | 2026-12-05T01:44:53Z | sn127 released Release c481780 |
-| `sn129:scoring_commit:2026-12-04T19:15:44Z` | 129 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn129 commit touches scoring: Validators refuse submissions that break the slm rules |
-| `sn132:scoring_commit:2026-12-05T01:43:30Z` | 132 | SCORING_COMMIT | P1 | 2026-12-05T01:44:53Z | sn132 commit touches scoring: Show miner UID and software status on the public leaderboard |
+| `sn8:scoring_commit:2026-12-05T04:35:06Z` | 8 | SCORING_COMMIT | P1 | 2026-12-05T09:51:31Z | sn8 commit touches scoring: override validation for loaded orders |
+| `sn25:scoring_commit:2026-12-05T08:21:55Z` | 25 | SCORING_COMMIT | P1 | 2026-12-05T09:51:31Z | sn25 commit touches scoring: Merge docs/validator-ledger-caps-1205: the validator guide's attempt … |
+| `sn51:scoring_commit:2026-12-05T02:55:28Z` | 51 | SCORING_COMMIT | P1 | 2026-12-05T09:51:31Z | sn51 commit touches scoring: DAH-7649 - Validator: pay rule for a FLEX node (#2609) |
+| `sn70:release:validator-v0.13.0` | 70 | RELEASE | P1 | 2026-12-05T09:51:31Z | sn70 released validator-v0.13.0 |
+| `sn71:scoring_commit:2026-12-05T05:18:13Z` | 71 | SCORING_COMMIT | P1 | 2026-12-05T09:51:31Z | sn71 commit touches scoring: Keep frozen evaluation offers out of training slot reconciliation |
+| `sn132:scoring_commit:2026-12-05T07:47:51Z` | 132 | SCORING_COMMIT | P1 | 2026-12-05T09:51:31Z | sn132 commit touches scoring: Observe open-ZDR GPU challenges without gating miner admission |
 
 ### detail
 
-- **`sn25:scoring_commit:2026-12-04T22:56:35Z`** - sn25 commit touches scoring: Merge harden/update-sigs-1204: the miner's updater checks release sig…
+- **`sn8:scoring_commit:2026-12-05T04:35:06Z`** - sn8 commit touches scoring: override validation for loaded orders
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:scoring_commit:2026-12-04T23:14:41Z`** - sn37 commit touches scoring: Show verified managed SAE feedback in status accounting (#49)
+- **`sn25:scoring_commit:2026-12-05T08:21:55Z`** - sn25 commit touches scoring: Merge docs/validator-ledger-caps-1205: the validator guide's attempt …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:build-v2026.12.04: Merge pull request #2`** - sn70 released build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0
-  - published 2026-12-04T22:41:54Z (was validator-v0.12.5)
-- **`sn71:scoring_commit:2026-12-05T00:44:59Z`** - sn71 commit touches scoring: Promote the verified vault boot pin
+- **`sn51:scoring_commit:2026-12-05T02:55:28Z`** - sn51 commit touches scoring: DAH-7649 - Validator: pay rule for a FLEX node (#2609)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-04T06:09:10Z`** - sn82 commit touches scoring: Refresh signed runtime approvals and verify the audit inventory
+- **`sn70:release:validator-v0.13.0`** - sn70 released validator-v0.13.0
+  - published 2026-12-05T02:15:32Z (was build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0)
+- **`sn71:scoring_commit:2026-12-05T05:18:13Z`** - sn71 commit touches scoring: Keep frozen evaluation offers out of training slot reconciliation
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn127:release:Release c481780`** - sn127 released Release c481780
-  - published 2026-12-05T01:16:52Z (was Release 32bbe28)
-- **`sn129:scoring_commit:2026-12-04T19:15:44Z`** - sn129 commit touches scoring: Validators refuse submissions that break the slm rules
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-05T01:43:30Z`** - sn132 commit touches scoring: Show miner UID and software status on the public leaderboard
+- **`sn132:scoring_commit:2026-12-05T07:47:51Z`** - sn132 commit touches scoring: Observe open-ZDR GPU challenges without gating miner admission
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn35:burn_drop:0.700` | 35 | BURN_DROP | 2026-11-28T09:29:51Z | sn35 burn fell 1.000 -> 0.700 - miners can earn again |
-| `sn76:burn_drop:0.950` | 76 | BURN_DROP | 2026-11-28T09:29:51Z | sn76 burn fell 0.999 -> 0.950 - miners can earn again |
-| `sn130:new_subnet:b9604508` | 130 | NEW_SUBNET | 2026-11-28T09:29:51Z | NEW SUBNET sn130 "sha" first seen |
 | `sn71:burn_drop:0.959` | 71 | BURN_DROP | 2026-11-28T17:50:23Z | sn71 burn fell 0.999 -> 0.959 - miners can earn again |
 | `sn91:burn_drop:0.950` | 91 | BURN_DROP | 2026-11-28T17:50:23Z | sn91 burn fell 1.000 -> 0.950 - miners can earn again |
 | `sn2:burn_drop:0.268` | 2 | BURN_DROP | 2026-11-28T23:37:57Z | sn2 burn fell 1.000 -> 0.268 - miners can earn again |
@@ -61,18 +52,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn129:burn_drop:0.000` | 129 | BURN_DROP | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
 | `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
-| `sn25:release:v2026.11.27-1110314090` | 25 | RELEASE | 2026-11-28T09:29:51Z | sn25 released v2026.11.27-1110314090 |
-| `sn25:scoring_commit:2026-11-28T01:57:12Z` | 25 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn25 commit touches scoring: Merge feat/pkg-managed-update-1128: a package-managed miner is update… |
-| `sn35:scoring_commit:2026-11-28T04:12:36Z` | 35 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn35 commit touches scoring: The validator guide says how to publish the Google app, so the YouTub… |
-| `sn37:scoring_commit:2026-11-28T03:05:52Z` | 37 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn37 commit touches scoring: docs: record the runtime 497 serving and funding client verification |
-| `sn56:scoring_commit:2026-11-28T07:30:58Z` | 56 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn56 commit touches scoring: Incoming change: image eval update and harder synthetic image tasks (… |
-| `sn61:scoring_commit:2026-11-28T03:01:20Z` | 61 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn61 commit touches scoring: docs: update the documentation of ada challenge |
-| `sn71:scoring_commit:2026-11-28T06:33:22Z` | 71 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn71 commit touches scoring: Verify registered programs end to end and avoid starting unfunded lane |
-| `sn81:scoring_commit:2026-11-28T04:59:39Z` | 81 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn81 commit touches scoring: Merge pull request #601 from reliquadotai/feat/rl-like-any-task |
-| `sn91:release:worker-v2.1.0-mkt-rc3` | 91 | RELEASE | 2026-11-28T09:29:51Z | sn91 released worker-v2.1.0-mkt-rc3 |
-| `sn91:scoring_commit:2026-11-28T05:25:21Z` | 91 | SCORING_COMMIT | 2026-11-28T09:29:51Z | sn91 commit touches scoring: feat(lanes): miner-visible queue reasons and settled verdicts (WB27) … |
-| `sn111:release:v2.1.0` | 111 | RELEASE | 2026-11-28T09:29:51Z | sn111 released v2.1.0 |
-| `sn117:release:everycli v1.3.5` | 117 | RELEASE | 2026-11-28T09:29:51Z | sn117 released everycli v1.3.5 |
 | `sn25:release:v2026.11.28-1110821730` | 25 | RELEASE | 2026-11-28T17:50:23Z | sn25 released v2026.11.28-1110821730 |
 | `sn91:scoring_commit:2026-11-28T16:13:48Z` | 91 | SCORING_COMMIT | 2026-11-28T17:50:23Z | sn91 commit touches scoring: fix(marketcast): the MarketCast pod runs the validator's shipped rele… |
 | `sn120:scoring_commit:2026-11-28T13:30:30Z` | 120 | SCORING_COMMIT | 2026-11-28T17:50:23Z | sn120 commit touches scoring: Model merge_after_confirm in miner-facing Params |
@@ -210,7 +189,14 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-04T18:23:58Z` | 71 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn71 commit touches scoring: Gate finite evaluation draws on measured case progress |
 | `sn102:release:v0.7.5` | 102 | RELEASE | 2026-12-04T18:59:32Z | sn102 released v0.7.5 |
 | `sn132:scoring_commit:2026-12-04T16:57:25Z` | 132 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn132 commit touches scoring: Merge pull request #1 from kitani-inc/fix/miner-reasoning-effort |
-| `sn37:readme_task_diff:f65f6f7a75609304` | 37 | README_TASK_DIFF | 2026-11-28T09:29:51Z | sn37 README task/scoring sections changed |
+| `sn25:scoring_commit:2026-12-04T22:56:35Z` | 25 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn25 commit touches scoring: Merge harden/update-sigs-1204: the miner's updater checks release sig… |
+| `sn37:scoring_commit:2026-12-04T23:14:41Z` | 37 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn37 commit touches scoring: Show verified managed SAE feedback in status accounting (#49) |
+| `sn70:release:build-v2026.12.04: Merge pull request #2` | 70 | RELEASE | 2026-12-05T01:44:53Z | sn70 released build-v2026.12.04: Merge pull request #238 from fugal-ai/release/v0.13.0 |
+| `sn71:scoring_commit:2026-12-05T00:44:59Z` | 71 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn71 commit touches scoring: Promote the verified vault boot pin |
+| `sn82:scoring_commit:2026-12-04T06:09:10Z` | 82 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn82 commit touches scoring: Refresh signed runtime approvals and verify the audit inventory |
+| `sn127:release:Release c481780` | 127 | RELEASE | 2026-12-05T01:44:53Z | sn127 released Release c481780 |
+| `sn129:scoring_commit:2026-12-04T19:15:44Z` | 129 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn129 commit touches scoring: Validators refuse submissions that break the slm rules |
+| `sn132:scoring_commit:2026-12-05T01:43:30Z` | 132 | SCORING_COMMIT | 2026-12-05T01:44:53Z | sn132 commit touches scoring: Show miner UID and software status on the public leaderboard |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
 | `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |

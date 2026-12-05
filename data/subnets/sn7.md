@@ -1,24 +1,24 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-05T09:51:09Z  |  block: 9655006  |  row_status: ok
+snapshot_utc: 2026-12-05T18:45:13Z  |  block: 9657677  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.051847927 TAO (7.5583907980600005 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 133  |  free: 0
-- subnet age: 12.0 days  |  registered at block 9568319
+- registration cost: 0.1 TAO (14.029 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 154  |  free: 0
+- subnet age: 12.4 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 86.26941577780732** (uid 144) <- the only figure quotable as achievable
-- median_miner_usd_day: 6.272019687629776
-- top_miner_usd_day: 86.26941577780732 (uid 144, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 54.85019355006564** (uid 144) <- the only figure quotable as achievable
+- median_miner_usd_day: 5.436498878203128
+- top_miner_usd_day: 54.85019355006564 (uid 144, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 129  |  gini: 0.5919782296376785  |  top1_share: 0.056517023844074116  |  top10_share: 0.36439732995249513
+- earners: 150  |  gini: 0.5418069601882125  |  top1_share: 0.03799382810351676  |  top10_share: 0.24317883222829909
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,22 +26,22 @@ snapshot_utc: 2026-12-05T09:51:09Z  |  block: 9655006  |  row_status: ok
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 25456 bytes, sha f608ca1c893b9c51
+- README: 27551 bytes, sha da03be29c4410c2e
 - latest release: (none) 
-- last commit: 2026-12-04T05:01:55Z
-- scoring-related commit: miners can get order/position id list fromsigned tensorader api endpoint 2026-12-01T19:35:56Z
+- last commit: 2026-12-05T10:17:29Z
+- scoring-related commit: 10% max DD miners will be eliminated from weighting 2026-12-05T10:17:29Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -1.9472 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -2.7827 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 39.3 (rank 45), confidence 0.85 - hardware requirement unknown
+- score: 39.3 (rank 42), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
 - freshness basis: subnet is 12 days old
 
@@ -71,11 +71,11 @@ snapshot_utc: 2026-12-05T09:51:09Z  |  block: 9655006  |  row_status: ok
 
 ## Intro
 
-Tensorader is a Bittensor subnet for simulated algorithmic trading. Miners submit signed position intents to a shared simulation API; the API marks positions to live market feeds and tracks equity. Validators score each miner's live performance locally (`tas-score/1.5.0`) and set on-chain weights. The API publishes the same formula as score snapshots for the dashboard.
+Tensorader is a Bittensor subnet for simulated algorithmic trading. Miners submit signed position intents to a shared simulation API; the API marks positions to live market feeds and tracks equity. Validators score each miner's live performance locally (`tas-score/1.6.0`) and set on-chain weights. The API publishes the same formula as score snapshots for the dashboard.
 
 Positions travel over **signed HTTPS** to the Tensorader API. Neurons target **Bittensor 11** (`SyncClient` + `SetWeights`); the old Axon/Dendrite/Synapse stack is not used.
 
-The simulation contract is versioned (`0.1.0` / scoring `tas-score/1.5.0`). Public API base:
+The simulation contract is versioned (`0.1.0` / scoring `tas-score/1.6.0`). Public API base:
 
 ```text
 https://tensorader.com/api/v1
@@ -138,7 +138,7 @@ pm2 start neurons/validator.py \
     # --subtensor.network test
 ```
 
-The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.5.0`). Eligible raw scores are normalized and submitted with `set_weights`. If no miner is eligible, `set_weights` is skipped.
+The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.6.0`). Eligible raw scores are normalized and submitted with `set_weights`. If no miner is eligible, `set_weights` is skipped.
 
 
 
@@ -190,4 +190,4 @@ Send that signature in hex, with these headers:
 The only supported pair is `BTCUSDT`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters). If the API has no fresh market price (for example while its exchange feed reconnects), the open is rejected with `price_stale` (503) and nothing is recorded, so resending the same order is safe. Transient errors (`price_stale`, `rate_limited`, `metagraph_unavailable`) carry `retryable: true`, `retry
 ```
 
-_(truncated at 6000 of 25456 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 27551 chars - read the full file at https://github.com/Tensorader/subnet)_

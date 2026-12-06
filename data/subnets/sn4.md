@@ -1,24 +1,24 @@
 # sn4 - Targon (δ)
 
-snapshot_utc: 2026-12-05T18:45:13Z  |  block: 9657677  |  row_status: ok
+snapshot_utc: 2026-12-06T00:38:02Z  |  block: 9659441  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **1.0409392416477203e-05**
-- registration cost: 0.0005 TAO (0.070145 USD), open=True
+- miner_burn: **1.0408926755189896e-05**
+- registration cost: 0.0005 TAO (0.073075 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 15  |  free: 0
-- subnet age: 1145.3 days  |  registered at block 1411451
+- subnet age: 1145.6 days  |  registered at block 1411451
 - weights_version: 70001  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 14509.546160505528** (uid 156) <- the only figure quotable as achievable
-- median_miner_usd_day: 10633.021694837846
-- top_miner_usd_day: 14509.546160505528 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 15117.554576373734** (uid 156) <- the only figure quotable as achievable
+- median_miner_usd_day: 11078.588124349475
+- top_miner_usd_day: 15117.554576373734 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 2  |  gini: 0.18228705710013116  |  top1_share: 0.6822870571001313  |  top10_share: 1.0
+- earners: 2  |  gini: 0.18228705710013138  |  top1_share: 0.6822870571001313  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -27,7 +27,7 @@ snapshot_utc: 2026-12-05T18:45:13Z  |  block: 9657677  |  row_status: ok
 - resolved URL: `https://github.com/manifold-inc/targon`
 - status: **ok** 
 - README: 3254 bytes, sha 3d27a420f8f1eb8b
-- latest release: v2.0.1 2026-09-17T18:38:37Z
+- latest release: v3.0.0 2026-12-05T19:06:35Z
 - last commit: 2026-12-05T18:32:31Z
 - scoring-related commit: update miner doc 2026-07-10T02:38:17Z
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-05T18:45:13Z  |  block: 9657677  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 10624.8025 USD/day  |  payback on registration: 0.0 days
+- net margin: 11070.3689 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 41.0 (rank 37), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
-- components: income 36.62 / freshness 10.5 / resource 11.25 / registration 10.0
-- freshness basis: RELEASE 79d ago
+- score: 55.8 (rank 20), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
+- components: income 36.78 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: RELEASE 0.0d ago
 
 ## On-chain description
 

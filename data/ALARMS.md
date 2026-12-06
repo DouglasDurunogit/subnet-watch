@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-05T18:45:13Z, block 9657677
+# ALARMS - generated 2026-12-06T00:38:02Z, block 9659441
 
-window: first_seen in [2026-12-05T17:30:40Z, 2026-12-05T18:45:40Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-05T23:23:24Z, 2026-12-06T00:38:24Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,39 +9,38 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn76:burn_drop:0.433` | 76 | BURN_DROP | P0 | 2026-12-05T18:45:40Z | sn76 burn fell 1.000 -> 0.433 - miners can earn again |
-| `sn7:scoring_commit:2026-12-05T10:17:29Z` | 7 | SCORING_COMMIT | P1 | 2026-12-05T18:45:40Z | sn7 commit touches scoring: 10% max DD miners will be eliminated from weighting |
-| `sn25:scoring_commit:2026-12-05T16:01:23Z` | 25 | SCORING_COMMIT | P1 | 2026-12-05T18:45:40Z | sn25 commit touches scoring: Merge docs/verify-draw-removed-1203: VALIDATOR.md section 5.1 says wh… |
-| `sn37:scoring_commit:2026-12-05T13:35:58Z` | 37 | SCORING_COMMIT | P1 | 2026-12-05T18:45:40Z | sn37 commit touches scoring: Add a miner-side Qwen eligibility preflight (#50) |
-| `sn71:scoring_commit:2026-12-05T18:26:36Z` | 71 | SCORING_COMMIT | P1 | 2026-12-05T18:45:40Z | sn71 commit touches scoring: Merge pull request #1687 from leadpoet/fix/retain-verified-collection… |
-| `sn111:scoring_commit:2026-12-05T15:51:57Z` | 111 | SCORING_COMMIT | P1 | 2026-12-05T18:45:40Z | sn111 commit touches scoring: Drain active evaluations before Python executor shutdown |
-| `sn7:readme_task_diff:bcbb553825648c3f` | 7 | README_TASK_DIFF | P2 | 2026-12-05T18:45:40Z | sn7 README task/scoring sections changed |
-| `sn37:readme_task_diff:02d95bca55ac25f5` | 37 | README_TASK_DIFF | P2 | 2026-12-05T18:45:40Z | sn37 README task/scoring sections changed |
+| `sn133:burn_drop:0.000` | 133 | BURN_DROP | P0 | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn4:release:v3.0.0` | 4 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn4 released v3.0.0 |
+| `sn42:release:v0.6.35` | 42 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn42 released v0.6.35 |
+| `sn71:scoring_commit:2026-12-05T21:07:04Z` | 71 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2 |
+| `sn76:release:Ormas subnet SDK 0.0.6` | 76 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn76 released Ormas subnet SDK 0.0.6 |
+| `sn111:scoring_commit:2026-12-05T20:50:31Z` | 111 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions |
+| `sn120:scoring_commit:2026-12-05T20:09:52Z` | 120 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn120 commit touches scoring: v2 miner Params: SPRT running score fields |
+| `sn132:scoring_commit:2026-12-05T23:30:48Z` | 132 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti |
 
 ### detail
 
-- **`sn76:burn_drop:0.433`** - sn76 burn fell 1.000 -> 0.433 - miners can earn again
+- **`sn133:burn_drop:0.000`** - sn133 burn fell 1.000 -> 0.000 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn7:scoring_commit:2026-12-05T10:17:29Z`** - sn7 commit touches scoring: 10% max DD miners will be eliminated from weighting
+- **`sn4:release:v3.0.0`** - sn4 released v3.0.0
+  - published 2026-12-05T19:06:35Z (was v2.0.1)
+- **`sn42:release:v0.6.35`** - sn42 released v0.6.35
+  - published 2026-12-06T00:26:34Z (was v0.6.34)
+- **`sn71:scoring_commit:2026-12-05T21:07:04Z`** - sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:scoring_commit:2026-12-05T16:01:23Z`** - sn25 commit touches scoring: Merge docs/verify-draw-removed-1203: VALIDATOR.md section 5.1 says wh…
+- **`sn76:release:Ormas subnet SDK 0.0.6`** - sn76 released Ormas subnet SDK 0.0.6
+  - published 2026-12-05T22:35:25Z (was Ormas subnet SDK 0.0.5)
+- **`sn111:scoring_commit:2026-12-05T20:50:31Z`** - sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:scoring_commit:2026-12-05T13:35:58Z`** - sn37 commit touches scoring: Add a miner-side Qwen eligibility preflight (#50)
+- **`sn120:scoring_commit:2026-12-05T20:09:52Z`** - sn120 commit touches scoring: v2 miner Params: SPRT running score fields
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-05T18:26:36Z`** - sn71 commit touches scoring: Merge pull request #1687 from leadpoet/fix/retain-verified-collection…
+- **`sn132:scoring_commit:2026-12-05T23:30:48Z`** - sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn111:scoring_commit:2026-12-05T15:51:57Z`** - sn111 commit touches scoring: Drain active evaluations before Python executor shutdown
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn7:readme_task_diff:bcbb553825648c3f`** - sn7 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn37:readme_task_diff:02d95bca55ac25f5`** - sn37 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn2:burn_drop:0.268` | 2 | BURN_DROP | 2026-11-28T23:37:57Z | sn2 burn fell 1.000 -> 0.268 - miners can earn again |
 | `sn91:burn_drop:0.959` | 91 | BURN_DROP | 2026-11-29T03:58:57Z | sn91 burn fell 1.000 -> 0.959 - miners can earn again |
 | `sn107:mechanism_added:1to2` | 107 | MECHANISM_ADDED | 2026-11-29T13:15:07Z | sn107 now runs 2 incentive mechanisms (was 1) |
 | `sn131:new_subnet:b9620081` | 131 | NEW_SUBNET | 2026-11-30T13:24:34Z | NEW SUBNET sn131 "ssa" first seen |
@@ -56,11 +55,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn129:burn_drop:0.000` | 129 | BURN_DROP | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
 | `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
-| `sn15:scoring_commit:2026-11-28T22:11:46Z` | 15 | SCORING_COMMIT | 2026-11-28T23:37:57Z | sn15 commit touches scoring: refactor: split validator main.py into cohesive modules and tighten s… |
-| `sn25:release:v2026.11.28-1111074470` | 25 | RELEASE | 2026-11-28T23:37:57Z | sn25 released v2026.11.28-1111074470 |
-| `sn82:scoring_commit:2026-11-28T18:51:11Z` | 82 | SCORING_COMMIT | 2026-11-28T23:37:57Z | sn82 commit touches scoring: Release faster miner reporting, proxy attribution, and daily assignmen |
-| `sn91:scoring_commit:2026-11-28T22:42:54Z` | 91 | SCORING_COMMIT | 2026-11-28T23:37:57Z | sn91 commit touches scoring: feat(eval): scoring pad mask — short histories masked, not edge-padde… |
-| `sn93:scoring_commit:2026-11-28T21:13:06Z` | 93 | SCORING_COMMIT | 2026-11-28T23:37:57Z | sn93 commit touches scoring: feat(validator)!: score briefs as separate requirements with complian… |
+| `sn76:burn_drop:0.433` | 76 | BURN_DROP | 2026-12-05T18:45:40Z | sn76 burn fell 1.000 -> 0.433 - miners can earn again |
 | `sn37:scoring_commit:2026-11-29T02:54:07Z` | 37 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn37 commit touches scoring: feat(miner): review the ServeAxon call at runtime 481 |
 | `sn56:scoring_commit:2026-11-29T03:18:50Z` | 56 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn56 commit touches scoring: Incoming change: place shares that reward beating the boss (#1484) |
 | `sn71:scoring_commit:2026-11-29T03:07:56Z` | 71 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn71 commit touches scoring: Merge pull request #1414 from leadpoet/audit/miner-costs-20261129 |
@@ -203,6 +198,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:release:validator-v0.13.0` | 70 | RELEASE | 2026-12-05T09:51:31Z | sn70 released validator-v0.13.0 |
 | `sn71:scoring_commit:2026-12-05T05:18:13Z` | 71 | SCORING_COMMIT | 2026-12-05T09:51:31Z | sn71 commit touches scoring: Keep frozen evaluation offers out of training slot reconciliation |
 | `sn132:scoring_commit:2026-12-05T07:47:51Z` | 132 | SCORING_COMMIT | 2026-12-05T09:51:31Z | sn132 commit touches scoring: Observe open-ZDR GPU challenges without gating miner admission |
+| `sn7:scoring_commit:2026-12-05T10:17:29Z` | 7 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn7 commit touches scoring: 10% max DD miners will be eliminated from weighting |
+| `sn25:scoring_commit:2026-12-05T16:01:23Z` | 25 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn25 commit touches scoring: Merge docs/verify-draw-removed-1203: VALIDATOR.md section 5.1 says wh… |
+| `sn37:scoring_commit:2026-12-05T13:35:58Z` | 37 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn37 commit touches scoring: Add a miner-side Qwen eligibility preflight (#50) |
+| `sn71:scoring_commit:2026-12-05T18:26:36Z` | 71 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn71 commit touches scoring: Merge pull request #1687 from leadpoet/fix/retain-verified-collection… |
+| `sn111:scoring_commit:2026-12-05T15:51:57Z` | 111 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn111 commit touches scoring: Drain active evaluations before Python executor shutdown |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
 | `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
@@ -223,6 +223,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn131:readme_task_diff:a0ab0ba455cc47fb` | 131 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn131 README task/scoring sections changed |
 | `sn37:readme_task_diff:df75d9b85e9d3466` | 37 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn37 README task/scoring sections changed |
 | `sn131:readme_task_diff:f1794008c420190b` | 131 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn131 README task/scoring sections changed |
+| `sn7:readme_task_diff:bcbb553825648c3f` | 7 | README_TASK_DIFF | 2026-12-05T18:45:40Z | sn7 README task/scoring sections changed |
+| `sn37:readme_task_diff:02d95bca55ac25f5` | 37 | README_TASK_DIFF | 2026-12-05T18:45:40Z | sn37 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

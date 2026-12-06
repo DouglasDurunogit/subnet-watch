@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-06T00:38:02Z, block 9659441
+# ALARMS - generated 2026-12-06T08:16:43Z, block 9661734
 
-window: first_seen in [2026-12-05T23:23:24Z, 2026-12-06T00:38:24Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-06T07:02:08Z, 2026-12-06T08:17:08Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,39 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn133:burn_drop:0.000` | 133 | BURN_DROP | P0 | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn4:release:v3.0.0` | 4 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn4 released v3.0.0 |
-| `sn42:release:v0.6.35` | 42 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn42 released v0.6.35 |
-| `sn71:scoring_commit:2026-12-05T21:07:04Z` | 71 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2 |
-| `sn76:release:Ormas subnet SDK 0.0.6` | 76 | RELEASE | P1 | 2026-12-06T00:38:24Z | sn76 released Ormas subnet SDK 0.0.6 |
-| `sn111:scoring_commit:2026-12-05T20:50:31Z` | 111 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions |
-| `sn120:scoring_commit:2026-12-05T20:09:52Z` | 120 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn120 commit touches scoring: v2 miner Params: SPRT running score fields |
-| `sn132:scoring_commit:2026-12-05T23:30:48Z` | 132 | SCORING_COMMIT | P1 | 2026-12-06T00:38:24Z | sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti |
+| `sn134:new_subnet:b9661734` | 134 | NEW_SUBNET | P0 | 2026-12-06T08:17:08Z | NEW SUBNET sn134 "glagolitic_az" first seen |
+| `sn25:release:v2026.12.5-1117331940` | 25 | RELEASE | P1 | 2026-12-06T08:17:08Z | sn25 released v2026.12.5-1117331940 |
+| `sn82:scoring_commit:2026-12-05T21:18:43Z` | 82 | SCORING_COMMIT | P1 | 2026-12-06T08:17:08Z | sn82 commit touches scoring: Keep validator score evidence under the configured runtime root |
+| `sn92:scoring_commit:2026-12-06T05:27:29Z` | 92 | SCORING_COMMIT | P1 | 2026-12-06T08:17:08Z | sn92 commit touches scoring: Document benchmark-family fidelity in the Miner Kit (#19) |
+| `sn120:scoring_commit:2026-12-06T01:30:22Z` | 120 | SCORING_COMMIT | P1 | 2026-12-06T08:17:08Z | sn120 commit touches scoring: Mark v1 miner docs outdated; label the z bar history on the site (SPRT |
+| `sn132:scoring_commit:2026-12-06T07:34:52Z` | 132 | SCORING_COMMIT | P1 | 2026-12-06T08:17:08Z | sn132 commit touches scoring: Normalize Qwen4 reasoning effort before miner dispatch |
 
 ### detail
 
-- **`sn133:burn_drop:0.000`** - sn133 burn fell 1.000 -> 0.000 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn4:release:v3.0.0`** - sn4 released v3.0.0
-  - published 2026-12-05T19:06:35Z (was v2.0.1)
-- **`sn42:release:v0.6.35`** - sn42 released v0.6.35
-  - published 2026-12-06T00:26:34Z (was v0.6.34)
-- **`sn71:scoring_commit:2026-12-05T21:07:04Z`** - sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2
+- **`sn134:new_subnet:b9661734`** - NEW SUBNET sn134 "glagolitic_az" first seen
+  - burn=0.0 reg=0.091176077 TAO repo=NONE
+- **`sn25:release:v2026.12.5-1117331940`** - sn25 released v2026.12.5-1117331940
+  - published 2026-12-06T05:11:36Z (was v2026.12.3-1115054630)
+- **`sn82:scoring_commit:2026-12-05T21:18:43Z`** - sn82 commit touches scoring: Keep validator score evidence under the configured runtime root
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:release:Ormas subnet SDK 0.0.6`** - sn76 released Ormas subnet SDK 0.0.6
-  - published 2026-12-05T22:35:25Z (was Ormas subnet SDK 0.0.5)
-- **`sn111:scoring_commit:2026-12-05T20:50:31Z`** - sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions
+- **`sn92:scoring_commit:2026-12-06T05:27:29Z`** - sn92 commit touches scoring: Document benchmark-family fidelity in the Miner Kit (#19)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-05T20:09:52Z`** - sn120 commit touches scoring: v2 miner Params: SPRT running score fields
+- **`sn120:scoring_commit:2026-12-06T01:30:22Z`** - sn120 commit touches scoring: Mark v1 miner docs outdated; label the z bar history on the site (SPRT
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-05T23:30:48Z`** - sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti
+- **`sn132:scoring_commit:2026-12-06T07:34:52Z`** - sn132 commit touches scoring: Normalize Qwen4 reasoning effort before miner dispatch
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn91:burn_drop:0.959` | 91 | BURN_DROP | 2026-11-29T03:58:57Z | sn91 burn fell 1.000 -> 0.959 - miners can earn again |
 | `sn107:mechanism_added:1to2` | 107 | MECHANISM_ADDED | 2026-11-29T13:15:07Z | sn107 now runs 2 incentive mechanisms (was 1) |
 | `sn131:new_subnet:b9620081` | 131 | NEW_SUBNET | 2026-11-30T13:24:34Z | NEW SUBNET sn131 "ssa" first seen |
 | `sn55:burn_drop:0.000` | 55 | BURN_DROP | 2026-12-01T04:04:44Z | sn55 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -56,10 +49,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
 | `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
 | `sn76:burn_drop:0.433` | 76 | BURN_DROP | 2026-12-05T18:45:40Z | sn76 burn fell 1.000 -> 0.433 - miners can earn again |
-| `sn37:scoring_commit:2026-11-29T02:54:07Z` | 37 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn37 commit touches scoring: feat(miner): review the ServeAxon call at runtime 481 |
-| `sn56:scoring_commit:2026-11-29T03:18:50Z` | 56 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn56 commit touches scoring: Incoming change: place shares that reward beating the boss (#1484) |
-| `sn71:scoring_commit:2026-11-29T03:07:56Z` | 71 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn71 commit touches scoring: Merge pull request #1414 from leadpoet/audit/miner-costs-20261129 |
-| `sn91:scoring_commit:2026-11-29T02:35:19Z` | 91 | SCORING_COMMIT | 2026-11-29T03:58:57Z | sn91 commit touches scoring: Lane C judge: progress in the validator log, no cut-off while it work… |
+| `sn133:burn_drop:0.000` | 133 | BURN_DROP | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn25:release:v2026.11.28-1111314070` | 25 | RELEASE | 2026-11-29T13:15:07Z | sn25 released v2026.11.28-1111314070 |
 | `sn37:scoring_commit:2026-11-29T11:55:31Z` | 37 | SCORING_COMMIT | 2026-11-29T13:15:07Z | sn37 commit touches scoring: Support managed SAE submissions in the public miner (#40) |
 | `sn42:release:v0.6.29` | 42 | RELEASE | 2026-11-29T13:15:07Z | sn42 released v0.6.29 |
@@ -203,6 +193,13 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn37:scoring_commit:2026-12-05T13:35:58Z` | 37 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn37 commit touches scoring: Add a miner-side Qwen eligibility preflight (#50) |
 | `sn71:scoring_commit:2026-12-05T18:26:36Z` | 71 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn71 commit touches scoring: Merge pull request #1687 from leadpoet/fix/retain-verified-collection… |
 | `sn111:scoring_commit:2026-12-05T15:51:57Z` | 111 | SCORING_COMMIT | 2026-12-05T18:45:40Z | sn111 commit touches scoring: Drain active evaluations before Python executor shutdown |
+| `sn4:release:v3.0.0` | 4 | RELEASE | 2026-12-06T00:38:24Z | sn4 released v3.0.0 |
+| `sn42:release:v0.6.35` | 42 | RELEASE | 2026-12-06T00:38:24Z | sn42 released v0.6.35 |
+| `sn71:scoring_commit:2026-12-05T21:07:04Z` | 71 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2 |
+| `sn76:release:Ormas subnet SDK 0.0.6` | 76 | RELEASE | 2026-12-06T00:38:24Z | sn76 released Ormas subnet SDK 0.0.6 |
+| `sn111:scoring_commit:2026-12-05T20:50:31Z` | 111 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions |
+| `sn120:scoring_commit:2026-12-05T20:09:52Z` | 120 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn120 commit touches scoring: v2 miner Params: SPRT running score fields |
+| `sn132:scoring_commit:2026-12-05T23:30:48Z` | 132 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti |
 | `sn42:readme_task_diff:852da1959359378d` | 42 | README_TASK_DIFF | 2026-11-29T13:15:07Z | sn42 README task/scoring sections changed |
 | `sn42:readme_task_diff:bbc018b89979dd8f` | 42 | README_TASK_DIFF | 2026-11-29T21:24:59Z | sn42 README task/scoring sections changed |
 | `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |

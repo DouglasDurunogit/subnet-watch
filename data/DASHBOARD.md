@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-07T04:41:31Z · block 9667858 · run_status **ok**_
+_snapshot 2026-12-07T16:24:39Z · block 9671372 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 61 of 134
+# 58 of 134
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -15,10 +15,10 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | | count | meaning |
 |---|---:|---|
 | Total subnets | 134 | everything on chain |
-| Pays miners at all | 113 | `miner_burn` < 0.99 |
-| Ranked | 113 | passed every gate |
-| **Positive margin** | **61** | income beats machine cost |
-| New events this window | 9 | see ALARMS.md |
+| Pays miners at all | 112 | `miner_burn` < 0.99 |
+| Ranked | 112 | passed every gate |
+| **Positive margin** | **58** | income beats machine cost |
+| New events this window | 16 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 81 | `████████████████████████████` |
-| 0–0.2 | 6 | `██` |
-| 0.2–0.4 | 7 | `██` |
+| 0 (none) | 78 | `████████████████████████████` |
+| 0–0.2 | 8 | `███` |
+| 0.2–0.4 | 7 | `███` |
 | 0.4–0.6 | 4 | `█` |
 | 0.6–0.8 | 6 | `██` |
 | 0.8–0.99 | 9 | `███` |
-| ≥0.99 dead | 21 | `███████` |
+| ≥0.99 dead | 22 | `████████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 79 | 123 | 154 | cpu-small | 8 | 17% |
-| 2 | sn129 Microtensor | 78.8 | 116 | 190 | cpu-small | 8 | 30% |
-| 3 | sn133 signet | 77.3 | 2,543 | 2,543 = | cpu-small | 1 | 100% |
-| 4 | sn35 TTedu | 73.5 | 811 | 811 = | cpu-small | 5 | 41% |
-| 5 | sn3 Teutonic | 72.1 | 1,397 | 1,397 = | rtx4090* | 4 | 40% |
-| 6 | sn14 Cacheon | 69.5 | 637 | 966 | rtx4090* | 5 | 28% |
-| 7 | sn1 Apex | 68.3 | 441 | 444 | rtx4090* | 4 | 53% |
-| 8 | sn67 Harnyx | 66.1 | 3.65 | 237 | cpu-small | 112 | 25% |
-| 9 | sn111 Claims | 64.9 | 161 | 584 | rtx4090* | 4 | 43% |
-| 10 | sn39 Kokoah | 64.3 | 136 | 720 | rtx4090* | 12 | 43% |
-| 11 | sn107 Minos | 62.1 | 70.19 | 6,023 | cpu-small | 20 | 80% |
-| 12 | sn56 Gradients | 61.9 | 443 | 2,231 | a100-80 | 8 | 37% |
-| 13 | sn28 SayGM | 58.6 | 26.63 | 494 | rtx4090* | 114 | 29% |
-| 14 | sn53 engy | 58.5 | 839 | 5,307 | rtx4090 | 8 | 39% |
-| 15 | sn127 Zils | 57.1 | 15.06 | 30.59 | rtx4090 | 7 | 84% |
-| 16 | sn120 Affine | 56.8 | 16,721 | 16,721 = | rtx4090* | 1 | 100% |
-| 17 | sn4 Targon | 56.7 | 16,046 | 16,046 = | rtx4090* | 2 | 68% |
-| 18 | sn11 TrajectoryRL | 56.5 | 457 | 1,532 | rtx4090* | 7 | 36% |
-| 19 | sn76 Ormas | 53.9 | 5.20 | 18.45 | rtx4090* | 5 | 95% |
-| 20 | sn116 Carbon | 52.9 | 3,219 | 3,219 = | rtx4090* | 2 | 50% |
+| 1 | sn129 Microtensor | 79.4 | 134 | 219 | cpu-small | 8 | 30% |
+| 2 | sn42 CADmind | 79.1 | 124 | 149 | cpu-small | 8 | 16% |
+| 3 | sn35 TTedu | 77.5 | 2,648 | 4,297 | cpu-small | 6 | 34% |
+| 4 | sn3 Teutonic | 72.1 | 1,393 | 2,793 | rtx4090* | 4 | 40% |
+| 5 | sn14 Cacheon | 70.1 | 753 | 1,058 | rtx4090* | 5 | 28% |
+| 6 | sn1 Apex | 68.1 | 426 | 429 | rtx4090* | 4 | 55% |
+| 7 | sn39 Kokoah | 66.6 | 270 | 1,031 | rtx4090* | 11 | 33% |
+| 8 | sn67 Harnyx | 66 | 3.64 | 3.64 = | cpu-small | 208 | 0% |
+| 9 | sn111 Claims | 64.9 | 160 | 582 | rtx4090* | 4 | 43% |
+| 10 | sn107 Minos | 62.1 | 70.22 | 6,025 | cpu-small | 20 | 80% |
+| 11 | sn116 Carbon | 61.6 | 2,112 | 2,112 = | rtx4090* | 5 | 25% |
+| 12 | sn98 NeverPlayAlone | 60.2 | 542 | 542 = | cpu-small | 1 | 100% |
+| 13 | sn53 engy | 58.5 | 841 | 3,369 | rtx4090 | 8 | 39% |
+| 14 | sn28 SayGM | 58.4 | 25.30 | 456 | rtx4090* | 120 | 25% |
+| 15 | sn127 Zils | 57.2 | 15.40 | 31.17 | rtx4090 | 7 | 84% |
+| 16 | sn4 Targon | 56.7 | 15,992 | 15,992 = | rtx4090* | 2 | 68% |
+| 17 | sn11 TrajectoryRL | 56.5 | 458 | 1,537 | rtx4090* | 7 | 36% |
+| 18 | sn120 Affine | 55.1 | 8,326 | 8,326 = | rtx4090* | 2 | 50% |
+| 19 | sn76 Ormas | 53.7 | 4.75 | 17.81 | rtx4090* | 5 | 95% |
+| 20 | sn38 ChronoLLM | 52.1 | 55.61 | 206 | cpu-small | 7 | 52% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,9 +85,9 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 27 |
+| wide (<30%) | 28 |
 | concentrated (30–60%) | 30 |
-| dominated (60–90%) | 23 |
+| dominated (60–90%) | 21 |
 | captured (>90%) | 31 |
 
 ## Hardware evidence quality
@@ -106,21 +106,21 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
-| 2026-12-07T04:42 | sn25 | RELEASE | sn25 released v2026.12.6-1118133970 |
-| 2026-12-07T04:42 | sn46 | BURN_DROP | sn46 burn fell 0.998 -> 0.000 - miners can earn again |
-| 2026-12-07T04:42 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: HOLD DAH-6812 - [P4] Validator port probe |
-| 2026-12-07T04:42 | sn63 | README_TASK_DIFF | sn63 README task/scoring sections changed |
-| 2026-12-07T04:42 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
-| 2026-12-07T04:42 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Verify the full standing charge before tr |
-| 2026-12-07T04:42 | sn117 | SCORING_COMMIT | sn117 commit touches scoring: Verify Vivix credential discovery includ |
-| 2026-12-07T04:42 | sn120 | SCORING_COMMIT | sn120 commit touches scoring: Miner Params: queue drop-at-turn field |
-| 2026-12-07T04:42 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Stage wallet-neutral open routing and re |
-| 2026-12-06T23:31 | sn25 | RELEASE | sn25 released v2026.12.6-1117866130 |
-| 2026-12-06T23:31 | sn42 | RELEASE | sn42 released v0.6.38 |
-| 2026-12-06T23:31 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: validator: a review bundle in state faile |
-| 2026-12-06T23:31 | sn63 | SCORING_COMMIT | sn63 commit touches scoring: Added Breaking BTC Challenge |
-| 2026-12-06T23:31 | sn71 | BURN_DROP | sn71 burn fell 1.000 -> 0.705 - miners can earn again |
-| 2026-12-06T23:31 | sn76 | RELEASE | sn76 released Ormas subnet SDK 0.0.7 |
+| 2026-12-07T16:25 | sn3 | SCORING_COMMIT | sn3 commit touches scoring: Add support for coldkeys in evaluation dis |
+| 2026-12-07T16:25 | sn7 | SCORING_COMMIT | sn7 commit touches scoring: validators burn mining emission for mining |
+| 2026-12-07T16:25 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: Notice of December 7: the epoch 8 late-bi |
+| 2026-12-07T16:25 | sn42 | RELEASE | sn42 released v0.6.42 |
+| 2026-12-07T16:25 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: release 0.6.41: a miner asks for the verd |
+| 2026-12-07T16:25 | sn42 | README_TASK_DIFF | sn42 README task/scoring sections changed |
+| 2026-12-07T16:25 | sn51 | RELEASE | sn51 released validator-v2026.12.07 |
+| 2026-12-07T16:25 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: Validator: unattended Sysbox upgrade on h |
+| 2026-12-07T16:25 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Add preference and distillation tasks to  |
+| 2026-12-07T16:25 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
+| 2026-12-07T16:25 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Backfill verified Inkling correction arch |
+| 2026-12-07T16:25 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: Merge pull request #705 from reliquadotai |
+| 2026-12-07T16:25 | sn92 | RELEASE | sn92 released Yardstick near-top ranking Kit (7 December reporting upd |
+| 2026-12-07T16:25 | sn94 | SCORING_COMMIT | sn94 commit touches scoring: Fail closed in CVM hardware attestation v |
+| 2026-12-07T16:25 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Exclude delayed self-traffic rewards and |
 
 ---
 

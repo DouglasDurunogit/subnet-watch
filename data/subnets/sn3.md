@@ -1,24 +1,24 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-07T04:41:31Z  |  block: 9667858  |  row_status: ok
+snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (155.15999984484 USD), open=True
+- registration cost: 0.999999999 TAO (155.08999984491 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
-- subnet age: 764.2 days  |  registered at block 4165565
+- subnet age: 764.7 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1404.8739122148484** (uid 144) <- the only figure quotable as achievable
-- median_miner_usd_day: 1404.8739122148484
-- top_miner_usd_day: 2809.640639420754 (uid 239, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 2801.3955447698927** (uid 239) <- the only figure quotable as achievable
+- median_miner_usd_day: 1400.7512076183184
+- top_miner_usd_day: 2801.3955447698927 (uid 239, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 4  |  gini: 0.14999084444715738  |  top1_share: 0.3999908444471572  |  top10_share: 1.0
+- earners: 4  |  gini: 0.14999084444715738  |  top1_share: 0.39999084444715727  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -28,22 +28,22 @@ snapshot_utc: 2026-12-07T04:41:31Z  |  block: 9667858  |  row_status: ok
 - status: **ok** 
 - README: 8133 bytes, sha 13d2886c59eaccfe
 - latest release: (none) 
-- last commit: 2026-12-04T14:19:06Z
-- scoring-related commit: Keep Horizon scoring during MiMo checkpoint downloads 2026-12-04T14:19:06Z
+- last commit: 2026-12-07T13:48:46Z
+- scoring-related commit: Add support for coldkeys in evaluation display and improve audit quer… 2026-12-07T10:01:04Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1396.6547 USD/day  |  payback on registration: 0.11 days
+- net margin: 1392.532 USD/day  |  payback on registration: 0.11 days
 
 ## Score
 
 - gate: **OK** 
-- score: 72.1 (rank 5), confidence 0.85 - hardware requirement unknown
-- components: income 28.61 / freshness 35.0 / resource 11.25 / registration 9.96
-- freshness basis: SCORING_COMMIT 2.4d ago
+- score: 72.1 (rank 4), confidence 0.85 - hardware requirement unknown
+- components: income 28.6 / freshness 35.0 / resource 11.25 / registration 9.96
+- freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description
 

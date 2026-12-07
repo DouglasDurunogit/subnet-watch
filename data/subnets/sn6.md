@@ -1,24 +1,24 @@
 # sn6 - Numinous (ζ)
 
-snapshot_utc: 2026-12-07T04:41:31Z  |  block: 9667858  |  row_status: ok
+snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.2 TAO (31.032 USD), open=True
+- registration cost: 0.2 TAO (31.018 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 166  |  free: 0
-- subnet age: 895.5 days  |  registered at block 3219949
+- subnet age: 896.0 days  |  registered at block 3219949
 - weights_version: 4000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 32.6435897420684** (uid 15) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.026293668741094164
-- top_miner_usd_day: 83.3509299092685 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 32.67474354304232** (uid 15) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.026318762418882254
+- top_miner_usd_day: 83.43047686785675 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 153  |  gini: 0.884855783272747  |  top1_share: 0.09686043846917732  |  top10_share: 0.6565426628981743
+- earners: 153  |  gini: 0.8848557832727466  |  top1_share: 0.09686043846917729  |  top10_share: 0.6565426628981742
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -41,9 +41,9 @@ snapshot_utc: 2026-12-07T04:41:31Z  |  block: 9667858  |  row_status: ok
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 86), confidence 0.85 - hardware requirement unknown
+- score: 27.4 (rank 85), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
-- freshness basis: README_TASK_DIFF 10d ago
+- freshness basis: README_TASK_DIFF 11d ago
 
 ## On-chain description
 

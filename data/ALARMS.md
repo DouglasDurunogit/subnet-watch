@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-06T23:31:20Z, block 9666307
+# ALARMS - generated 2026-12-07T04:41:31Z, block 9667858
 
-window: first_seen in [2026-12-06T22:16:49Z, 2026-12-06T23:31:49Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-07T03:27:00Z, 2026-12-07T04:42:00Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,36 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn71:burn_drop:0.705` | 71 | BURN_DROP | P0 | 2026-12-06T23:31:49Z | sn71 burn fell 1.000 -> 0.705 - miners can earn again |
-| `sn25:release:v2026.12.6-1117866130` | 25 | RELEASE | P1 | 2026-12-06T23:31:49Z | sn25 released v2026.12.6-1117866130 |
-| `sn42:release:v0.6.38` | 42 | RELEASE | P1 | 2026-12-06T23:31:49Z | sn42 released v0.6.38 |
-| `sn42:scoring_commit:2026-12-06T20:43:53Z` | 42 | SCORING_COMMIT | P1 | 2026-12-06T23:31:49Z | sn42 commit touches scoring: validator: a review bundle in state failed counts as a try, so a dead… |
-| `sn63:scoring_commit:2026-12-06T22:53:37Z` | 63 | SCORING_COMMIT | P1 | 2026-12-06T23:31:49Z | sn63 commit touches scoring: Added Breaking BTC Challenge |
-| `sn76:release:Ormas subnet SDK 0.0.7` | 76 | RELEASE | P1 | 2026-12-06T23:31:49Z | sn76 released Ormas subnet SDK 0.0.7 |
-| `sn92:release:Yardstick near-top ranking Kit` | 92 | RELEASE | P1 | 2026-12-06T23:31:49Z | sn92 released Yardstick near-top ranking Kit |
-| `sn132:scoring_commit:2026-12-06T23:14:56Z` | 132 | SCORING_COMMIT | P1 | 2026-12-06T23:31:49Z | sn132 commit touches scoring: Count independent registered owners when ramping GPU rewards |
-| `sn133:scoring_commit:2026-12-06T18:47:08Z` | 133 | SCORING_COMMIT | P1 | 2026-12-06T23:31:49Z | sn133 commit touches scoring: Exclude over-ceiling scores from winning (private max_winning_score) … |
+| `sn46:burn_drop:0.000` | 46 | BURN_DROP | P0 | 2026-12-07T04:42:00Z | sn46 burn fell 0.998 -> 0.000 - miners can earn again |
+| `sn25:release:v2026.12.6-1118133970` | 25 | RELEASE | P1 | 2026-12-07T04:42:00Z | sn25 released v2026.12.6-1118133970 |
+| `sn51:scoring_commit:2026-12-07T04:22:16Z` | 51 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn51 commit touches scoring: HOLD DAH-6812 - [P4] Validator port probes in their own process, with… |
+| `sn67:scoring_commit:2026-12-07T02:41:00Z` | 67 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261207.post1 |
+| `sn71:scoring_commit:2026-12-07T00:22:49Z` | 71 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn71 commit touches scoring: Verify the full standing charge before training reservation and dispat |
+| `sn117:scoring_commit:2026-12-02T15:13:29Z` | 117 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn117 commit touches scoring: Verify Vivix credential discovery includes the three HD contracts |
+| `sn120:scoring_commit:2026-12-07T03:12:28Z` | 120 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn120 commit touches scoring: Miner Params: queue drop-at-turn field |
+| `sn132:scoring_commit:2026-12-07T04:37:06Z` | 132 | SCORING_COMMIT | P1 | 2026-12-07T04:42:00Z | sn132 commit touches scoring: Stage wallet-neutral open routing and rewards on matched serving evid… |
+| `sn63:readme_task_diff:a34a553df0c88735` | 63 | README_TASK_DIFF | P2 | 2026-12-07T04:42:00Z | sn63 README task/scoring sections changed |
 
 ### detail
 
-- **`sn71:burn_drop:0.705`** - sn71 burn fell 1.000 -> 0.705 - miners can earn again
+- **`sn46:burn_drop:0.000`** - sn46 burn fell 0.998 -> 0.000 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn25:release:v2026.12.6-1117866130`** - sn25 released v2026.12.6-1117866130
-  - published 2026-12-06T20:02:05Z (was v2026.12.6-1117746850)
-- **`sn42:release:v0.6.38`** - sn42 released v0.6.38
-  - published 2026-12-06T21:09:13Z (was v0.6.37)
-- **`sn42:scoring_commit:2026-12-06T20:43:53Z`** - sn42 commit touches scoring: validator: a review bundle in state failed counts as a try, so a dead…
+- **`sn25:release:v2026.12.6-1118133970`** - sn25 released v2026.12.6-1118133970
+  - published 2026-12-07T03:28:18Z (was v2026.12.6-1117866130)
+- **`sn51:scoring_commit:2026-12-07T04:22:16Z`** - sn51 commit touches scoring: HOLD DAH-6812 - [P4] Validator port probes in their own process, with…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn63:scoring_commit:2026-12-06T22:53:37Z`** - sn63 commit touches scoring: Added Breaking BTC Challenge
+- **`sn67:scoring_commit:2026-12-07T02:41:00Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261207.post1
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:release:Ormas subnet SDK 0.0.7`** - sn76 released Ormas subnet SDK 0.0.7
-  - published 2026-12-06T19:37:41Z (was Ormas subnet SDK 0.0.6)
-- **`sn92:release:Yardstick near-top ranking Kit`** - sn92 released Yardstick near-top ranking Kit
-  - published 2026-12-06T19:26:12Z (was v1.2.0-rc11.post8.19)
-- **`sn132:scoring_commit:2026-12-06T23:14:56Z`** - sn132 commit touches scoring: Count independent registered owners when ramping GPU rewards
+- **`sn71:scoring_commit:2026-12-07T00:22:49Z`** - sn71 commit touches scoring: Verify the full standing charge before training reservation and dispat
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn133:scoring_commit:2026-12-06T18:47:08Z`** - sn133 commit touches scoring: Exclude over-ceiling scores from winning (private max_winning_score) …
+- **`sn117:scoring_commit:2026-12-02T15:13:29Z`** - sn117 commit touches scoring: Verify Vivix credential discovery includes the three HD contracts
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn120:scoring_commit:2026-12-07T03:12:28Z`** - sn120 commit touches scoring: Miner Params: queue drop-at-turn field
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn132:scoring_commit:2026-12-07T04:37:06Z`** - sn132 commit touches scoring: Stage wallet-neutral open routing and rewards on matched serving evid…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn63:readme_task_diff:a34a553df0c88735`** - sn63 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -60,10 +60,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn133:burn_drop:0.000` | 133 | BURN_DROP | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn134:new_subnet:b9661734` | 134 | NEW_SUBNET | 2026-12-06T08:17:08Z | NEW SUBNET sn134 "glagolitic_az" first seen |
 | `sn70:burn_drop:0.787` | 70 | BURN_DROP | 2026-12-06T17:21:56Z | sn70 burn fell 1.000 -> 0.787 - miners can earn again |
-| `sn11:release:v1.0.1` | 11 | RELEASE | 2026-11-30T02:52:47Z | sn11 released v1.0.1 |
-| `sn11:scoring_commit:2026-11-30T01:50:56Z` | 11 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn11 commit touches scoring: Validator v1.0.1: one version everywhere (heartbeats report 1.0.1, no… |
-| `sn39:scoring_commit:2026-11-30T02:12:53Z` | 39 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn39 commit touches scoring: say the volume reward counts a day's fees on that day from 2026-11-30 |
-| `sn71:scoring_commit:2026-11-30T02:22:19Z` | 71 | SCORING_COMMIT | 2026-11-30T02:52:47Z | sn71 commit touches scoring: Hold undispatchable hosted student draws before miner reservations |
+| `sn71:burn_drop:0.705` | 71 | BURN_DROP | 2026-12-06T23:31:49Z | sn71 burn fell 1.000 -> 0.705 - miners can earn again |
 | `sn14:scoring_commit:2026-11-30T12:26:30Z` | 14 | SCORING_COMMIT | 2026-11-30T13:24:34Z | sn14 commit touches scoring: docs: verify the eval-cost wallet before paying |
 | `sn27:scoring_commit:2026-11-30T06:20:17Z` | 27 | SCORING_COMMIT | 2026-11-30T13:24:34Z | sn27 commit touches scoring: Merge pull request #3 from Komms-protocol/task/release-key |
 | `sn32:scoring_commit:2026-11-30T04:09:20Z` | 32 | SCORING_COMMIT | 2026-11-30T13:24:34Z | sn32 commit touches scoring: humanizer/: sync with the evaluator (ChervovNikita/humanizer_eval@72e… |
@@ -204,7 +201,14 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn92:scoring_commit:2026-12-06T14:14:06Z` | 92 | SCORING_COMMIT | 2026-12-06T17:21:56Z | sn92 commit touches scoring: Verify D1 recipe and source pins in Forecast reader |
 | `sn93:scoring_commit:2026-12-06T15:35:06Z` | 93 | SCORING_COMMIT | 2026-12-06T17:21:56Z | sn93 commit touches scoring: feat(validator): run the prompt-injection audit on Decider v1.2 inste… |
 | `sn129:scoring_commit:2026-12-06T11:19:15Z` | 129 | SCORING_COMMIT | 2026-12-06T17:21:56Z | sn129 commit touches scoring: Grade without the probe, scale uncapped scores, hold the second call … |
-| `sn39:readme_task_diff:be53f5c900ae8b04` | 39 | README_TASK_DIFF | 2026-11-30T02:52:47Z | sn39 README task/scoring sections changed |
+| `sn25:release:v2026.12.6-1117866130` | 25 | RELEASE | 2026-12-06T23:31:49Z | sn25 released v2026.12.6-1117866130 |
+| `sn42:release:v0.6.38` | 42 | RELEASE | 2026-12-06T23:31:49Z | sn42 released v0.6.38 |
+| `sn42:scoring_commit:2026-12-06T20:43:53Z` | 42 | SCORING_COMMIT | 2026-12-06T23:31:49Z | sn42 commit touches scoring: validator: a review bundle in state failed counts as a try, so a dead… |
+| `sn63:scoring_commit:2026-12-06T22:53:37Z` | 63 | SCORING_COMMIT | 2026-12-06T23:31:49Z | sn63 commit touches scoring: Added Breaking BTC Challenge |
+| `sn76:release:Ormas subnet SDK 0.0.7` | 76 | RELEASE | 2026-12-06T23:31:49Z | sn76 released Ormas subnet SDK 0.0.7 |
+| `sn92:release:Yardstick near-top ranking Kit` | 92 | RELEASE | 2026-12-06T23:31:49Z | sn92 released Yardstick near-top ranking Kit |
+| `sn132:scoring_commit:2026-12-06T23:14:56Z` | 132 | SCORING_COMMIT | 2026-12-06T23:31:49Z | sn132 commit touches scoring: Count independent registered owners when ramping GPU rewards |
+| `sn133:scoring_commit:2026-12-06T18:47:08Z` | 133 | SCORING_COMMIT | 2026-12-06T23:31:49Z | sn133 commit touches scoring: Exclude over-ceiling scores from winning (private max_winning_score) … |
 | `sn7:readme_task_diff:505181cfe907e7ad` | 7 | README_TASK_DIFF | 2026-12-01T04:04:44Z | sn7 README task/scoring sections changed |
 | `sn7:readme_task_diff:259b5f72f32b3e3e` | 7 | README_TASK_DIFF | 2026-12-01T22:31:33Z | sn7 README task/scoring sections changed |
 | `sn35:readme_task_diff:6e0492b9cd2029cf` | 35 | README_TASK_DIFF | 2026-12-01T22:31:33Z | sn35 README task/scoring sections changed |

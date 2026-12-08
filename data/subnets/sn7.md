@@ -1,49 +1,49 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
+snapshot_utc: 2026-12-08T05:19:12Z  |  block: 9675245  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **1.0**  <- 100% burn: miners earn NOTHING here
-- registration cost: 0.115098409 TAO (17.85061225181 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 4  |  free: 0
-- subnet age: 14.3 days  |  registered at block 9568319
+- miner_burn: **0.0**
+- registration cost: 0.2 TAO (30.694000000000003 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 25  |  free: 0
+- subnet age: 14.9 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: [UNKNOWN]** (uid [UNKNOWN]) <- the only figure quotable as achievable
-- median_miner_usd_day: 1503.5226261603723
-- top_miner_usd_day: 1503.5226261603723 (uid 0, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 107.00730098353625** (uid 57) <- the only figure quotable as achievable
+- median_miner_usd_day: 70.2242374974196
+- top_miner_usd_day: 107.00730098353625 (uid 57, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 1  |  gini: 0.0  |  top1_share: 1.0  |  top10_share: 1.0
-- owner_incentive_share: 1.0 (independent check on miner_burn; disagreement 0.0)
+- earners: 21  |  gini: 0.13670663082320078  |  top1_share: 0.07330250446408132  |  top10_share: 0.574119011644766
+- owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 27551 bytes, sha da03be29c4410c2e
+- README: 27813 bytes, sha bd8737d5fdfeb6a7
 - latest release: (none) 
-- last commit: 2026-12-07T12:23:39Z
-- scoring-related commit: validators burn mining emission for mining stop period 2026-12-07T12:23:39Z
+- last commit: 2026-12-07T19:52:36Z
+- scoring-related commit: emission to top 21 miners 2026-12-07T19:14:40Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: [UNKNOWN] USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: 62.0051 USD/day  |  payback on registration: 0.5 days
 
 ## Score
 
-- gate: **BLOCKED:burn** - miner_burn=1.000 - 100.0% of miner emission is withheld by owner-controlled hotkeys, so miners earn nothing here
-- score: [UNKNOWN] (rank -), confidence [UNKNOWN] 
-- components: income [UNKNOWN] / freshness [UNKNOWN] / resource [UNKNOWN] / registration [UNKNOWN]
-- freshness basis: -
+- gate: **OK** 
+- score: 61.6 (rank 13), confidence 0.85 - hardware requirement unknown
+- components: income 16.37 / freshness 35.0 / resource 11.25 / registration 9.83
+- freshness basis: subnet is 15 days old
 
 ## On-chain description
 
@@ -71,11 +71,11 @@ snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
 
 ## Intro
 
-Tensorader is a Bittensor subnet for simulated algorithmic trading. Miners submit signed position intents to a shared simulation API; the API marks positions to live market feeds and tracks equity. Validators score each miner's live performance locally (`tas-score/1.6.0`) and set on-chain weights. The API publishes the same formula as score snapshots for the dashboard.
+Tensorader is a Bittensor subnet for simulated algorithmic trading. Miners submit signed position intents to a shared simulation API; the API marks positions to live market feeds and tracks equity. Validators score each miner's live performance locally (`tas-score/1.7.0`) and set on-chain weights. The API publishes the same formula as score snapshots for the dashboard.
 
 Positions travel over **signed HTTPS** to the Tensorader API. Neurons target **Bittensor 11** (`SyncClient` + `SetWeights`); the old Axon/Dendrite/Synapse stack is not used.
 
-The simulation contract is versioned (`0.1.0` / scoring `tas-score/1.6.0`). Public API base:
+The simulation contract is versioned (`0.1.0` / scoring `tas-score/1.7.0`). Public API base:
 
 ```text
 https://tensorader.com/api/v1
@@ -138,7 +138,7 @@ pm2 start neurons/validator.py \
     # --subtensor.network test
 ```
 
-The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.6.0`). Eligible raw scores are normalized and submitted with `set_weights`. If no miner is eligible, `set_weights` is skipped.
+The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.7.0`). The top 21 eligible raw scores are normalized and submitted with `set_weights`; every other UID gets 0. If no miner is eligible, `set_weights` is skipped.
 
 
 
@@ -155,7 +155,7 @@ The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, an
 
 ## Mining
 
-After on-chain registration, the API discovers miners automatically by syncing the subnet metagraph (hotkey, coldkey, uid). Miner rows come from that sync. Each miner runs a pluggable strategy that emits zero or more signed position commands. The simulation API fills limits against live market feeds (for example Binance), marks open positions, and tracks equity.
+After on-chain registration, the API discovers miners automatically by syncing the subnet metagraph (hotkey, coldkey, uid). Miner rows come from that sync. Each miner runs a pluggable strategy that emits zero or more signed position commands. The simulation API fills limits against the live Hyperliquid BTC perp (mark and best bid/ask over its websocket), marks open positions, and tracks equity.
 
 The bundled miner (`neurons/miner.py`) signs every request with the wallet hotkey. A custom client posts to the same routes. Base URL:
 
@@ -187,7 +187,7 @@ Send that signature in hex, with these headers:
 | `X-Tensorader-Signature` | Hex signature of the message |
 | `Idempotency-Key` | Required on `POST /positions`. Reuse it to replay the same body safely |
 
-The only supported pair is `BTCUSDT`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters). If the API has no fresh market price (for example while its exchange feed reconnects), the open is rejected with `price_stale` (503) and nothing is recorded, so resending the same order is safe. Transient errors (`price_stale`, `rate_limited`, `metagraph_unavailable`) carry `retryable: true`, `retry
+The only supported pair is `BTCUSDC`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters). If the API has no fresh market price (for example while its exchange feed reconnects), the open is rejected with `price_stale` (503) and nothing is recorded, so resending the same order is safe. Transient errors (`price_stale`, `rat
 ```
 
-_(truncated at 6000 of 27551 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 27813 chars - read the full file at https://github.com/Tensorader/subnet)_

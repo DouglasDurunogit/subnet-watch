@@ -1,20 +1,20 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
+snapshot_utc: 2026-12-08T05:19:12Z  |  block: 9675245  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (155.08999984491 USD), open=True
+- registration cost: 1.085451814 TAO (166.58428989458 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
-- subnet age: 764.7 days  |  registered at block 4165565
+- subnet age: 765.2 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 2801.3955447698927** (uid 239) <- the only figure quotable as achievable
-- median_miner_usd_day: 1400.7512076183184
-- top_miner_usd_day: 2801.3955447698927 (uid 239, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 2763.993282948806** (uid 239) <- the only figure quotable as achievable
+- median_miner_usd_day: 1382.0493632781443
+- top_miner_usd_day: 2763.993282948806 (uid 239, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-07T16:24:39Z  |  block: 9671372  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1392.532 USD/day  |  payback on registration: 0.11 days
+- net margin: 1373.8302 USD/day  |  payback on registration: 0.12 days
 
 ## Score
 
 - gate: **OK** 
-- score: 72.1 (rank 4), confidence 0.85 - hardware requirement unknown
-- components: income 28.6 / freshness 35.0 / resource 11.25 / registration 9.96
-- freshness basis: SCORING_COMMIT 0.0d ago
+- score: 72.0 (rank 4), confidence 0.85 - hardware requirement unknown
+- components: income 28.54 / freshness 35.0 / resource 11.25 / registration 9.96
+- freshness basis: SCORING_COMMIT 0.5d ago
 
 ## On-chain description
 

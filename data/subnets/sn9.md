@@ -1,24 +1,24 @@
 # sn9 - iota (ι)
 
-snapshot_utc: 2026-12-08T16:59:51Z  |  block: 9678748  |  row_status: ok
+snapshot_utc: 2026-12-09T02:31:04Z  |  block: 9681604  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.07537 USD), open=True
+- registration cost: 0.0005 TAO (0.074365 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 14  |  free: 0
-- subnet age: 1137.4 days  |  registered at block 1489797
+- subnet age: 1137.8 days  |  registered at block 1489797
 - weights_version: 4062  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 5333.187711162791** (uid 171) <- the only figure quotable as achievable
-- median_miner_usd_day: 5333.187711162791
-- top_miner_usd_day: 5333.187711162791 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 2124.4507181746903** (uid 171) <- the only figure quotable as achievable
+- median_miner_usd_day: 5311.04575283666
+- top_miner_usd_day: 8497.640787498627 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 2  |  gini: 0.0  |  top1_share: 0.5  |  top10_share: 1.0
+- earners: 2  |  gini: 0.2999969481490521  |  top1_share: 0.7999969481490523  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -27,7 +27,7 @@ snapshot_utc: 2026-12-08T16:59:51Z  |  block: 9678748  |  row_status: ok
 - resolved URL: `https://github.com/macrocosm-os/iota`
 - status: **ok** 
 - README: 3272 bytes, sha 345999280406c0a7
-- latest release: v4.14.0 2026-11-01T09:01:19Z
+- latest release: v4.14.2 2026-12-08T17:39:38Z
 - last commit: 2026-11-01T09:01:15Z
 - scoring-related commit: (none) 
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-08T16:59:51Z  |  block: 9678748  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 5324.9685 USD/day  |  payback on registration: 0.0 days
+- net margin: 2116.2315 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 39.4 (rank 50), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
-- components: income 33.89 / freshness 10.5 / resource 11.25 / registration 10.0
-- freshness basis: RELEASE 37d ago
+- score: 51.9 (rank 24), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
+- components: income 30.25 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: RELEASE 0.0d ago
 
 ## On-chain description
 

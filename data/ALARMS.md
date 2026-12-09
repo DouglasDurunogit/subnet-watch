@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-09T02:31:04Z, block 9681604
+# ALARMS - generated 2026-12-09T15:34:32Z, block 9685521
 
-window: first_seen in [2026-12-09T01:16:37Z, 2026-12-09T02:31:37Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-09T14:20:01Z, 2026-12-09T15:35:01Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,42 +9,54 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn9:release:v4.14.2` | 9 | RELEASE | P1 | 2026-12-09T02:31:37Z | sn9 released v4.14.2 |
-| `sn25:release:v2026.12.8-1119783590` | 25 | RELEASE | P1 | 2026-12-09T02:31:37Z | sn25 released v2026.12.8-1119783590 |
-| `sn53:scoring_commit:2026-12-09T00:55:38Z` | 53 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn53 commit touches scoring: Merge pull request #74 from hanlinai/feat/tee-miner-dp-rank |
-| `sn71:scoring_commit:2026-12-09T00:39:50Z` | 71 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn71 commit touches scoring: Add SN71 GTM workflow evaluation rosters and approve 888/889 queue sc… |
-| `sn78:scoring_commit:2026-12-08T18:25:42Z` | 78 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn78 commit touches scoring: README: subnet 78 on mainnet, outside miners live since 2026-12-08 |
-| `sn82:scoring_commit:2026-12-08T09:13:07Z` | 82 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn82 commit touches scoring: Validate real owner attribution and preserve published journal identi… |
-| `sn90:release:v1.5.0` | 90 | RELEASE | P1 | 2026-12-09T02:31:37Z | sn90 released v1.5.0 |
-| `sn90:scoring_commit:2026-12-08T19:33:50Z` | 90 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn90 commit touches scoring: feat(validator): v1.5.0 — SDK 11.3.8, digest-pinned base, emission an… |
-| `sn117:scoring_commit:2026-12-08T22:09:46Z` | 117 | SCORING_COMMIT | P1 | 2026-12-09T02:31:37Z | sn117 commit touches scoring: Include the Pika contract in worker images and verify coordinator cat… |
-| `sn82:readme_task_diff:d7da46d01fff320c` | 82 | README_TASK_DIFF | P2 | 2026-12-09T02:31:37Z | sn82 README task/scoring sections changed |
-| `sn90:readme_task_diff:713bced31bafb970` | 90 | README_TASK_DIFF | P2 | 2026-12-09T02:31:37Z | sn90 README task/scoring sections changed |
+| `sn23:burn_drop:0.000` | 23 | BURN_DROP | P0 | 2026-12-09T15:35:01Z | sn23 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn130:burn_drop:0.000` | 130 | BURN_DROP | P0 | 2026-12-09T15:35:01Z | sn130 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn25:release:v2026.12.8-1119934620` | 25 | RELEASE | P1 | 2026-12-09T15:35:01Z | sn25 released v2026.12.8-1119934620 |
+| `sn25:scoring_commit:2026-12-09T03:47:43Z` | 25 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn25 commit touches scoring: Add cli/operatorlist: the owner's tool to sign and verify the operato… |
+| `sn42:release:v0.6.44` | 42 | RELEASE | P1 | 2026-12-09T15:35:01Z | sn42 released v0.6.44 |
+| `sn42:scoring_commit:2026-12-08T15:42:33Z` | 42 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn42 commit touches scoring: miner: a model provider's error is never submitted as the builder's s… |
+| `sn51:release:lium-protocol-v2.20.0` | 51 | RELEASE | P1 | 2026-12-09T15:35:01Z | sn51 released lium-protocol-v2.20.0 |
+| `sn51:scoring_commit:2026-12-09T13:32:28Z` | 51 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn51 commit touches scoring: DAH-7308 - [P1] Validator: a gone pod container is read as absent on … |
+| `sn67:scoring_commit:2026-12-09T02:31:46Z` | 67 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261209.post1 |
+| `sn71:scoring_commit:2026-12-09T13:08:01Z` | 71 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn71 commit touches scoring: Exempt evaluation route sets from P8 correction_pair check (#1759) |
+| `sn78:scoring_commit:2026-12-09T10:40:17Z` | 78 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn78 commit touches scoring: Docs: subnet 78 on mainnet, testnet 554 kept current, validator TDX f… |
+| `sn81:scoring_commit:2026-12-09T14:16:03Z` | 81 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn81 commit touches scoring: Retry validated payout extrinsics after archive BadProof |
+| `sn111:scoring_commit:2026-12-09T06:12:06Z` | 111 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn111 commit touches scoring: Use parallel verification with the standard duplicate-appeal backend |
+| `sn116:scoring_commit:2026-12-09T13:32:23Z` | 116 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn116 commit touches scoring: Enable SN116 Carbon-JAX v3 challenges in Control Center, published_ex… |
+| `sn132:scoring_commit:2026-12-09T06:03:14Z` | 132 | SCORING_COMMIT | P1 | 2026-12-09T15:35:01Z | sn132 commit touches scoring: Merge pull request #16 from kitani-inc/codex/miner-pages |
 
 ### detail
 
-- **`sn9:release:v4.14.2`** - sn9 released v4.14.2
-  - published 2026-12-08T17:39:38Z (was v4.14.0)
-- **`sn25:release:v2026.12.8-1119783590`** - sn25 released v2026.12.8-1119783590
-  - published 2026-12-09T01:18:48Z (was v2026.12.8-1119217940)
-- **`sn53:scoring_commit:2026-12-09T00:55:38Z`** - sn53 commit touches scoring: Merge pull request #74 from hanlinai/feat/tee-miner-dp-rank
+- **`sn23:burn_drop:0.000`** - sn23 burn fell 1.000 -> 0.000 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn130:burn_drop:0.000`** - sn130 burn fell 1.000 -> 0.000 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn25:release:v2026.12.8-1119934620`** - sn25 released v2026.12.8-1119934620
+  - published 2026-12-09T05:29:55Z (was v2026.12.8-1119783590)
+- **`sn25:scoring_commit:2026-12-09T03:47:43Z`** - sn25 commit touches scoring: Add cli/operatorlist: the owner's tool to sign and verify the operato…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-09T00:39:50Z`** - sn71 commit touches scoring: Add SN71 GTM workflow evaluation rosters and approve 888/889 queue sc…
+- **`sn42:release:v0.6.44`** - sn42 released v0.6.44
+  - published 2026-12-08T17:01:26Z (was v0.6.43)
+- **`sn42:scoring_commit:2026-12-08T15:42:33Z`** - sn42 commit touches scoring: miner: a model provider's error is never submitted as the builder's s…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn78:scoring_commit:2026-12-08T18:25:42Z`** - sn78 commit touches scoring: README: subnet 78 on mainnet, outside miners live since 2026-12-08
+- **`sn51:release:lium-protocol-v2.20.0`** - sn51 released lium-protocol-v2.20.0
+  - published 2026-12-09T12:12:41Z (was executor-v1.214)
+- **`sn51:scoring_commit:2026-12-09T13:32:28Z`** - sn51 commit touches scoring: DAH-7308 - [P1] Validator: a gone pod container is read as absent on …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-08T09:13:07Z`** - sn82 commit touches scoring: Validate real owner attribution and preserve published journal identi…
+- **`sn67:scoring_commit:2026-12-09T02:31:46Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261209.post1
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn90:release:v1.5.0`** - sn90 released v1.5.0
-  - published 2026-12-08T19:34:15Z (was v1.4.6)
-- **`sn90:scoring_commit:2026-12-08T19:33:50Z`** - sn90 commit touches scoring: feat(validator): v1.5.0 — SDK 11.3.8, digest-pinned base, emission an…
+- **`sn71:scoring_commit:2026-12-09T13:08:01Z`** - sn71 commit touches scoring: Exempt evaluation route sets from P8 correction_pair check (#1759)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn117:scoring_commit:2026-12-08T22:09:46Z`** - sn117 commit touches scoring: Include the Pika contract in worker images and verify coordinator cat…
+- **`sn78:scoring_commit:2026-12-09T10:40:17Z`** - sn78 commit touches scoring: Docs: subnet 78 on mainnet, testnet 554 kept current, validator TDX f…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:readme_task_diff:d7da46d01fff320c`** - sn82 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn90:readme_task_diff:713bced31bafb970`** - sn90 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn81:scoring_commit:2026-12-09T14:16:03Z`** - sn81 commit touches scoring: Retry validated payout extrinsics after archive BadProof
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn111:scoring_commit:2026-12-09T06:12:06Z`** - sn111 commit touches scoring: Use parallel verification with the standard duplicate-appeal backend
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:scoring_commit:2026-12-09T13:32:23Z`** - sn116 commit touches scoring: Enable SN116 Carbon-JAX v3 challenges in Control Center, published_ex…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn132:scoring_commit:2026-12-09T06:03:14Z`** - sn132 commit touches scoring: Merge pull request #16 from kitani-inc/codex/miner-pages
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -230,6 +242,15 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn97:scoring_commit:2026-12-08T13:49:28Z` | 97 | SCORING_COMMIT | 2026-12-08T17:00:21Z | sn97 commit touches scoring: fix(validation): every tensor keeps genesis's type |
 | `sn117:release:everycli v1.3.8` | 117 | RELEASE | 2026-12-08T17:00:21Z | sn117 released everycli v1.3.8 |
 | `sn127:release:Release 50ba755` | 127 | RELEASE | 2026-12-08T17:00:21Z | sn127 released Release 50ba755 |
+| `sn9:release:v4.14.2` | 9 | RELEASE | 2026-12-09T02:31:37Z | sn9 released v4.14.2 |
+| `sn25:release:v2026.12.8-1119783590` | 25 | RELEASE | 2026-12-09T02:31:37Z | sn25 released v2026.12.8-1119783590 |
+| `sn53:scoring_commit:2026-12-09T00:55:38Z` | 53 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn53 commit touches scoring: Merge pull request #74 from hanlinai/feat/tee-miner-dp-rank |
+| `sn71:scoring_commit:2026-12-09T00:39:50Z` | 71 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn71 commit touches scoring: Add SN71 GTM workflow evaluation rosters and approve 888/889 queue sc… |
+| `sn78:scoring_commit:2026-12-08T18:25:42Z` | 78 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn78 commit touches scoring: README: subnet 78 on mainnet, outside miners live since 2026-12-08 |
+| `sn82:scoring_commit:2026-12-08T09:13:07Z` | 82 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn82 commit touches scoring: Validate real owner attribution and preserve published journal identi… |
+| `sn90:release:v1.5.0` | 90 | RELEASE | 2026-12-09T02:31:37Z | sn90 released v1.5.0 |
+| `sn90:scoring_commit:2026-12-08T19:33:50Z` | 90 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn90 commit touches scoring: feat(validator): v1.5.0 — SDK 11.3.8, digest-pinned base, emission an… |
+| `sn117:scoring_commit:2026-12-08T22:09:46Z` | 117 | SCORING_COMMIT | 2026-12-09T02:31:37Z | sn117 commit touches scoring: Include the Pika contract in worker images and verify coordinator cat… |
 | `sn7:readme_task_diff:1e5ea95d5f9d6260` | 7 | README_TASK_DIFF | 2026-12-02T17:52:55Z | sn7 README task/scoring sections changed |
 | `sn37:readme_task_diff:47447c927aa22ec6` | 37 | README_TASK_DIFF | 2026-12-02T17:52:55Z | sn37 README task/scoring sections changed |
 | `sn76:readme_task_diff:ef08a61d9643d100` | 76 | README_TASK_DIFF | 2026-12-02T17:52:55Z | sn76 README task/scoring sections changed |
@@ -250,6 +271,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn7:readme_task_diff:9168461e88d38b3e` | 7 | README_TASK_DIFF | 2026-12-08T05:19:40Z | sn7 README task/scoring sections changed |
 | `sn132:readme_task_diff:766908996db79678` | 132 | README_TASK_DIFF | 2026-12-08T05:19:40Z | sn132 README task/scoring sections changed |
 | `sn90:readme_task_diff:72c646c5559e786b` | 90 | README_TASK_DIFF | 2026-12-08T17:00:21Z | sn90 README task/scoring sections changed |
+| `sn82:readme_task_diff:d7da46d01fff320c` | 82 | README_TASK_DIFF | 2026-12-09T02:31:37Z | sn82 README task/scoring sections changed |
+| `sn90:readme_task_diff:713bced31bafb970` | 90 | README_TASK_DIFF | 2026-12-09T02:31:37Z | sn90 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

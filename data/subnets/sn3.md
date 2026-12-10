@@ -1,20 +1,20 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-10T05:58:28Z  |  block: 9689841  |  row_status: ok
+snapshot_utc: 2026-12-10T22:27:55Z  |  block: 9694788  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (151.27999984872 USD), open=True
+- registration cost: 0.999999999 TAO (145.73999985426002 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 4  |  free: 0
-- subnet age: 767.3 days  |  registered at block 4165565
+- subnet age: 767.9 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 3329.9804325258897** (uid 214) <- the only figure quotable as achievable
-- median_miner_usd_day: 1997.967934307657
-- top_miner_usd_day: 3329.9804325258897 (uid 214, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 3203.6265304744834** (uid 14) <- the only figure quotable as achievable
+- median_miner_usd_day: 1922.1563643033646
+- top_miner_usd_day: 3203.6265304744834 (uid 14, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -28,7 +28,7 @@ snapshot_utc: 2026-12-10T05:58:28Z  |  block: 9689841  |  row_status: ok
 - status: **ok** 
 - README: 8587 bytes, sha f973fca36723532e
 - latest release: (none) 
-- last commit: 2026-12-08T20:52:17Z
+- last commit: 2026-12-10T09:16:28Z
 - scoring-related commit: Add support for coldkeys in evaluation display and improve audit quer… 2026-12-07T10:01:04Z
 
 ## Resources
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-10T05:58:28Z  |  block: 9689841  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1989.7488 USD/day  |  payback on registration: 0.08 days
+- net margin: 1913.9372 USD/day  |  payback on registration: 0.08 days
 
 ## Score
 
 - gate: **OK** 
-- score: 73.3 (rank 4), confidence 0.85 - hardware requirement unknown
-- components: income 30.0 / freshness 35.0 / resource 11.25 / registration 9.97
-- freshness basis: SCORING_COMMIT 2.6d ago
+- score: 73.2 (rank 2), confidence 0.85 - hardware requirement unknown
+- components: income 29.85 / freshness 35.0 / resource 11.25 / registration 9.97
+- freshness basis: SCORING_COMMIT 3.3d ago
 
 ## On-chain description
 

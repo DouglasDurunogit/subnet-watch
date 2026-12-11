@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-10T22:27:55Z, block 9694788
+# ALARMS - generated 2026-12-11T11:48:55Z, block 9698793
 
-window: first_seen in [2026-12-10T21:13:23Z, 2026-12-10T22:28:23Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-11T10:34:23Z, 2026-12-11T11:49:23Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,90 +9,56 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn136:weights_version_bump:7` | 136 | WEIGHTS_VERSION_BUMP | P0 | 2026-12-10T22:28:23Z | sn136 weights_version 0 -> 7 |
-| `sn7:scoring_commit:2026-12-10T15:18:30Z` | 7 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn7 commit touches scoring: miners can get closed positions with signed request |
-| `sn9:release:v4.14.3` | 9 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn9 released v4.14.3 |
-| `sn25:scoring_commit:2026-12-10T09:13:39Z` | 25 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn25 commit touches scoring: Merge fix/miner-self-register-1210: a signed-in device that never sen… |
-| `sn28:release:v0.6.11-dev` | 28 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn28 released v0.6.11-dev |
-| `sn28:scoring_commit:2026-12-10T20:02:25Z` | 28 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn28 commit touches scoring: Validate container environment values at startup (#475) |
-| `sn41:scoring_commit:2026-12-10T19:35:34Z` | 41 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn41 commit touches scoring: Merge pull request #72 from corvxai/validator-epoch-scores-api |
-| `sn51:release:executor-v1.215` | 51 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn51 released executor-v1.215 |
-| `sn51:scoring_commit:2026-12-10T18:52:32Z` | 51 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn51 commit touches scoring: DAH-7623 - [P2] Validator: map the new host readings and test the ven… |
-| `sn53:scoring_commit:2026-12-10T09:56:41Z` | 53 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn53 commit touches scoring: Merge pull request #75 from hanlinai/fix/tee-miner-attn-dp-size |
-| `sn67:scoring_commit:2026-12-10T06:38:12Z` | 67 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261210.post0 |
-| `sn70:release:validator-v0.15.0 (Protocol v5.4)` | 70 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn70 released validator-v0.15.0 (Protocol v5.4) |
-| `sn71:scoring_commit:2026-12-10T21:57:30Z` | 71 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn71 commit touches scoring: Sign and verify SN71 weights on Finney runtime 501 |
-| `sn78:scoring_commit:2026-12-10T19:17:36Z` | 78 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn78 commit touches scoring: Move the TAO Gateway code to an archive branch, 11 outside miners |
-| `sn81:scoring_commit:2026-12-10T08:48:55Z` | 81 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn81 commit touches scoring: Merge pull request #738 from reliquadotai/fix/miner-bridged-state-pre… |
-| `sn92:release:REAX Yardstick — corrected Window 3 guid` | 92 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn92 released REAX Yardstick — corrected Window 3 guide |
-| `sn111:release:v2.2.0` | 111 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn111 released v2.2.0 |
-| `sn117:release:everycli v1.4.1` | 117 | RELEASE | P1 | 2026-12-10T22:28:23Z | sn117 released everycli v1.4.1 |
-| `sn117:scoring_commit:2026-12-10T13:55:55Z` | 117 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn117 commit touches scoring: Prepare everycli v1.4.1 and verify the default Omni video budget |
-| `sn132:scoring_commit:2026-12-10T21:06:30Z` | 132 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn132 commit touches scoring: Resume load-test comparisons on a shared verified prefix |
-| `sn133:scoring_commit:2026-12-10T16:02:48Z` | 133 | SCORING_COMMIT | P1 | 2026-12-10T22:28:23Z | sn133 commit touches scoring: Add signet miner winner (#10) |
-| `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | P2 | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
-| `sn70:readme_task_diff:1f1230cdaf6e3244` | 70 | README_TASK_DIFF | P2 | 2026-12-10T22:28:23Z | sn70 README task/scoring sections changed |
-| `sn90:readme_task_diff:b2d6d0ea0cf30d9c` | 90 | README_TASK_DIFF | P2 | 2026-12-10T22:28:23Z | sn90 README task/scoring sections changed |
+| `sn2:burn_drop:0.757` | 2 | BURN_DROP | P0 | 2026-12-11T11:49:23Z | sn2 burn fell 1.000 -> 0.757 - miners can earn again |
+| `sn7:scoring_commit:2026-12-11T00:10:00Z` | 7 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn7 commit touches scoring: 15-days window performance scoring |
+| `sn25:release:v2026.12.10-1121560310` | 25 | RELEASE | P1 | 2026-12-11T11:49:23Z | sn25 released v2026.12.10-1121560310 |
+| `sn27:scoring_commit:2026-12-11T05:38:40Z` | 27 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn27 commit touches scoring: Merge pull request #6 from Komms-protocol/task/burn-and-terms |
+| `sn42:release:v0.6.46` | 42 | RELEASE | P1 | 2026-12-11T11:49:23Z | sn42 released v0.6.46 |
+| `sn51:release:lium-protocol-v2.21.0` | 51 | RELEASE | P1 | 2026-12-11T11:49:23Z | sn51 released lium-protocol-v2.21.0 |
+| `sn51:scoring_commit:2026-12-11T10:01:30Z` | 51 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn51 commit touches scoring: DAH-8124 - Validator: idle pay limit for B300, B200 and H200 is 2 sin… |
+| `sn70:release:Miner image image-v2026.12.11 (archive f` | 70 | RELEASE | P1 | 2026-12-11T11:49:23Z | sn70 released Miner image image-v2026.12.11 (archive fallback) |
+| `sn70:scoring_commit:2026-12-11T06:44:53Z` | 70 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn70 commit touches scoring: Merge pull request #251 from fugal-ai/fix/validator-format2-collection |
+| `sn81:scoring_commit:2026-12-11T09:40:49Z` | 81 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn81 commit touches scoring: fix(contracts): a contract order contracts only the miners that bid o… |
+| `sn91:scoring_commit:2026-12-10T23:35:58Z` | 91 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn91 commit touches scoring: lane C: stream the miner generator at >= 2x the recipe context (32k c… |
+| `sn94:scoring_commit:2026-12-11T02:47:03Z` | 94 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn94 commit touches scoring: Key handover 2: challenge, decision and handover route (flag off, wra… |
+| `sn111:scoring_commit:2026-12-11T11:27:48Z` | 111 | SCORING_COMMIT | P1 | 2026-12-11T11:49:23Z | sn111 commit touches scoring: Reuse immutable packet hashes during scientific verification |
+| `sn7:readme_task_diff:62948aa849ac2af5` | 7 | README_TASK_DIFF | P2 | 2026-12-11T11:49:23Z | sn7 README task/scoring sections changed |
 
 ### detail
 
-- **`sn136:weights_version_bump:7`** - sn136 weights_version 0 -> 7
-  - Owner raised the version gate; the chain now rejects weights from un-upgraded validators. Near-certain breaking scoring change.
-- **`sn7:scoring_commit:2026-12-10T15:18:30Z`** - sn7 commit touches scoring: miners can get closed positions with signed request
+- **`sn2:burn_drop:0.757`** - sn2 burn fell 1.000 -> 0.757 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn7:scoring_commit:2026-12-11T00:10:00Z`** - sn7 commit touches scoring: 15-days window performance scoring
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn9:release:v4.14.3`** - sn9 released v4.14.3
-  - published 2026-12-10T15:30:04Z (was v4.14.2)
-- **`sn25:scoring_commit:2026-12-10T09:13:39Z`** - sn25 commit touches scoring: Merge fix/miner-self-register-1210: a signed-in device that never sen…
+- **`sn25:release:v2026.12.10-1121560310`** - sn25 released v2026.12.10-1121560310
+  - published 2026-12-11T02:39:59Z (was v2026.12.8-1119934620)
+- **`sn27:scoring_commit:2026-12-11T05:38:40Z`** - sn27 commit touches scoring: Merge pull request #6 from Komms-protocol/task/burn-and-terms
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn28:release:v0.6.11-dev`** - sn28 released v0.6.11-dev
-  - published 2026-12-10T20:45:12Z (was v0.6.6)
-- **`sn28:scoring_commit:2026-12-10T20:02:25Z`** - sn28 commit touches scoring: Validate container environment values at startup (#475)
+- **`sn42:release:v0.6.46`** - sn42 released v0.6.46
+  - published 2026-12-11T08:20:31Z (was v0.6.45)
+- **`sn51:release:lium-protocol-v2.21.0`** - sn51 released lium-protocol-v2.21.0
+  - published 2026-12-11T06:06:37Z (was executor-v1.215)
+- **`sn51:scoring_commit:2026-12-11T10:01:30Z`** - sn51 commit touches scoring: DAH-8124 - Validator: idle pay limit for B300, B200 and H200 is 2 sin…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn41:scoring_commit:2026-12-10T19:35:34Z`** - sn41 commit touches scoring: Merge pull request #72 from corvxai/validator-epoch-scores-api
+- **`sn70:release:Miner image image-v2026.12.11 (archive f`** - sn70 released Miner image image-v2026.12.11 (archive fallback)
+  - published 2026-12-11T04:43:21Z (was validator-v0.15.0 (Protocol v5.4))
+- **`sn70:scoring_commit:2026-12-11T06:44:53Z`** - sn70 commit touches scoring: Merge pull request #251 from fugal-ai/fix/validator-format2-collection
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:executor-v1.215`** - sn51 released executor-v1.215
-  - published 2026-12-10T18:52:03Z (was lium-protocol-v2.20.0)
-- **`sn51:scoring_commit:2026-12-10T18:52:32Z`** - sn51 commit touches scoring: DAH-7623 - [P2] Validator: map the new host readings and test the ven…
+- **`sn81:scoring_commit:2026-12-11T09:40:49Z`** - sn81 commit touches scoring: fix(contracts): a contract order contracts only the miners that bid o…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn53:scoring_commit:2026-12-10T09:56:41Z`** - sn53 commit touches scoring: Merge pull request #75 from hanlinai/fix/tee-miner-attn-dp-size
+- **`sn91:scoring_commit:2026-12-10T23:35:58Z`** - sn91 commit touches scoring: lane C: stream the miner generator at >= 2x the recipe context (32k c…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-10T06:38:12Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261210.post0
+- **`sn94:scoring_commit:2026-12-11T02:47:03Z`** - sn94 commit touches scoring: Key handover 2: challenge, decision and handover route (flag off, wra…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:validator-v0.15.0 (Protocol v5.4)`** - sn70 released validator-v0.15.0 (Protocol v5.4)
-  - published 2026-12-10T18:32:07Z (was validator-v0.14.0 (Protocol v5.3))
-- **`sn71:scoring_commit:2026-12-10T21:57:30Z`** - sn71 commit touches scoring: Sign and verify SN71 weights on Finney runtime 501
+- **`sn111:scoring_commit:2026-12-11T11:27:48Z`** - sn111 commit touches scoring: Reuse immutable packet hashes during scientific verification
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn78:scoring_commit:2026-12-10T19:17:36Z`** - sn78 commit touches scoring: Move the TAO Gateway code to an archive branch, 11 outside miners
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-10T08:48:55Z`** - sn81 commit touches scoring: Merge pull request #738 from reliquadotai/fix/miner-bridged-state-pre…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn92:release:REAX Yardstick — corrected Window 3 guid`** - sn92 released REAX Yardstick — corrected Window 3 guide
-  - published 2026-12-10T20:14:42Z (was Yardstick near-top ranking Kit (8 December gap guidance))
-- **`sn111:release:v2.2.0`** - sn111 released v2.2.0
-  - published 2026-12-10T06:47:01Z (was v2.1.0)
-- **`sn117:release:everycli v1.4.1`** - sn117 released everycli v1.4.1
-  - published 2026-12-10T16:16:37Z (was everycli v1.4.0)
-- **`sn117:scoring_commit:2026-12-10T13:55:55Z`** - sn117 commit touches scoring: Prepare everycli v1.4.1 and verify the default Omni video budget
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-10T21:06:30Z`** - sn132 commit touches scoring: Resume load-test comparisons on a shared verified prefix
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn133:scoring_commit:2026-12-10T16:02:48Z`** - sn133 commit touches scoring: Add signet miner winner (#10)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn7:readme_task_diff:e398c6d075beba29`** - sn7 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn70:readme_task_diff:1f1230cdaf6e3244`** - sn70 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn90:readme_task_diff:b2d6d0ea0cf30d9c`** - sn90 README task/scoring sections changed
+- **`sn7:readme_task_diff:62948aa849ac2af5`** - sn7 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn70:burn_drop:0.750` | 70 | BURN_DROP | 2026-12-04T10:00:37Z | sn70 burn fell 1.000 -> 0.750 - miners can earn again |
-| `sn81:burn_drop:0.955` | 81 | BURN_DROP | 2026-12-04T10:00:37Z | sn81 burn fell 0.992 -> 0.955 - miners can earn again |
-| `sn129:burn_drop:0.000` | 129 | BURN_DROP | 2026-12-04T10:00:37Z | sn129 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn131:burn_drop:0.400` | 131 | BURN_DROP | 2026-12-04T10:00:37Z | sn131 burn fell 1.000 -> 0.400 - miners can earn again |
 | `sn133:new_subnet:b9650546` | 133 | NEW_SUBNET | 2026-12-04T18:59:32Z | NEW SUBNET sn133 "signet" first seen |
 | `sn76:burn_drop:0.433` | 76 | BURN_DROP | 2026-12-05T18:45:40Z | sn76 burn fell 1.000 -> 0.433 - miners can earn again |
 | `sn133:burn_drop:0.000` | 133 | BURN_DROP | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -107,15 +73,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn130:burn_drop:0.000` | 130 | BURN_DROP | 2026-12-09T15:35:01Z | sn130 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn72:burn_drop:0.825` | 72 | BURN_DROP | 2026-12-10T05:58:56Z | sn72 burn fell 1.000 -> 0.825 - miners can earn again |
 | `sn136:new_subnet:b9689841` | 136 | NEW_SUBNET | 2026-12-10T05:58:56Z | NEW SUBNET sn136 "glagolitic_vede" first seen |
-| `sn28:release:v0.6.3` | 28 | RELEASE | 2026-12-04T10:00:37Z | sn28 released v0.6.3 |
-| `sn37:scoring_commit:2026-12-04T03:43:11Z` | 37 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn37 commit touches scoring: Review Finney 498 for public miner Axon serving (#47) |
-| `sn51:scoring_commit:2026-12-04T08:07:43Z` | 51 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn51 commit touches scoring: Validator: full check scheduling for filler nodes (#2598) |
-| `sn67:scoring_commit:2026-12-03T14:11:44Z` | 67 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261203.post6 |
-| `sn70:release:validator-v0.12.5` | 70 | RELEASE | 2026-12-04T10:00:37Z | sn70 released validator-v0.12.5 |
-| `sn71:scoring_commit:2026-12-04T08:27:57Z` | 71 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn71 commit touches scoring: Bound standing vault traffic and batch independently verified Base rea |
-| `sn82:scoring_commit:2026-12-04T06:51:55Z` | 82 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn82 commit touches scoring: Merge pull request #17 from Vora-Inc/cursor/finney-runtime-498-miner-… |
-| `sn127:release:Release 32bbe28` | 127 | RELEASE | 2026-12-04T10:00:37Z | sn127 released Release 32bbe28 |
-| `sn132:scoring_commit:2026-12-04T05:02:07Z` | 132 | SCORING_COMMIT | 2026-12-04T10:00:37Z | sn132 commit touches scoring: Show and search miner UIDs on the subnet leaderboard |
+| `sn136:weights_version_bump:7` | 136 | WEIGHTS_VERSION_BUMP | 2026-12-10T22:28:23Z | sn136 weights_version 0 -> 7 |
 | `sn3:scoring_commit:2026-12-04T14:19:06Z` | 3 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn3 commit touches scoring: Keep Horizon scoring during MiMo checkpoint downloads |
 | `sn37:scoring_commit:2026-12-04T10:49:39Z` | 37 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn37 commit touches scoring: Support Finney runtime 498 and verify miner readiness (#48) |
 | `sn56:scoring_commit:2026-12-04T14:04:51Z` | 56 | SCORING_COMMIT | 2026-12-04T18:59:32Z | sn56 commit touches scoring: Image eval: unguided L2 at sigma 0.70-0.95, harder synthetic tasks (#… |
@@ -269,9 +227,26 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn131:scoring_commit:2026-12-10T03:59:02Z` | 131 | SCORING_COMMIT | 2026-12-10T05:58:56Z | sn131 commit touches scoring: Validator posts the evaluator's per-axis breakdown as results.axes |
 | `sn132:scoring_commit:2026-12-10T02:57:50Z` | 132 | SCORING_COMMIT | 2026-12-10T05:58:56Z | sn132 commit touches scoring: Record provider verification activity and add a reviewer timeline |
 | `sn133:scoring_commit:2026-12-09T23:15:40Z` | 133 | SCORING_COMMIT | 2026-12-10T05:58:56Z | sn133 commit touches scoring: Remove the winning-score ceiling (#9) |
-| `sn37:readme_task_diff:cbd05a56a96453d3` | 37 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn37 README task/scoring sections changed |
-| `sn91:readme_task_diff:46e17e242550e320` | 91 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn91 README task/scoring sections changed |
-| `sn131:readme_task_diff:a0ab0ba455cc47fb` | 131 | README_TASK_DIFF | 2026-12-04T10:00:37Z | sn131 README task/scoring sections changed |
+| `sn7:scoring_commit:2026-12-10T15:18:30Z` | 7 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn7 commit touches scoring: miners can get closed positions with signed request |
+| `sn9:release:v4.14.3` | 9 | RELEASE | 2026-12-10T22:28:23Z | sn9 released v4.14.3 |
+| `sn25:scoring_commit:2026-12-10T09:13:39Z` | 25 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn25 commit touches scoring: Merge fix/miner-self-register-1210: a signed-in device that never sen… |
+| `sn28:release:v0.6.11-dev` | 28 | RELEASE | 2026-12-10T22:28:23Z | sn28 released v0.6.11-dev |
+| `sn28:scoring_commit:2026-12-10T20:02:25Z` | 28 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn28 commit touches scoring: Validate container environment values at startup (#475) |
+| `sn41:scoring_commit:2026-12-10T19:35:34Z` | 41 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn41 commit touches scoring: Merge pull request #72 from corvxai/validator-epoch-scores-api |
+| `sn51:release:executor-v1.215` | 51 | RELEASE | 2026-12-10T22:28:23Z | sn51 released executor-v1.215 |
+| `sn51:scoring_commit:2026-12-10T18:52:32Z` | 51 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn51 commit touches scoring: DAH-7623 - [P2] Validator: map the new host readings and test the ven… |
+| `sn53:scoring_commit:2026-12-10T09:56:41Z` | 53 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn53 commit touches scoring: Merge pull request #75 from hanlinai/fix/tee-miner-attn-dp-size |
+| `sn67:scoring_commit:2026-12-10T06:38:12Z` | 67 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261210.post0 |
+| `sn70:release:validator-v0.15.0 (Protocol v5.4)` | 70 | RELEASE | 2026-12-10T22:28:23Z | sn70 released validator-v0.15.0 (Protocol v5.4) |
+| `sn71:scoring_commit:2026-12-10T21:57:30Z` | 71 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn71 commit touches scoring: Sign and verify SN71 weights on Finney runtime 501 |
+| `sn78:scoring_commit:2026-12-10T19:17:36Z` | 78 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn78 commit touches scoring: Move the TAO Gateway code to an archive branch, 11 outside miners |
+| `sn81:scoring_commit:2026-12-10T08:48:55Z` | 81 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn81 commit touches scoring: Merge pull request #738 from reliquadotai/fix/miner-bridged-state-pre… |
+| `sn92:release:REAX Yardstick — corrected Window 3 guid` | 92 | RELEASE | 2026-12-10T22:28:23Z | sn92 released REAX Yardstick — corrected Window 3 guide |
+| `sn111:release:v2.2.0` | 111 | RELEASE | 2026-12-10T22:28:23Z | sn111 released v2.2.0 |
+| `sn117:release:everycli v1.4.1` | 117 | RELEASE | 2026-12-10T22:28:23Z | sn117 released everycli v1.4.1 |
+| `sn117:scoring_commit:2026-12-10T13:55:55Z` | 117 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn117 commit touches scoring: Prepare everycli v1.4.1 and verify the default Omni video budget |
+| `sn132:scoring_commit:2026-12-10T21:06:30Z` | 132 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn132 commit touches scoring: Resume load-test comparisons on a shared verified prefix |
+| `sn133:scoring_commit:2026-12-10T16:02:48Z` | 133 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn133 commit touches scoring: Add signet miner winner (#10) |
 | `sn37:readme_task_diff:df75d9b85e9d3466` | 37 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn37 README task/scoring sections changed |
 | `sn131:readme_task_diff:f1794008c420190b` | 131 | README_TASK_DIFF | 2026-12-04T18:59:32Z | sn131 README task/scoring sections changed |
 | `sn7:readme_task_diff:bcbb553825648c3f` | 7 | README_TASK_DIFF | 2026-12-05T18:45:40Z | sn7 README task/scoring sections changed |
@@ -286,6 +261,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn90:readme_task_diff:713bced31bafb970` | 90 | README_TASK_DIFF | 2026-12-09T02:31:37Z | sn90 README task/scoring sections changed |
 | `sn37:readme_task_diff:1270690ee6136948` | 37 | README_TASK_DIFF | 2026-12-10T05:58:56Z | sn37 README task/scoring sections changed |
 | `sn131:readme_task_diff:d5016d8acc619482` | 131 | README_TASK_DIFF | 2026-12-10T05:58:56Z | sn131 README task/scoring sections changed |
+| `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
+| `sn70:readme_task_diff:1f1230cdaf6e3244` | 70 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn70 README task/scoring sections changed |
+| `sn90:readme_task_diff:b2d6d0ea0cf30d9c` | 90 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn90 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

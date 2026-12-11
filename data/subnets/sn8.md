@@ -1,24 +1,24 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-12-10T22:27:55Z  |  block: 9694788  |  row_status: ok
+snapshot_utc: 2026-12-11T11:48:55Z  |  block: 9698793  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.07287 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 32  |  free: 0
-- subnet age: 1141.3 days  |  registered at block 1477264
+- registration cost: 0.0005 TAO (0.07265 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 31  |  free: 0
+- subnet age: 1141.9 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.1776082074390188** (uid 87) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.8832061555792641
-- top_miner_usd_day: 15493.79118527517 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.1732056587189286** (uid 98) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.8799042440391964
+- top_miner_usd_day: 15427.361110739237 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 18  |  gini: 0.9221427916781231  |  top1_share: 0.803898206702716  |  top10_share: 0.9997555983258486
+- earners: 18  |  gini: 0.9220949277391652  |  top1_share: 0.8034675017184756  |  top10_share: 0.9997555945925303
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -28,7 +28,7 @@ snapshot_utc: 2026-12-10T22:27:55Z  |  block: 9694788  |  row_status: ok
 - status: **ok** 
 - README: 14191 bytes, sha 545e790b77a1baaf
 - latest release: (none) 
-- last commit: 2026-12-10T01:31:33Z
+- last commit: 2026-12-11T10:15:53Z
 - scoring-related commit: Validate order UUID format (#1001) 2026-12-07T21:33:16Z
 
 ## Resources
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-10T22:27:55Z  |  block: 9694788  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.336 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.3393 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 39.3 (rank 57), confidence 0.85 - hardware requirement unknown
+- score: 39.3 (rank 60), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
-- freshness basis: SCORING_COMMIT 2.7d ago
+- freshness basis: SCORING_COMMIT 3.3d ago
 
 ## On-chain description
 

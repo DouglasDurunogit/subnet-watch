@@ -1,48 +1,48 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-10T22:27:55Z  |  block: 9694788  |  row_status: ok
+snapshot_utc: 2026-12-11T11:48:55Z  |  block: 9698793  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.9886130921076983**
-- registration cost: 0.057188809 TAO (8.33469702366 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 252  |  free: 0
-- subnet age: 17.6 days  |  registered at block 9568319
+- miner_burn: **0.0**
+- registration cost: 0.083426828 TAO (12.121918108400001 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 25  |  free: 0
+- subnet age: 18.1 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 0.03795366464374414** (uid 2) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.03795366464374414
-- top_miner_usd_day: 1229.4710124694477 (uid 0, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 120.78689291799728** (uid 125) <- the only figure quotable as achievable
+- median_miner_usd_day: 52.54953172991731
+- top_miner_usd_day: 120.78689291799728 (uid 125, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 252  |  gini: 0.9883429728658708  |  top1_share: 0.9923112268341246  |  top10_share: 0.9925869198958491
-- owner_incentive_share: 0.9923112268341246 (independent check on miner_burn; disagreement 0.0037)
+- earners: 21  |  gini: 0.13120055579537304  |  top1_share: 0.0981137258492812  |  top10_share: 0.5606782040716662
+- owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 28958 bytes, sha c0a8c96374a1987f
+- README: 29082 bytes, sha 01c1baad1beba696
 - latest release: (none) 
-- last commit: 2026-12-10T15:18:30Z
-- scoring-related commit: miners can get closed positions with signed request 2026-12-10T15:18:30Z
+- last commit: 2026-12-11T00:10:00Z
+- scoring-related commit: 15-days window performance scoring 2026-12-11T00:10:00Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -8.1812 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: 44.3304 USD/day  |  payback on registration: 0.27 days
 
 ## Score
 
 - gate: **OK** 
-- score: 39.3 (rank 59), confidence 0.85 - hardware requirement unknown
-- components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
+- score: 60.5 (rank 11), confidence 0.85 - hardware requirement unknown
+- components: income 15.07 / freshness 35.0 / resource 11.25 / registration 9.91
 - freshness basis: subnet is 18 days old
 
 ## On-chain description
@@ -190,4 +190,4 @@ Send that signature in hex, with these headers:
 The only supported pair is `BTCUSDC`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Za-z0-9_.-]`, up to 64 characters). If the API has no fresh market price (for example while its exchange feed reconnects), the open is rejected with `price_stale` (503) and nothing is recorded, so resending the same order is safe. Transient errors (`price_stale`, `rat
 ```
 
-_(truncated at 6000 of 28958 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 29082 chars - read the full file at https://github.com/Tensorader/subnet)_

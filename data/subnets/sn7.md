@@ -1,24 +1,24 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-12T05:46:43Z  |  block: 9704178  |  row_status: ok
+snapshot_utc: 2026-12-12T21:05:56Z  |  block: 9708774  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.086111486 TAO (12.7401943537 USD), open=True
+- registration cost: 0.031951688 TAO (4.73268402656 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 25  |  free: 0
-- subnet age: 18.9 days  |  registered at block 9568319
+- subnet age: 19.5 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 130.35972905496757** (uid 6) <- the only figure quotable as achievable
-- median_miner_usd_day: 47.92279078460883
-- top_miner_usd_day: 130.35972905496757 (uid 6, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 109.49386826455576** (uid 186) <- the only figure quotable as achievable
+- median_miner_usd_day: 45.755915029437034
+- top_miner_usd_day: 109.49386826455576 (uid 186, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 21  |  gini: 0.22955601873250364  |  top1_share: 0.10623588303522373  |  top10_share: 0.6517459251571943
+- earners: 21  |  gini: 0.23984593303173996  |  top1_share: 0.09181228538725679  |  top10_share: 0.6655169782525754
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-12T05:46:43Z  |  block: 9704178  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 39.7036 USD/day  |  payback on registration: 0.32 days
+- net margin: 37.5367 USD/day  |  payback on registration: 0.13 days
 
 ## Score
 
 - gate: **OK** 
-- score: 60.2 (rank 12), confidence 0.85 - hardware requirement unknown
-- components: income 14.64 / freshness 35.0 / resource 11.25 / registration 9.89
-- freshness basis: subnet is 19 days old
+- score: 60.0 (rank 13), confidence 0.85 - hardware requirement unknown
+- components: income 14.42 / freshness 35.0 / resource 11.25 / registration 9.96
+- freshness basis: subnet is 20 days old
 
 ## On-chain description
 

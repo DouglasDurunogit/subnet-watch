@@ -1,138 +1,138 @@
 netuid,name,required_vram_gb,gpu_class_required,gpu_class_basis,machine_class_cheapest,machine_vram_gb,machine_bandwidth_mbps,machine_cost_usd_day,competitive_miner_usd_day,net_margin_usd_day,payback_days,gate_status
-1,Apex,,unknown,no evidence,rtx4090,24,1000,8.2192,435.627,385.643,0,OK
-2,DaniLabs,,unknown,no evidence,rtx4090,24,1000,8.2192,120.355,112.136,0,OK
-3,Teutonic,,unknown,no evidence,rtx4090,24,1000,8.2192,3240.74,2584.36,0,OK
-4,Targon,,unknown,no evidence,rtx4090,24,1000,8.2192,15525.3,15517,0,OK
-5,Hone,,unknown,no evidence,rtx4090,24,1000,8.2192,36.5216,11.5666,2.5,OK
-6,Numinous,,unknown,no evidence,rtx4090,24,1000,8.2192,22.0422,-8.1797,,OK
-7,Tensorader,,unknown,no evidence,rtx4090,24,1000,8.2192,109.494,37.5367,0.13,OK
-8,Vanta,,unknown,no evidence,rtx4090,24,1000,8.2192,1.18736,-7.3287,,OK
-9,iota,,unknown,no evidence,rtx4090,24,1000,8.2192,2084.99,2076.77,0,OK
+1,Apex,,unknown,no evidence,rtx4090,24,1000,8.2192,430.726,422.028,0,OK
+2,DaniLabs,,unknown,no evidence,rtx4090,24,1000,8.2192,69.9245,61.7053,0,OK
+3,Teutonic,,unknown,no evidence,rtx4090,24,1000,8.2192,3294.46,1968.44,0.01,OK
+4,Targon,,unknown,no evidence,rtx4090,24,1000,8.2192,15746.1,15737.8,0,OK
+5,Hone,,unknown,no evidence,rtx4090,24,1000,8.2192,37.0877,12.0321,3.08,OK
+6,Numinous,,unknown,no evidence,rtx4090,24,1000,8.2192,22.3717,-8.1791,,OK
+7,Tensorader,,unknown,no evidence,rtx4090,24,1000,8.2192,138.489,40.7849,0.12,OK
+8,Vanta,,unknown,no evidence,rtx4090,24,1000,8.2192,1.20614,-7.3146,,OK
+9,iota,,unknown,no evidence,rtx4090,24,1000,8.2192,2143.65,2135.43,0,OK
 10,Pareton,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-11,TrajectoryRL,,unknown,no evidence,rtx4090,24,1000,8.2192,578.818,216.361,0.01,OK
-12,Horde,,unknown,no evidence,rtx4090,24,1000,8.2192,4.87554,-3.3436,,BLOCKED:burn
-13,Data Universe,,unknown,no evidence,rtx4090,24,1000,8.2192,1.83127,-6.3879,,OK
-14,Cacheon,,unknown,no evidence,rtx4090,24,1000,8.2192,2079.37,755.304,0,OK
-15,ORO,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,4.99617,1.8133,8.17,OK
+11,TrajectoryRL,,unknown,no evidence,rtx4090,24,1000,8.2192,601.731,236.92,0.01,OK
+12,Horde,,unknown,no evidence,rtx4090,24,1000,8.2192,5.69557,-4.288,,BLOCKED:burn
+13,Data Universe,,unknown,no evidence,rtx4090,24,1000,8.2192,1.88484,-6.3576,,OK
+14,Cacheon,,unknown,no evidence,rtx4090,24,1000,8.2192,605.352,352.024,0,OK
+15,ORO,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,5608.63,1.5992,9.41,OK
 16,bitads,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 17,404—GEN,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-18,Zeus,,unknown,no evidence,rtx4090,24,1000,8.2192,713.194,-7.4464,,OK
-19,blockmachine,,unknown,no evidence,rtx4090,24,1000,8.2192,616.04,28.7709,5.15,OK
+18,Zeus,,unknown,no evidence,rtx4090,24,1000,8.2192,709.186,-7.3819,,OK
+19,blockmachine,,unknown,no evidence,rtx4090,24,1000,8.2192,576.554,19.0113,7.91,OK
 20,Witness,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 21,AdTAO,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,,,,OK
-22,Desearch,,unknown,no evidence,rtx4090,24,1000,8.2192,4.97926,-4.8698,,OK
-23,Trishool,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,1755.54,1754.56,0.01,OK
-24,ms.computer,,unknown,no evidence,rtx4090,24,1000,8.2192,7.51163,-3.4218,,OK
-25,UR,,unknown,no evidence,rtx4090,24,1000,8.2192,16.1997,-5.8995,,OK
+22,Desearch,,unknown,no evidence,rtx4090,24,1000,8.2192,5.34072,-4.8122,,OK
+23,Trishool,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,1783.97,1782.99,0.01,OK
+24,ms.computer,,unknown,no evidence,rtx4090,24,1000,8.2192,6.70278,-3.7507,,OK
+25,UR,,unknown,no evidence,rtx4090,24,1000,8.2192,16.8395,-5.8245,,OK
 26,Pocket,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 27,Komms,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-28,SayGM,,unknown,no evidence,rtx4090,24,1000,8.2192,1303.63,15.1986,1.92,OK
+28,SayGM,,unknown,no evidence,rtx4090,24,1000,8.2192,759.945,5.7408,5.17,OK
 29,hoτfloaτ,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,,,,OK
-30,Endure Network,,unknown,no evidence,rtx4090,24,1000,8.2192,0.776004,-7.5029,,OK
-31,rec4ll,,unknown,no evidence,rtx4090,24,1000,8.2192,6.61094,-1.6082,,OK
-32,ItsAI,,unknown,no evidence,rtx4090,24,1000,8.2192,2.99364,-5.4173,,OK
-33,SN33,,unknown,no evidence,rtx4090,24,1000,8.2192,7.07085,-3.1958,,OK
+30,Endure Network,,unknown,no evidence,rtx4090,24,1000,8.2192,0.768173,-7.4914,,OK
+31,rec4ll,,unknown,no evidence,rtx4090,24,1000,8.2192,6.71774,-1.5014,,OK
+32,ItsAI,,unknown,no evidence,rtx4090,24,1000,8.2192,3.01077,-5.4631,,OK
+33,SN33,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
 34,Yugos,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-35,TTedu,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,220.13,219.143,0.07,OK
+35,TTedu,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,477.115,302.612,0.05,OK
 36,Weir,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-37,Aurelius,,unknown,no evidence,rtx4090,24,1000,8.2192,148.926,140.707,0,OK
-38,ChronoLLM,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,202.055,54.4566,2.01,OK
-39,Kokoah,,unknown,no evidence,rtx4090,24,1000,8.2192,838.571,234.354,0,OK
+37,Aurelius,,unknown,no evidence,rtx4090,24,1000,8.2192,151.228,143.009,0,OK
+38,ChronoLLM,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,211.538,57.0588,1.95,OK
+39,Kokoah,,unknown,no evidence,rtx4090,24,1000,8.2192,656.214,103.447,0,OK
 40,Ralph,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-41,Almanac,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,322.698,0.1415,104.68,OK
-42,CADmind,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,191.854,91.1487,0,OK
+41,Almanac,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,305.991,0.1054,142.74,OK
+42,CADmind,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,181.85,95.468,0,OK
 43,Graphite,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,,,,OK
 44,Score,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-45,AlphaRidge.ai,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,23.5639,-0.4232,,OK
-46,Instant,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,158.959,31.1389,0.48,OK
+45,AlphaRidge.ai,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,18.7963,-0.4592,,OK
+46,Instant,0,cpu-only,README keywords (GUESS),cpu-small,0,1000,0.9863,0.246715,-0.8121,,BLOCKED:burn
 47,Optia,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
 48,Quantum Compute,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-49,Nepher Robotics,,unknown,no evidence,rtx4090,24,1000,8.2192,39.2007,30.9816,0.24,OK
-50,Synth,,unknown,no evidence,rtx4090,24,1000,8.2192,819.218,-7.9449,,OK
-51,lium.io,141,multi-GPU,README keywords (GUESS),h200-141,141,5000,78.9041,912.644,-55.1333,,OK
+49,Nepher Robotics,,unknown,no evidence,rtx4090,24,1000,8.2192,40.1545,31.9353,0.24,OK
+50,Synth,,unknown,no evidence,rtx4090,24,1000,8.2192,932.874,-7.9831,,OK
+51,lium.io,141,multi-GPU,README keywords (GUESS),h200-141,141,5000,78.9041,2565.9,-58.4712,,OK
 52,Dojo,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-53,engy,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,4112.81,656.594,0.06,OK
-54,Yanez,16,24GB consumer,min_compute.yml (curated),a4000,16,1000,5.0959,1378.33,-4.2127,,OK
-55,NIOME,,unknown,no evidence,rtx4090,24,1000,8.2192,559.875,551.655,0,OK
-56,Gradients,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,2328.96,375.944,0,OK
+53,engy,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,4021.98,641.912,0.06,OK
+54,Yanez,16,24GB consumer,min_compute.yml (curated),a4000,16,1000,5.0959,1.74973,-4.1537,,OK
+55,NIOME,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
+56,Gradients,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,2364,382.046,0,OK
 57,Roa,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-58,Attune,,unknown,no evidence,rtx4090,24,1000,8.2192,304.756,50.4464,0.15,OK
-59,agent-arena,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-60,Bitsec.ai,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,100.723,99.7364,0,OK
-61,RedTeam,,unknown,no evidence,rtx4090,24,1000,8.2192,15.5251,5.414,2.3,OK
-62,Ridges,,unknown,no evidence,rtx4090,24,1000,8.2192,197.818,18.6392,0,OK
-63,Enigma,,unknown,no evidence,rtx4090,24,1000,8.2192,1421.52,-8.1758,,OK
-64,Chutes,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,3676,1915.64,0,OK
-65,True Performance Network,,unknown,no evidence,rtx4090,24,1000,8.2192,231.253,223.034,0.13,OK
-66,conjectures,,unknown,no evidence,rtx4090,24,1000,8.2192,1028.8,1020.58,0,OK
-67,Harnyx,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,361.416,1.1767,0.07,OK
-68,NOVA,,unknown,no evidence,rtx4090,24,1000,8.2192,5702.9,5694.69,0,OK
+58,Attune,,unknown,no evidence,rtx4090,24,1000,8.2192,323.699,54.093,0.14,OK
+59,agent-arena,,unknown,no evidence,rtx4090,24,1000,8.2192,1294.44,1286.22,0,OK
+60,Bitsec.ai,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,102.298,101.312,0,OK
+61,RedTeam,,unknown,no evidence,rtx4090,24,1000,8.2192,16.2427,6.096,2.09,OK
+62,Ridges,,unknown,no evidence,rtx4090,24,1000,8.2192,200.962,18.0434,0,OK
+63,Enigma,,unknown,no evidence,rtx4090,24,1000,8.2192,1444.04,-8.1751,,OK
+64,Chutes,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,3341.75,1048.59,0,OK
+65,True Performance Network,,unknown,no evidence,rtx4090,24,1000,8.2192,234.867,226.648,0.13,OK
+66,conjectures,,unknown,no evidence,rtx4090,24,1000,8.2192,1001.66,993.441,0,OK
+67,Harnyx,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,303.268,1.5487,0.11,OK
+68,NOVA,,unknown,no evidence,rtx4090,24,1000,8.2192,5803.51,5795.29,0,OK
 69,Herald,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-70,Fugal,,unknown,no evidence,rtx4090,24,1000,8.2192,428.143,419.923,0,OK
-71,Leadpoet,,unknown,no evidence,rtx4090,24,1000,8.2192,114.261,106.042,0,OK
-72,coldev,4,24GB consumer,min_compute.yml (curated),rtx3060,12,1000,2.9589,32.1609,29.202,0,OK
+70,Fugal,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
+71,Leadpoet,,unknown,no evidence,rtx4090,24,1000,8.2192,341.53,162.695,0,OK
+72,coldev,4,24GB consumer,min_compute.yml (curated),rtx3060,12,1000,2.9589,25.5098,22.5509,0,OK
 73,Elenost,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 74,Gittensor,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-75,Hippius,,unknown,no evidence,rtx4090,24,1000,8.2192,7129.87,-8.11,,OK
-76,Ormas,,unknown,no evidence,rtx4090,24,1000,8.2192,24.3353,15.9368,0,OK
-77,Liquidity,,unknown,no evidence,rtx4090,24,1000,8.2192,431.073,56.4723,0,OK
+75,Hippius,,unknown,no evidence,rtx4090,24,1000,8.2192,7263.59,-8.1079,,OK
+76,Ormas,,unknown,no evidence,rtx4090,24,1000,8.2192,24.5003,16.1984,0,OK
+77,Liquidity,,unknown,no evidence,rtx4090,24,1000,8.2192,437.591,103.645,0,OK
 78,Sentinel,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-79,MVTRX,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,13.2954,3.9386,2.28,OK
-80,OpenRoboto,,unknown,no evidence,rtx4090,24,1000,8.2192,566.548,24.8279,0,OK
-81,Reliquary,,unknown,no evidence,rtx4090,24,1000,8.2192,9.37791,-7.3691,,OK
-82,Noah,,unknown,no evidence,rtx4090,24,1000,8.2192,217.575,51.6719,3.61,OK
-83,CliqueAI,,unknown,no evidence,rtx4090,24,1000,8.2192,38.6573,0.7548,28.97,OK
-84,Soren,,unknown,no evidence,rtx4090,24,1000,8.2192,13.3898,5.1707,28.65,OK
-85,Vidaio,,unknown,no evidence,rtx4090,24,1000,8.2192,52.2059,17.8738,0,OK
+79,MVTRX,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,12.3017,3.9685,2.91,OK
+80,OpenRoboto,,unknown,no evidence,rtx4090,24,1000,8.2192,540.646,23.317,0,OK
+81,Reliquary,,unknown,no evidence,rtx4090,24,1000,8.2192,8.88863,-7.4009,,OK
+82,Noah,,unknown,no evidence,rtx4090,24,1000,8.2192,190.425,66.4179,6.06,OK
+83,CliqueAI,,unknown,no evidence,rtx4090,24,1000,8.2192,43.6565,1.2274,12.26,OK
+84,Soren,,unknown,no evidence,rtx4090,24,1000,8.2192,13.3755,5.1563,29.18,OK
+85,Vidaio,,unknown,no evidence,rtx4090,24,1000,8.2192,53.1389,18.3401,0,OK
 86,OnSale,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
 87,Provenonce,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-88,Investing,,unknown,no evidence,rtx4090,24,1000,8.2192,94.8384,-2.8306,,OK
-89,InfiniteQuant,,unknown,no evidence,rtx4090,24,1000,8.2192,20.103,2.202,1.72,OK
+88,Investing,,unknown,no evidence,rtx4090,24,1000,8.2192,95.9813,-0.5245,,OK
+89,InfiniteQuant,,unknown,no evidence,rtx4090,24,1000,8.2192,18.767,2.1393,1.76,OK
 90,KubeTEE,141,multi-GPU,README keywords (GUESS),h200-141,141,5000,78.9041,,,,OK
-91,cascade,,unknown,no evidence,rtx4090,24,1000,8.2192,421.058,241.775,0.06,OK
-92,REAX,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,483.256,7.7813,9.52,OK
+91,cascade,,unknown,no evidence,rtx4090,24,1000,8.2192,429.101,246.55,0.06,OK
+92,REAX,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,490.775,3.6913,20.38,OK
 93,Bitcast,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 94,Cathedral,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 95,Actual,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-96,Verathos,24,24GB consumer,min_compute.yml (curated),rtx4090,24,1000,8.2192,116.061,-3.9789,,OK
-97,Ingot,,unknown,no evidence,rtx4090,24,1000,8.2192,1120.61,1112.39,0.01,OK
+96,Verathos,24,24GB consumer,min_compute.yml (curated),rtx4090,24,1000,8.2192,129.203,-3.9563,,OK
+97,Ingot,,unknown,no evidence,rtx4090,24,1000,8.2192,1135.99,1127.78,0.01,OK
 98,NeverPlayAlone,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,,,,OK
-99,Axonry,,unknown,no evidence,rtx4090,24,1000,8.2192,3250.67,3242.45,0.02,OK
+99,Axonry,,unknown,no evidence,rtx4090,24,1000,8.2192,3305.53,3297.31,0.02,OK
 100,Cortex,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-101,Tag101,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,5.94285,4.3906,1.2,OK
-102,ConnitoAI,,unknown,no evidence,rtx4090,24,1000,8.2192,21.2289,13.0098,0.03,OK
+101,Tag101,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,6.35329,4.5441,0.75,OK
+102,ConnitoAI,,unknown,no evidence,rtx4090,24,1000,8.2192,20.3112,12.092,0.03,OK
 103,Terza Inference,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 104,TAOstatus,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,,,,OK
-105,Beam,,unknown,no evidence,rtx4090,24,1000,8.2192,44.5273,-6.8415,,OK
-106,Nodexo,,unknown,no evidence,rtx4090,24,1000,8.2192,192.768,7.5777,0.01,OK
-107,Minos,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,6909.74,80.659,1.82,OK
-108,ChipForge,,unknown,no evidence,rtx4090,24,1000,8.2192,167.215,158.996,0.05,OK
+105,Beam,,unknown,no evidence,rtx4090,24,1000,8.2192,38.397,-5.7887,,OK
+106,Nodexo,,unknown,no evidence,rtx4090,24,1000,8.2192,204.182,11.5002,0.01,OK
+107,Minos,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,6979.63,81.4848,1.83,OK
+108,ChipForge,,unknown,no evidence,rtx4090,24,1000,8.2192,125.31,76.3663,0.1,OK
 109,armeni,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-110,Green Compute,,unknown,no evidence,rtx4090,24,1000,8.2192,313.507,240.698,0,OK
-111,Claims,,unknown,no evidence,rtx4090,24,1000,8.2192,545.657,537.438,0.01,OK
+110,Green Compute,,unknown,no evidence,rtx4090,24,1000,8.2192,318.688,244.811,0,OK
+111,Claims,,unknown,no evidence,rtx4090,24,1000,8.2192,553.91,545.691,0.01,OK
 112,THOR,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 113,Elo,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-114,bitts.io,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,596.488,-0.8952,,OK
+114,bitts.io,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,610.605,-0.893,,OK
 115,MoirAI,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-116,Carbon,,unknown,no evidence,rtx4090,24,1000,8.2192,2943.15,1218.02,0,OK
-117,everyframe.studio,,unknown,no evidence,rtx4090,24,1000,8.2192,279.067,-5.975,,OK
-118,Ditto,,unknown,no evidence,rtx4090,24,1000,8.2192,370.824,65.9391,0,OK
+116,Carbon,,unknown,no evidence,rtx4090,24,1000,8.2192,4165.02,3115.51,0,OK
+117,everyframe.studio,,unknown,no evidence,rtx4090,24,1000,8.2192,98.5681,9.6706,0.78,OK
+118,Ditto,,unknown,no evidence,rtx4090,24,1000,8.2192,399.772,73.1234,0,OK
 119,CapabilityForge Next,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-120,Affine,,unknown,no evidence,rtx4090,24,1000,8.2192,1576.97,1568.75,0.03,OK
+120,Affine,,unknown,no evidence,rtx4090,24,1000,8.2192,1603.72,1595.5,0.03,OK
 121,sundae_bar,0,cpu-only (dev box),code-submission (validator runs it),cpu-small,0,1000,0.9863,,,,BLOCKED:burn
 122,CookingTAO,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-123,MANTIS,,unknown,no evidence,rtx4090,24,1000,8.2192,18.9417,-7.5849,,OK
-124,Swarm,,unknown,no evidence,rtx4090,24,1000,8.2192,356.644,84.3332,0.88,OK
-125,Refinery,,unknown,no evidence,rtx4090,24,1000,8.2192,24.9559,-0.5725,,OK
-126,Attelier,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
-127,Zils,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,33.7604,12.0293,0.01,OK
+123,MANTIS,,unknown,no evidence,rtx4090,24,1000,8.2192,20.3121,-7.595,,OK
+124,Swarm,,unknown,no evidence,rtx4090,24,1000,8.2192,868.44,117.486,0.64,OK
+125,Refinery,,unknown,no evidence,rtx4090,24,1000,8.2192,23.8245,-0.8234,,OK
+126,Attelier,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
+127,Zils,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,34.2784,12.34,0.01,OK
 128,ByteLeap,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
 129,Microtensor,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,,,,OK
 130,Atlas,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-131,Unidroid,,unknown,no evidence,rtx4090,24,1000,8.2192,29.4411,21.2219,6.98,OK
-132,kitani,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,776.032,67.3358,0,OK
+131,Unidroid,,unknown,no evidence,rtx4090,24,1000,8.2192,33.2199,25.0007,6.02,OK
+132,kitani,80,80GB datacentre,README keywords (GUESS),a100-80,80,2000,29.589,793.807,69.5884,0,OK
 133,signet,0,cpu-only,min_compute.yml (curated),cpu-small,0,1000,0.9863,,,,OK
 134,glagolitic_az,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,OK
-135,Layer 1,,unknown,no evidence,rtx4090,24,1000,8.2192,18168.2,9854.57,0.02,OK
+135,Layer 1,,unknown,no evidence,rtx4090,24,1000,8.2192,17365.7,9415.05,0.02,OK
 136,glagolitic_vede,,unknown,no evidence,rtx4090,24,1000,8.2192,,,,BLOCKED:burn
 137,Prexon AI,24,24GB consumer,README keywords (GUESS),rtx4090,24,1000,8.2192,,,,OK

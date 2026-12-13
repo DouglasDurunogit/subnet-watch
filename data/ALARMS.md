@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-12T21:05:56Z, block 9708774
+# ALARMS - generated 2026-12-13T09:05:26Z, block 9712372
 
-window: first_seen in [2026-12-12T19:51:20Z, 2026-12-12T21:06:20Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-13T07:50:49Z, 2026-12-13T09:05:49Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,46 +9,53 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.12-1123002430` | 25 | RELEASE | P1 | 2026-12-12T21:06:20Z | sn25 released v2026.12.12-1123002430 |
-| `sn27:scoring_commit:2026-12-12T20:32:12Z` | 27 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn27 commit touches scoring: Clarify the permanent HTTPS step for new miners |
-| `sn37:scoring_commit:2026-12-12T20:56:12Z` | 37 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn37 commit touches scoring: Show SAE crown scorecards and compare completed attempts (#55) |
-| `sn51:scoring_commit:2026-12-12T06:29:51Z` | 51 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn51 commit touches scoring: DAH-8156 Speed up validator fixtures and pin machine spec publication… |
-| `sn56:scoring_commit:2026-12-12T20:35:26Z` | 56 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn56 commit touches scoring: Point Grafana link and trainer Loki default at new validator host (#1… |
-| `sn71:scoring_commit:2026-12-12T17:52:17Z` | 71 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn71 commit touches scoring: Merge pull request #1877 from leadpoet/fix/report-verified-c1-task-qu… |
-| `sn81:scoring_commit:2026-12-12T14:40:46Z` | 81 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn81 commit touches scoring: feat(orders): serve bridged eval jobs' prompts so miners need no env … |
-| `sn116:scoring_commit:2026-12-12T12:11:50Z` | 116 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn116 commit touches scoring: Release SN116 Carbon-JAX v3.2 Wave 3A challenges, starter kits, and 8… |
-| `sn129:scoring_commit:2026-12-12T15:18:20Z` | 129 | SCORING_COMMIT | P1 | 2026-12-12T21:06:20Z | sn129 commit touches scoring: Pin the 0.13.0 validator image in compose files and docs (#266) |
-| `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | P2 | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |
+| `sn25:release:v2026.12.12-1123250460` | 25 | RELEASE | P1 | 2026-12-13T09:05:49Z | sn25 released v2026.12.12-1123250460 |
+| `sn42:release:v0.6.48` | 42 | RELEASE | P1 | 2026-12-13T09:05:49Z | sn42 released v0.6.48 |
+| `sn42:scoring_commit:2026-12-12T22:34:26Z` | 42 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn42 commit touches scoring: release 0.6.48: the miner loads only the built-in tool it names, and … |
+| `sn71:scoring_commit:2026-12-13T07:34:20Z` | 71 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn71 commit touches scoring: Merge pull request #1896 from leadpoet/codex/panel-verification |
+| `sn81:scoring_commit:2026-12-13T09:02:24Z` | 81 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn81 commit touches scoring: fix(sandbox): a customer task's CPU budget is its wall time on every … |
+| `sn90:release:v1.6.2` | 90 | RELEASE | P1 | 2026-12-13T09:05:49Z | sn90 released v1.6.2 |
+| `sn90:scoring_commit:2026-12-13T05:30:56Z` | 90 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn90 commit touches scoring: docs: validator v1.6.0 to v1.6.2 (Hopper not rewarded, Targon Target … |
+| `sn91:release:laneb-v0.1.0-rc1` | 91 | RELEASE | P1 | 2026-12-13T09:05:49Z | sn91 released laneb-v0.1.0-rc1 |
+| `sn116:scoring_commit:2026-12-13T08:10:36Z` | 116 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn116 commit touches scoring: dashboard: refine miner UX, frontier climb, burn labels, and self-con… |
+| `sn132:scoring_commit:2026-12-13T01:08:21Z` | 132 | SCORING_COMMIT | P1 | 2026-12-13T09:05:49Z | sn132 commit touches scoring: Merge pull request #36 from kitani-inc/codex/idle-spot-verifier-retry |
+| `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | P2 | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
+| `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | P2 | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |
+| `sn91:readme_task_diff:150f1243999c2536` | 91 | README_TASK_DIFF | P2 | 2026-12-13T09:05:49Z | sn91 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.12-1123002430`** - sn25 released v2026.12.12-1123002430
-  - published 2026-12-12T18:43:20Z (was v2026.12.11-1122102120)
-- **`sn27:scoring_commit:2026-12-12T20:32:12Z`** - sn27 commit touches scoring: Clarify the permanent HTTPS step for new miners
+- **`sn25:release:v2026.12.12-1123250460`** - sn25 released v2026.12.12-1123250460
+  - published 2026-12-13T01:36:01Z (was v2026.12.12-1123002430)
+- **`sn42:release:v0.6.48`** - sn42 released v0.6.48
+  - published 2026-12-12T22:35:56Z (was v0.6.47)
+- **`sn42:scoring_commit:2026-12-12T22:34:26Z`** - sn42 commit touches scoring: release 0.6.48: the miner loads only the built-in tool it names, and …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:scoring_commit:2026-12-12T20:56:12Z`** - sn37 commit touches scoring: Show SAE crown scorecards and compare completed attempts (#55)
+- **`sn71:scoring_commit:2026-12-13T07:34:20Z`** - sn71 commit touches scoring: Merge pull request #1896 from leadpoet/codex/panel-verification
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-12T06:29:51Z`** - sn51 commit touches scoring: DAH-8156 Speed up validator fixtures and pin machine spec publication…
+- **`sn81:scoring_commit:2026-12-13T09:02:24Z`** - sn81 commit touches scoring: fix(sandbox): a customer task's CPU budget is its wall time on every …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-12T20:35:26Z`** - sn56 commit touches scoring: Point Grafana link and trainer Loki default at new validator host (#1…
+- **`sn90:release:v1.6.2`** - sn90 released v1.6.2
+  - published 2026-12-13T05:07:56Z (was v1.5.0)
+- **`sn90:scoring_commit:2026-12-13T05:30:56Z`** - sn90 commit touches scoring: docs: validator v1.6.0 to v1.6.2 (Hopper not rewarded, Targon Target …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-12T17:52:17Z`** - sn71 commit touches scoring: Merge pull request #1877 from leadpoet/fix/report-verified-c1-task-qu…
+- **`sn91:release:laneb-v0.1.0-rc1`** - sn91 released laneb-v0.1.0-rc1
+  - published 2026-12-12T22:43:06Z (was worker-v2.1.0-mkt-rc3)
+- **`sn116:scoring_commit:2026-12-13T08:10:36Z`** - sn116 commit touches scoring: dashboard: refine miner UX, frontier climb, burn labels, and self-con…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-12T14:40:46Z`** - sn81 commit touches scoring: feat(orders): serve bridged eval jobs' prompts so miners need no env …
+- **`sn132:scoring_commit:2026-12-13T01:08:21Z`** - sn132 commit touches scoring: Merge pull request #36 from kitani-inc/codex/idle-spot-verifier-retry
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-12T12:11:50Z`** - sn116 commit touches scoring: Release SN116 Carbon-JAX v3.2 Wave 3A challenges, starter kits, and 8…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn129:scoring_commit:2026-12-12T15:18:20Z`** - sn129 commit touches scoring: Pin the 0.13.0 validator image in compose files and docs (#266)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:60becfaa3e69f6d8`** - sn37 README task/scoring sections changed
+- **`sn42:readme_task_diff:3fa8672c3041ba53`** - sn42 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn90:readme_task_diff:e769ec31a74be0d6`** - sn90 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn91:readme_task_diff:150f1243999c2536`** - sn91 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn133:burn_drop:0.000` | 133 | BURN_DROP | 2026-12-06T00:38:24Z | sn133 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn134:new_subnet:b9661734` | 134 | NEW_SUBNET | 2026-12-06T08:17:08Z | NEW SUBNET sn134 "glagolitic_az" first seen |
 | `sn70:burn_drop:0.787` | 70 | BURN_DROP | 2026-12-06T17:21:56Z | sn70 burn fell 1.000 -> 0.787 - miners can earn again |
 | `sn71:burn_drop:0.705` | 71 | BURN_DROP | 2026-12-06T23:31:49Z | sn71 burn fell 1.000 -> 0.705 - miners can earn again |
 | `sn46:burn_drop:0.000` | 46 | BURN_DROP | 2026-12-07T04:42:00Z | sn46 burn fell 0.998 -> 0.000 - miners can earn again |
@@ -62,18 +69,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn136:weights_version_bump:7` | 136 | WEIGHTS_VERSION_BUMP | 2026-12-10T22:28:23Z | sn136 weights_version 0 -> 7 |
 | `sn2:burn_drop:0.757` | 2 | BURN_DROP | 2026-12-11T11:49:23Z | sn2 burn fell 1.000 -> 0.757 - miners can earn again |
 | `sn137:new_subnet:b9704178` | 137 | NEW_SUBNET | 2026-12-12T05:47:08Z | NEW SUBNET sn137 "Prexon" first seen |
-| `sn4:release:v3.0.0` | 4 | RELEASE | 2026-12-06T00:38:24Z | sn4 released v3.0.0 |
-| `sn42:release:v0.6.35` | 42 | RELEASE | 2026-12-06T00:38:24Z | sn42 released v0.6.35 |
-| `sn71:scoring_commit:2026-12-05T21:07:04Z` | 71 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn71 commit touches scoring: Merge pull request #1692 from leadpoet/fix/verified-export-read-pool-2 |
-| `sn76:release:Ormas subnet SDK 0.0.6` | 76 | RELEASE | 2026-12-06T00:38:24Z | sn76 released Ormas subnet SDK 0.0.6 |
-| `sn111:scoring_commit:2026-12-05T20:50:31Z` | 111 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn111 commit touches scoring: Validate explicit owner-scoped source preparation dispositions |
-| `sn120:scoring_commit:2026-12-05T20:09:52Z` | 120 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn120 commit touches scoring: v2 miner Params: SPRT running score fields |
-| `sn132:scoring_commit:2026-12-05T23:30:48Z` | 132 | SCORING_COMMIT | 2026-12-06T00:38:24Z | sn132 commit touches scoring: Fix the reported billing, spot-check, portal and scoring vulnerabiliti |
-| `sn25:release:v2026.12.5-1117331940` | 25 | RELEASE | 2026-12-06T08:17:08Z | sn25 released v2026.12.5-1117331940 |
-| `sn82:scoring_commit:2026-12-05T21:18:43Z` | 82 | SCORING_COMMIT | 2026-12-06T08:17:08Z | sn82 commit touches scoring: Keep validator score evidence under the configured runtime root |
-| `sn92:scoring_commit:2026-12-06T05:27:29Z` | 92 | SCORING_COMMIT | 2026-12-06T08:17:08Z | sn92 commit touches scoring: Document benchmark-family fidelity in the Miner Kit (#19) |
-| `sn120:scoring_commit:2026-12-06T01:30:22Z` | 120 | SCORING_COMMIT | 2026-12-06T08:17:08Z | sn120 commit touches scoring: Mark v1 miner docs outdated; label the z bar history on the site (SPRT |
-| `sn132:scoring_commit:2026-12-06T07:34:52Z` | 132 | SCORING_COMMIT | 2026-12-06T08:17:08Z | sn132 commit touches scoring: Normalize Qwen4 reasoning effort before miner dispatch |
 | `sn25:release:v2026.12.6-1117746850` | 25 | RELEASE | 2026-12-06T17:21:56Z | sn25 released v2026.12.6-1117746850 |
 | `sn42:release:v0.6.37` | 42 | RELEASE | 2026-12-06T17:21:56Z | sn42 released v0.6.37 |
 | `sn42:scoring_commit:2026-12-06T01:29:09Z` | 42 | SCORING_COMMIT | 2026-12-06T17:21:56Z | sn42 commit touches scoring: miner: a final pass before the submit, and research_sources for the b… |
@@ -237,6 +232,15 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn92:release:REAX Yardstick — unresolved paired rank-` | 92 | RELEASE | 2026-12-12T05:47:08Z | sn92 released REAX Yardstick — unresolved paired rank-direction summary |
 | `sn94:scoring_commit:2026-12-11T16:17:48Z` | 94 | SCORING_COMMIT | 2026-12-12T05:47:08Z | sn94 commit touches scoring: Move remaining Go pins to 1.26.12 (measured builds, verifier release)… |
 | `sn111:scoring_commit:2026-12-11T12:28:40Z` | 111 | SCORING_COMMIT | 2026-12-12T05:47:08Z | sn111 commit touches scoring: Retain split task metadata and recover exact saved definitions |
+| `sn25:release:v2026.12.12-1123002430` | 25 | RELEASE | 2026-12-12T21:06:20Z | sn25 released v2026.12.12-1123002430 |
+| `sn27:scoring_commit:2026-12-12T20:32:12Z` | 27 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn27 commit touches scoring: Clarify the permanent HTTPS step for new miners |
+| `sn37:scoring_commit:2026-12-12T20:56:12Z` | 37 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn37 commit touches scoring: Show SAE crown scorecards and compare completed attempts (#55) |
+| `sn51:scoring_commit:2026-12-12T06:29:51Z` | 51 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn51 commit touches scoring: DAH-8156 Speed up validator fixtures and pin machine spec publication… |
+| `sn56:scoring_commit:2026-12-12T20:35:26Z` | 56 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn56 commit touches scoring: Point Grafana link and trainer Loki default at new validator host (#1… |
+| `sn71:scoring_commit:2026-12-12T17:52:17Z` | 71 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn71 commit touches scoring: Merge pull request #1877 from leadpoet/fix/report-verified-c1-task-qu… |
+| `sn81:scoring_commit:2026-12-12T14:40:46Z` | 81 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn81 commit touches scoring: feat(orders): serve bridged eval jobs' prompts so miners need no env … |
+| `sn116:scoring_commit:2026-12-12T12:11:50Z` | 116 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn116 commit touches scoring: Release SN116 Carbon-JAX v3.2 Wave 3A challenges, starter kits, and 8… |
+| `sn129:scoring_commit:2026-12-12T15:18:20Z` | 129 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn129 commit touches scoring: Pin the 0.13.0 validator image in compose files and docs (#266) |
 | `sn42:readme_task_diff:106ec939d801bbfe` | 42 | README_TASK_DIFF | 2026-12-06T17:21:56Z | sn42 README task/scoring sections changed |
 | `sn63:readme_task_diff:a34a553df0c88735` | 63 | README_TASK_DIFF | 2026-12-07T04:42:00Z | sn63 README task/scoring sections changed |
 | `sn42:readme_task_diff:a045a21f2f6f4f2b` | 42 | README_TASK_DIFF | 2026-12-07T16:25:04Z | sn42 README task/scoring sections changed |
@@ -253,6 +257,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn7:readme_task_diff:62948aa849ac2af5` | 7 | README_TASK_DIFF | 2026-12-11T11:49:23Z | sn7 README task/scoring sections changed |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
+| `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

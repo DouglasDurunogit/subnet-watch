@@ -1,20 +1,20 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-14T00:48:24Z  |  block: 9717083  |  row_status: ok
+snapshot_utc: 2026-12-14T15:32:18Z  |  block: 9721502  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.062123544 TAO (9.23652852192 USD), open=True
+- registration cost: 0.261216721 TAO (41.068492875619995 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
-- subnet age: 771.0 days  |  registered at block 4165565
+- subnet age: 771.7 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 3259.2260326927462** (uid 157) <- the only figure quotable as achievable
-- median_miner_usd_day: 1955.5157262715352
-- top_miner_usd_day: 3259.2260326927462 (uid 157, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 3447.699193836382** (uid 40) <- the only figure quotable as achievable
+- median_miner_usd_day: 2068.5984725737258
+- top_miner_usd_day: 3447.699193836382 (uid 40, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -26,24 +26,24 @@ snapshot_utc: 2026-12-14T00:48:24Z  |  block: 9717083  |  row_status: ok
 - on-chain URL: `https://github.com/unarbos/teutonic`
 - resolved URL: `https://github.com/unarbos/teutonic`
 - status: **ok** 
-- README: 8587 bytes, sha f973fca36723532e
+- README: 9801 bytes, sha ea535f10a4985ab3
 - latest release: (none) 
-- last commit: 2026-12-10T09:16:28Z
-- scoring-related commit: Add support for coldkeys in evaluation display and improve audit quer… 2026-12-07T10:01:04Z
+- last commit: 2026-12-14T15:00:50Z
+- scoring-related commit: Show scored documents during dynamic MINI sampling and support token … 2026-12-14T15:00:50Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1947.2965 USD/day  |  payback on registration: 0.0 days
+- net margin: 2060.3793 USD/day  |  payback on registration: 0.02 days
 
 ## Score
 
 - gate: **OK** 
-- score: 73.2 (rank 2), confidence 0.85 - hardware requirement unknown
-- components: income 29.92 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: SCORING_COMMIT 6.3d ago
+- score: 73.4 (rank 2), confidence 0.85 - hardware requirement unknown
+- components: income 30.14 / freshness 35.0 / resource 11.25 / registration 9.99
+- freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description
 
@@ -63,8 +63,8 @@ and the validator updates subnet weights and publishes the resulting state.
 
 The evaluator update samples complete UTF-8 documents deterministically from
 packed text and byte-offset indexes. Each model scores the same text with its
-native tokenizer. Reward measures improvement in the byte-weighted loss deficit
-against the pinned Horizon reference; ordinary token loss remains available for
+native tokenizer. MAIN4 scores every selected document and compares the king
+and challenger directly in bits per UTF-8 byte. Token loss is available for
 historical charts. The default sampling budget is 60M original MiMo tokens.
 
 The [public dataset manifest](https://pub-41c7413282854bc5816ba78e1e21eec8.r2.dev/teutonic-text/manifest.json)
@@ -78,11 +78,11 @@ its object paths relative to `https://pub-64e3f687d8a2411ca8595bc760d31654.r2.de
 The evaluator reads these objects from `code/refinecode-text-v2/`; collection
 manifests pin both sources without copying documents between buckets.
 
-Horizon uses a deterministic eight-GPU layer pipeline, followed by four MiMo king
-and four challenger vLLM replicas. Large MiMo documents use two-GPU groups.
-Horizon preloads at startup and after each duel, remaining on the GPUs while idle;
-it unloads before the MiMo phase. GPU readiness is exposed as `horizon_gpu` in health.
-See [deployment and GPU validation](DEPLOY.md); production cutover is pending.
+MAIN4 runs the MiMo king on GPUs 0–3 and the challenger on GPUs 4–7.
+On H200 each side uses two TP2 replicas. On B300 ordinary documents use four
+single-GPU replicas per side and large documents use TP2.
+Only MINI1 and MINI4 load the 7B Horizon reference, on demand.
+See [deployment and GPU validation](DEPLOY.md).
 
 ## Miner CLI
 
@@ -198,7 +198,7 @@ teutonic-miner upload \
 After the upload finishes, commit the model as ready:
 
 ```bash
-teutonic-miner ready --hotkey "$HOTKEY_NAME"
+teutonic-miner ready --hotkey "$HOTKEY_NAME" --channel MAIN4 --max-burn-tao "$MAX_BURN_TAO"
 ```
 
 `ready` is the irreversible submission point. Once it finalizes, that
@@ -212,7 +212,7 @@ For an already saved hotkey, the complete check, registration validation,
 authorization, upload, and ready flow can be run as one command:
 
 ```bash
-teutonic-miner submit \
+teutonic-miner submit --channel MAIN4 --max-burn-tao "$MAX_BURN_TAO" \
   --hotkey "$HOTKEY_NAME" \
   --name "$MODEL_NAME" \
   "$MODEL_DIR"
@@ -220,7 +220,7 @@ teutonic-miner submit \
 
 ### Multiple hotkeys
 
-List saved hotkeys and select the d
+List saved hotkeys and select the defaul
 ```
 
-_(truncated at 6000 of 8587 chars - read the full file at https://github.com/unarbos/teutonic)_
+_(truncated at 6000 of 9801 chars - read the full file at https://github.com/unarbos/teutonic)_

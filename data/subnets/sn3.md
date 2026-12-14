@@ -1,20 +1,20 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-13T09:05:26Z  |  block: 9712372  |  row_status: ok
+snapshot_utc: 2026-12-14T00:48:24Z  |  block: 9717083  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.098409409 TAO (14.80569558405 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 4  |  free: 0
-- subnet age: 770.4 days  |  registered at block 4165565
+- registration cost: 0.062123544 TAO (9.23652852192 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
+- subnet age: 771.0 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 3294.4621040197517** (uid 24) <- the only figure quotable as achievable
-- median_miner_usd_day: 1976.6571539972629
-- top_miner_usd_day: 3294.4621040197517 (uid 24, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 3259.2260326927462** (uid 157) <- the only figure quotable as achievable
+- median_miner_usd_day: 1955.5157262715352
+- top_miner_usd_day: 3259.2260326927462 (uid 157, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-13T09:05:26Z  |  block: 9712372  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 1968.438 USD/day  |  payback on registration: 0.01 days
+- net margin: 1947.2965 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 73.3 (rank 3), confidence 0.85 - hardware requirement unknown
-- components: income 29.96 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: SCORING_COMMIT 5.7d ago
+- score: 73.2 (rank 2), confidence 0.85 - hardware requirement unknown
+- components: income 29.92 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: SCORING_COMMIT 6.3d ago
 
 ## On-chain description
 

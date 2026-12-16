@@ -1,20 +1,20 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-15T12:14:39Z  |  block: 9727712  |  row_status: ok
+snapshot_utc: 2026-12-16T06:02:57Z  |  block: 9733054  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (147.44999985254998 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 5  |  free: 0
-- subnet age: 22.1 days  |  registered at block 9568319
+- registration cost: 0.999999999 TAO (151.77999984822 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 6  |  free: 0
+- subnet age: 22.9 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
 - **competitive_miner_usd_day: [UNKNOWN]** (uid [UNKNOWN]) <- the only figure quotable as achievable
-- median_miner_usd_day: 1055.5603558993575
-- top_miner_usd_day: 1055.5603558993575 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- median_miner_usd_day: 1071.7676276865657
+- top_miner_usd_day: 1071.7676276865657 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -26,10 +26,10 @@ snapshot_utc: 2026-12-15T12:14:39Z  |  block: 9727712  |  row_status: ok
 - on-chain URL: `https://github.com/Tensorader/subnet`
 - resolved URL: `https://github.com/Tensorader/subnet`
 - status: **ok** 
-- README: 29516 bytes, sha 2e0b5a2aaf164433
+- README: 29546 bytes, sha 5088eb2c3bd2d96d
 - latest release: (none) 
-- last commit: 2026-12-14T14:45:31Z
-- scoring-related commit: 15-days window performance scoring 2026-12-11T00:10:00Z
+- last commit: 2026-12-16T00:23:51Z
+- scoring-related commit: validator auto-update 2026-12-15T23:51:00Z
 
 ## Resources
 
@@ -41,9 +41,9 @@ snapshot_utc: 2026-12-15T12:14:39Z  |  block: 9727712  |  row_status: ok
 ## Score
 
 - gate: **OK** 
-- score: 39.3 (rank 58), confidence 0.85 - hardware requirement unknown
+- score: 39.3 (rank 60), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
-- freshness basis: subnet is 22 days old
+- freshness basis: subnet is 23 days old
 
 ## On-chain description
 
@@ -138,7 +138,7 @@ pm2 start neurons/validator.py \
     # --subtensor.network test
 ```
 
-The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.8.0`). The top 21 eligible raw scores are normalized and submitted with `set_weights`; every other UID gets 0. The miner coldkey `5GLUhCyZALfdUjmZQJuLFKcRqsikNRCRncTMZvoxB6oHNWVU` is scored with the others and then given weight 0. If no miner is eligible, `set_weights` is skipped. While `mining_stop` is on, validators do not score: that coldkey's miner UID gets weight 1 and every other miner gets 0. Validator UIDs stay at 0.
+The validator loads `API_BASE_URL` from `subnet/.env`, fetches `GET /miners`, and scores those performance rows locally (`tas-score/1.8.0`). The top 21 eligible raw scores are normalized and submitted with `set_weights`; every other UID gets 0. The miner coldkey `5GLUhCyZALfdUjmZQJuLFKcRqsikNRCRncTMZvoxB6oHNWVU` is scored with the others and then given weight 0. If no miner is eligible, `set_weights` is skipped. While `mining_stop` is on, validators do not score: every UID of that coldkey gets weight 1 (split equally when there are several), whether or not it has a validator permit, and every other UID gets 0.
 
 
 
@@ -187,7 +187,7 @@ Send that signature in hex, with these headers:
 | `X-Tensorader-Signature` | Hex signature of the message |
 | `Idempotency-Key` | Required on `POST /positions`. Reuse it to replay the same body safely |
 
-The only supported pair is `BTCUSDC`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside the range. `client_order_id` is unique per miner (`[A-Z
+The only supported pair is `BTCUSDC`; any other `pair` is rejected with `invalid_position` (`pair_not_supported`). `size` is a fraction of current funds in `(0, 1]`. Leverage is an integer from 1 to 10. Position exposure, `size × leverage`, must be strictly more than 1% of current funds and strictly less than half of current funds (so `0.01` at 1× is rejected, `0.02` at 1× is accepted, `0.05` at 10× is rejected, `0.04` at 10× is accepted). Every `open` must include `stop_loss`, 2% to 10% (inclusive) away from `limit_price`: below it for a long, above it for a short. An open without `stop_loss`, or with one outside that range, is rejected with `invalid_position`. The bundled `PositionIntent` sets `stop_loss` 5% away when a strategy leaves it empty, and refuses to send one outside 
 ```
 
-_(truncated at 6000 of 29516 chars - read the full file at https://github.com/Tensorader/subnet)_
+_(truncated at 6000 of 29546 chars - read the full file at https://github.com/Tensorader/subnet)_

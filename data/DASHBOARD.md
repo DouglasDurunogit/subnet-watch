@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-16T06:02:57Z · block 9733054 · run_status **ok**_
+_snapshot 2026-12-16T17:04:05Z · block 9736358 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 63 of 139
+# 61 of 139
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -15,10 +15,10 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | | count | meaning |
 |---|---:|---|
 | Total subnets | 139 | everything on chain |
-| Pays miners at all | 116 | `miner_burn` < 0.99 |
-| Ranked | 116 | passed every gate |
-| **Positive margin** | **63** | income beats machine cost |
-| New events this window | 26 | see ALARMS.md |
+| Pays miners at all | 118 | `miner_burn` < 0.99 |
+| Ranked | 118 | passed every gate |
+| **Positive margin** | **61** | income beats machine cost |
+| New events this window | 19 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 90 | `████████████████████████████` |
-| 0–0.2 | 6 | `██` |
-| 0.2–0.4 | 3 | `█` |
-| 0.4–0.6 | 6 | `██` |
-| 0.6–0.8 | 4 | `█` |
-| 0.8–0.99 | 7 | `██` |
-| ≥0.99 dead | 23 | `███████` |
+| 0 (none) | 91 | `████████████████████████████` |
+| 0–0.2 | 5 | `██` |
+| 0.2–0.4 | 2 | `█` |
+| 0.4–0.6 | 9 | `███` |
+| 0.6–0.8 | 2 | `█` |
+| 0.8–0.99 | 9 | `███` |
+| ≥0.99 dead | 21 | `██████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 77.9 | 92.88 | 199 | cpu-small | 8 | 24% |
-| 2 | sn35 TTedu | 72.6 | 833 | 2,861 | cpu-small | 11 | 24% |
-| 3 | sn97 Ingot | 71.4 | 1,132 | 1,132 = | rtx4090* | 3 | 33% |
-| 4 | sn3 Teutonic | 70.3 | 823 | 3,318 | rtx4090* | 5 | 50% |
-| 5 | sn116 Carbon | 69.6 | 660 | 2,158 | rtx4090* | 8 | 34% |
-| 6 | sn114 bitts.io | 69.6 | 397 | 2,041 | cpu-small | 9 | 35% |
-| 7 | sn53 engy | 69.4 | 627 | 3,919 | rtx4090 | 12 | 29% |
-| 8 | sn1 Apex | 67.9 | 398 | 422 | rtx4090* | 4 | 52% |
-| 9 | sn39 Kokoah | 67.4 | 338 | 730 | rtx4090* | 13 | 17% |
-| 10 | sn111 Claims | 64.6 | 148 | 539 | rtx4090* | 4 | 43% |
-| 11 | sn120 Affine | 64.3 | 143 | 143 = | rtx4090* | 10 | 10% |
-| 12 | sn107 Minos | 63.2 | 88.69 | 7,587 | cpu-small | 20 | 80% |
-| 13 | sn67 Harnyx | 62.8 | 1.20 | 272 | cpu-small | 134 | 24% |
-| 14 | sn56 Gradients | 61.4 | 380 | 2,324 | a100-80 | 8 | 40% |
-| 15 | sn121 sundae_bar | 61.1 | 695 | 695 = | cpu-small | 2 | 50% |
-| 16 | sn127 Zils | 58.9 | 25.79 | 34.29 | rtx4090 | 8 | 76% |
-| 17 | sn117 everyframe.studi | 56.4 | 12.49 | 109 | rtx4090* | 25 | 42% |
-| 18 | sn14 Cacheon | 55.6 | 353 | 599 | rtx4090* | 5 | 74% |
-| 19 | sn61 RedTeam | 55.1 | 8.91 | 11.57 | rtx4090* | 133 | 1% |
-| 20 | sn82 Noah | 54.9 | 35.93 | 218 | rtx4090* | 78 | 5% |
+| 1 | sn42 CADmind | 77.8 | 90.20 | 192 | cpu-small | 8 | 23% |
+| 2 | sn35 TTedu | 72.4 | 798 | 2,539 | cpu-small | 11 | 26% |
+| 3 | sn97 Ingot | 71.6 | 1,212 | 1,212 = | rtx4090* | 3 | 33% |
+| 4 | sn3 Teutonic | 70.3 | 800 | 800 = | rtx4090* | 5 | 50% |
+| 5 | sn114 bitts.io | 69.9 | 419 | 1,984 | cpu-small | 9 | 35% |
+| 6 | sn116 Carbon | 69.4 | 617 | 2,384 | rtx4090* | 7 | 38% |
+| 7 | sn34 Yugos | 68.4 | 464 | 4,006 | rtx4090* | 3 | 85% |
+| 8 | sn1 Apex | 67.7 | 378 | 402 | rtx4090* | 4 | 53% |
+| 9 | sn39 Kokoah | 67.4 | 342 | 739 | rtx4090* | 13 | 17% |
+| 10 | sn53 engy | 66.8 | 290 | 6,978 | rtx4090 | 9 | 57% |
+| 11 | sn131 Unidroid | 65.5 | 205 | 737 | rtx4090* | 4 | 70% |
+| 12 | sn111 Claims | 64.5 | 144 | 525 | rtx4090* | 4 | 43% |
+| 13 | sn120 Affine | 64.3 | 138 | 138 = | rtx4090* | 10 | 10% |
+| 14 | sn107 Minos | 63.1 | 87.20 | 7,460 | cpu-small | 20 | 80% |
+| 15 | sn67 Harnyx | 62.8 | 1.07 | 258 | cpu-small | 134 | 24% |
+| 16 | sn56 Gradients | 61.3 | 371 | 2,272 | a100-80 | 8 | 40% |
+| 17 | sn82 Noah | 59.3 | 57.69 | 165 | rtx4090* | 79 | 4% |
+| 18 | sn127 Zils | 58.7 | 24.89 | 31.52 | rtx4090 | 6 | 84% |
+| 19 | sn15 ORO | 57.5 | 1.09 | 5,226 | cpu-small | 48 | 98% |
+| 20 | sn23 Trishool | 54.6 | 1,433 | 1,433 = | cpu-small | 1 | 100% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 31 |
-| concentrated (30–60%) | 26 |
-| dominated (60–90%) | 20 |
-| captured (>90%) | 35 |
+| wide (<30%) | 28 |
+| concentrated (30–60%) | 29 |
+| dominated (60–90%) | 21 |
+| captured (>90%) | 36 |
 
 ## Hardware evidence quality
 
@@ -106,21 +106,21 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
-| 2026-12-16T06:03 | sn2 | SCORING_COMMIT | sn2 commit touches scoring: Reconcile validator worker and signer with |
-| 2026-12-16T06:03 | sn3 | SCORING_COMMIT | sn3 commit touches scoring: Verify proxied channel receipts and add -- |
-| 2026-12-16T06:03 | sn7 | SCORING_COMMIT | sn7 commit touches scoring: validator auto-update |
-| 2026-12-16T06:03 | sn12 | RELEASE | sn12 released validator-staging-2026-12-15-49640724019-639-1: fix: mor |
-| 2026-12-16T06:03 | sn12 | SCORING_COMMIT | sn12 commit touches scoring: fix: more robust miner EVM collateral cac |
-| 2026-12-16T06:03 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: Merge feat/treasury-window-accessor-1215: |
-| 2026-12-16T06:03 | sn28 | RELEASE | sn28 released v0.6.13-dev |
-| 2026-12-16T06:03 | sn28 | README_TASK_DIFF | sn28 README task/scoring sections changed |
-| 2026-12-16T06:03 | sn41 | SCORING_COMMIT | sn41 commit touches scoring: Enabling research requirement in forecast |
-| 2026-12-16T06:03 | sn51 | RELEASE | sn51 released executor-v1.218 |
-| 2026-12-16T06:03 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-8336 - [P4] Retry a stalled validator |
-| 2026-12-16T06:03 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
-| 2026-12-16T06:03 | sn70 | SCORING_COMMIT | sn70 commit touches scoring: docs: receipts rollback line of its own;  |
-| 2026-12-16T06:03 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Verify capacity is unavailable on the fro |
-| 2026-12-16T06:03 | sn76 | RELEASE | sn76 released Ormas External Nitro Host Kit 0.0.19.1 (db7004ea0f72) |
+| 2026-12-16T17:04 | sn28 | SCORING_COMMIT | sn28 commit touches scoring: feat(attestd): add Phala Confidential AI  |
+| 2026-12-16T17:04 | sn42 | RELEASE | sn42 released v0.6.54 |
+| 2026-12-16T17:04 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: operator gate override: a verification th |
+| 2026-12-16T17:04 | sn42 | README_TASK_DIFF | sn42 README task/scoring sections changed |
+| 2026-12-16T17:04 | sn43 | BURN_DROP | sn43 burn fell 1.000 -> 0.000 - miners can earn again |
+| 2026-12-16T17:04 | sn46 | BURN_DROP | sn46 burn fell 0.998 -> 0.428 - miners can earn again |
+| 2026-12-16T17:04 | sn51 | RELEASE | sn51 released lium-protocol-v2.23.0 |
+| 2026-12-16T17:04 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-7708 - [P3] Validator: a registry tha |
+| 2026-12-16T17:04 | sn53 | RELEASE | sn53 released KVV results — kimi-k3.1-pro (2026-12-16) |
+| 2026-12-16T17:04 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Roadmap: compression formats and general  |
+| 2026-12-16T17:04 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
+| 2026-12-16T17:04 | sn70 | SCORING_COMMIT | sn70 commit touches scoring: Mechanism 1 guide: entry is open to every |
+| 2026-12-16T17:04 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Fail over throttled ranked Kimi draws bet |
+| 2026-12-16T17:04 | sn75 | RELEASE | sn75 released testnet/step5-92033 |
+| 2026-12-16T17:04 | sn86 | BURN_DROP | sn86 burn fell 1.000 -> 0.000 - miners can earn again |
 
 ---
 

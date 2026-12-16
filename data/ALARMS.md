@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-16T17:04:05Z, block 9736358
+# ALARMS - generated 2026-12-16T23:25:15Z, block 9738262
 
-window: first_seen in [2026-12-16T15:49:58Z, 2026-12-16T17:04:58Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-16T22:10:41Z, 2026-12-16T23:25:41Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,66 +9,45 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn43:burn_drop:0.000` | 43 | BURN_DROP | P0 | 2026-12-16T17:04:58Z | sn43 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn46:burn_drop:0.428` | 46 | BURN_DROP | P0 | 2026-12-16T17:04:58Z | sn46 burn fell 0.998 -> 0.428 - miners can earn again |
-| `sn86:burn_drop:0.000` | 86 | BURN_DROP | P0 | 2026-12-16T17:04:58Z | sn86 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn28:scoring_commit:2026-12-16T13:57:21Z` | 28 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn28 commit touches scoring: feat(attestd): add Phala Confidential AI verifier library (#494) |
-| `sn42:release:v0.6.54` | 42 | RELEASE | P1 | 2026-12-16T17:04:58Z | sn42 released v0.6.54 |
-| `sn42:scoring_commit:2026-12-16T09:54:51Z` | 42 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn42 commit touches scoring: operator gate override: a verification that failed on the platform's … |
-| `sn51:release:lium-protocol-v2.23.0` | 51 | RELEASE | P1 | 2026-12-16T17:04:58Z | sn51 released lium-protocol-v2.23.0 |
-| `sn51:scoring_commit:2026-12-16T14:19:12Z` | 51 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn51 commit touches scoring: DAH-7708 - [P3] Validator: a registry that did not answer asks to ret… |
-| `sn53:release:KVV results — kimi-k3.1-pro (2026-12-16)` | 53 | RELEASE | P1 | 2026-12-16T17:04:58Z | sn53 released KVV results — kimi-k3.1-pro (2026-12-16) |
-| `sn56:scoring_commit:2026-12-16T08:33:50Z` | 56 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn56 commit touches scoring: Roadmap: compression formats and general tasks in testing (#1552) |
-| `sn67:scoring_commit:2026-12-16T08:42:43Z` | 67 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261216.post3 |
-| `sn70:scoring_commit:2026-12-16T06:56:46Z` | 70 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn70 commit touches scoring: Mechanism 1 guide: entry is open to every SN70 miner |
-| `sn71:scoring_commit:2026-12-16T16:10:37Z` | 71 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn71 commit touches scoring: Fail over throttled ranked Kimi draws between verified provider roster |
-| `sn75:release:testnet/step5-92033` | 75 | RELEASE | P1 | 2026-12-16T17:04:58Z | sn75 released testnet/step5-92033 |
-| `sn94:scoring_commit:2026-12-16T16:39:29Z` | 94 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn94 commit touches scoring: room-kit: unify Genoa+Turin profiles and add standalone enclave verif… |
-| `sn132:scoring_commit:2026-12-16T16:20:42Z` | 132 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn132 commit touches scoring: Allow verified rental turnover and preserve vesting for reviewed isol… |
-| `sn137:scoring_commit:2026-12-16T16:23:33Z` | 137 | SCORING_COMMIT | P1 | 2026-12-16T17:04:58Z | sn137 commit touches scoring: feat(validator): measure the reference head before the candidate |
-| `sn42:readme_task_diff:de61778d247149fa` | 42 | README_TASK_DIFF | P2 | 2026-12-16T17:04:58Z | sn42 README task/scoring sections changed |
-| `sn137:readme_task_diff:6fb1414a5647fd93` | 137 | README_TASK_DIFF | P2 | 2026-12-16T17:04:58Z | sn137 README task/scoring sections changed |
+| `sn137:burn_drop:0.850` | 137 | BURN_DROP | P0 | 2026-12-16T23:25:41Z | sn137 burn fell 1.000 -> 0.850 - miners can earn again |
+| `sn2:scoring_commit:2026-12-16T18:21:10Z` | 2 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn2 commit touches scoring: Merge pull request #7 from DaniLabsAI/dan/operator-validator-update |
+| `sn24:release:ms.cpp v1.0.0 — Headless CLI (Apple Sili` | 24 | RELEASE | P1 | 2026-12-16T23:25:41Z | sn24 released ms.cpp v1.0.0 — Headless CLI (Apple Silicon M5/M6, RTX 5090, DGX Spark GB10) |
+| `sn25:release:v2026.12.16-1126618010` | 25 | RELEASE | P1 | 2026-12-16T23:25:41Z | sn25 released v2026.12.16-1126618010 |
+| `sn42:release:v0.6.57` | 42 | RELEASE | P1 | 2026-12-16T23:25:41Z | sn42 released v0.6.57 |
+| `sn42:scoring_commit:2026-12-16T22:07:41Z` | 42 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn42 commit touches scoring: release 0.6.57: the reference miner sweeps the parts a person moves b… |
+| `sn70:release:validator-v0.16.1` | 70 | RELEASE | P1 | 2026-12-16T23:25:41Z | sn70 released validator-v0.16.1 |
+| `sn71:scoring_commit:2026-12-16T21:55:30Z` | 71 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn71 commit touches scoring: Pin staged single-turn domain evaluations for eight configurations |
+| `sn75:release:testnet/v4/step5-92033` | 75 | RELEASE | P1 | 2026-12-16T23:25:41Z | sn75 released testnet/v4/step5-92033 |
+| `sn94:scoring_commit:2026-12-16T18:17:41Z` | 94 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn94 commit touches scoring: verify: check the owner-signed access mode in both guest verifiers |
+| `sn132:scoring_commit:2026-12-16T22:06:44Z` | 132 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn132 commit touches scoring: Admit provisional open miners during bounded, opt-in model launches |
+| `sn137:scoring_commit:2026-12-16T17:48:19Z` | 137 | SCORING_COMMIT | P1 | 2026-12-16T23:25:41Z | sn137 commit touches scoring: feat(validator): publish a session's prompts from its first verdict |
 
 ### detail
 
-- **`sn43:burn_drop:0.000`** - sn43 burn fell 1.000 -> 0.000 - miners can earn again
+- **`sn137:burn_drop:0.850`** - sn137 burn fell 1.000 -> 0.850 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn46:burn_drop:0.428`** - sn46 burn fell 0.998 -> 0.428 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn86:burn_drop:0.000`** - sn86 burn fell 1.000 -> 0.000 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn28:scoring_commit:2026-12-16T13:57:21Z`** - sn28 commit touches scoring: feat(attestd): add Phala Confidential AI verifier library (#494)
+- **`sn2:scoring_commit:2026-12-16T18:21:10Z`** - sn2 commit touches scoring: Merge pull request #7 from DaniLabsAI/dan/operator-validator-update
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.54`** - sn42 released v0.6.54
-  - published 2026-12-16T15:21:37Z (was v0.6.49)
-- **`sn42:scoring_commit:2026-12-16T09:54:51Z`** - sn42 commit touches scoring: operator gate override: a verification that failed on the platform's …
+- **`sn24:release:ms.cpp v1.0.0 — Headless CLI (Apple Sili`** - sn24 released ms.cpp v1.0.0 — Headless CLI (Apple Silicon M5/M6, RTX 5090, DGX Spark GB10)
+  - published 2026-12-16T18:14:50Z (was v0.4.1)
+- **`sn25:release:v2026.12.16-1126618010`** - sn25 released v2026.12.16-1126618010
+  - published 2026-12-16T23:08:53Z (was validator-v2026.12.15)
+- **`sn42:release:v0.6.57`** - sn42 released v0.6.57
+  - published 2026-12-16T22:11:05Z (was v0.6.54)
+- **`sn42:scoring_commit:2026-12-16T22:07:41Z`** - sn42 commit touches scoring: release 0.6.57: the reference miner sweeps the parts a person moves b…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:lium-protocol-v2.23.0`** - sn51 released lium-protocol-v2.23.0
-  - published 2026-12-16T13:33:06Z (was executor-v1.218)
-- **`sn51:scoring_commit:2026-12-16T14:19:12Z`** - sn51 commit touches scoring: DAH-7708 - [P3] Validator: a registry that did not answer asks to ret…
+- **`sn70:release:validator-v0.16.1`** - sn70 released validator-v0.16.1
+  - published 2026-12-16T20:15:15Z (was validator-v0.16.0)
+- **`sn71:scoring_commit:2026-12-16T21:55:30Z`** - sn71 commit touches scoring: Pin staged single-turn domain evaluations for eight configurations
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn53:release:KVV results — kimi-k3.1-pro (2026-12-16)`** - sn53 released KVV results — kimi-k3.1-pro (2026-12-16)
-  - published 2026-12-16T10:42:14Z (was v0.4.5: Merge pull request #42 from hanlinai/release/0.4.5)
-- **`sn56:scoring_commit:2026-12-16T08:33:50Z`** - sn56 commit touches scoring: Roadmap: compression formats and general tasks in testing (#1552)
+- **`sn75:release:testnet/v4/step5-92033`** - sn75 released testnet/v4/step5-92033
+  - published 2026-12-16T18:53:19Z (was testnet/step5-92033)
+- **`sn94:scoring_commit:2026-12-16T18:17:41Z`** - sn94 commit touches scoring: verify: check the owner-signed access mode in both guest verifiers
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-16T08:42:43Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261216.post3
+- **`sn132:scoring_commit:2026-12-16T22:06:44Z`** - sn132 commit touches scoring: Admit provisional open miners during bounded, opt-in model launches
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:scoring_commit:2026-12-16T06:56:46Z`** - sn70 commit touches scoring: Mechanism 1 guide: entry is open to every SN70 miner
+- **`sn137:scoring_commit:2026-12-16T17:48:19Z`** - sn137 commit touches scoring: feat(validator): publish a session's prompts from its first verdict
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-16T16:10:37Z`** - sn71 commit touches scoring: Fail over throttled ranked Kimi draws between verified provider roster
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn75:release:testnet/step5-92033`** - sn75 released testnet/step5-92033
-  - published 2026-12-16T12:35:35Z (was Runtime 92023)
-- **`sn94:scoring_commit:2026-12-16T16:39:29Z`** - sn94 commit touches scoring: room-kit: unify Genoa+Turin profiles and add standalone enclave verif…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-16T16:20:42Z`** - sn132 commit touches scoring: Allow verified rental turnover and preserve vesting for reviewed isol…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn137:scoring_commit:2026-12-16T16:23:33Z`** - sn137 commit touches scoring: feat(validator): measure the reference head before the candidate
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:readme_task_diff:de61778d247149fa`** - sn42 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn137:readme_task_diff:6fb1414a5647fd93`** - sn137 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -81,6 +60,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn137:new_subnet:b9704178` | 137 | NEW_SUBNET | 2026-12-12T05:47:08Z | NEW SUBNET sn137 "Prexon" first seen |
 | `sn138:new_subnet:b9717083` | 138 | NEW_SUBNET | 2026-12-14T00:48:51Z | NEW SUBNET sn138 "glagolitic_dobro" first seen |
 | `sn139:new_subnet:b9733054` | 139 | NEW_SUBNET | 2026-12-16T06:03:29Z | NEW SUBNET sn139 "Tisney" first seen |
+| `sn43:burn_drop:0.000` | 43 | BURN_DROP | 2026-12-16T17:04:58Z | sn43 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn46:burn_drop:0.428` | 46 | BURN_DROP | 2026-12-16T17:04:58Z | sn46 burn fell 0.998 -> 0.428 - miners can earn again |
+| `sn86:burn_drop:0.000` | 86 | BURN_DROP | 2026-12-16T17:04:58Z | sn86 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn15:release:v3.0.11` | 15 | RELEASE | 2026-12-10T05:58:56Z | sn15 released v3.0.11 |
 | `sn15:scoring_commit:2026-12-09T21:18:36Z` | 15 | SCORING_COMMIT | 2026-12-10T05:58:56Z | sn15 commit touches scoring: feat(validator): count run model spend at the proxy; cost cutoff behi… |
 | `sn25:scoring_commit:2026-12-09T17:55:20Z` | 25 | SCORING_COMMIT | 2026-12-10T05:58:56Z | sn25 commit touches scoring: Merge fix/server-fixture-inert-validator-grants-1207: the portable Se… |
@@ -220,6 +202,20 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn120:scoring_commit:2026-12-15T19:56:59Z` | 120 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn120 commit touches scoring: Open checkpoint performance against the king from each Live evaluatio… |
 | `sn132:scoring_commit:2026-12-15T23:53:30Z` | 132 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn132 commit touches scoring: Restore uniform rolling latency evidence and guard against miner-spec… |
 | `sn137:scoring_commit:2026-12-15T22:10:15Z` | 137 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn137 commit touches scoring: feat(dashboard): flag models with an open evaluation session |
+| `sn28:scoring_commit:2026-12-16T13:57:21Z` | 28 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn28 commit touches scoring: feat(attestd): add Phala Confidential AI verifier library (#494) |
+| `sn42:release:v0.6.54` | 42 | RELEASE | 2026-12-16T17:04:58Z | sn42 released v0.6.54 |
+| `sn42:scoring_commit:2026-12-16T09:54:51Z` | 42 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn42 commit touches scoring: operator gate override: a verification that failed on the platform's … |
+| `sn51:release:lium-protocol-v2.23.0` | 51 | RELEASE | 2026-12-16T17:04:58Z | sn51 released lium-protocol-v2.23.0 |
+| `sn51:scoring_commit:2026-12-16T14:19:12Z` | 51 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn51 commit touches scoring: DAH-7708 - [P3] Validator: a registry that did not answer asks to ret… |
+| `sn53:release:KVV results — kimi-k3.1-pro (2026-12-16)` | 53 | RELEASE | 2026-12-16T17:04:58Z | sn53 released KVV results — kimi-k3.1-pro (2026-12-16) |
+| `sn56:scoring_commit:2026-12-16T08:33:50Z` | 56 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn56 commit touches scoring: Roadmap: compression formats and general tasks in testing (#1552) |
+| `sn67:scoring_commit:2026-12-16T08:42:43Z` | 67 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261216.post3 |
+| `sn70:scoring_commit:2026-12-16T06:56:46Z` | 70 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn70 commit touches scoring: Mechanism 1 guide: entry is open to every SN70 miner |
+| `sn71:scoring_commit:2026-12-16T16:10:37Z` | 71 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn71 commit touches scoring: Fail over throttled ranked Kimi draws between verified provider roster |
+| `sn75:release:testnet/step5-92033` | 75 | RELEASE | 2026-12-16T17:04:58Z | sn75 released testnet/step5-92033 |
+| `sn94:scoring_commit:2026-12-16T16:39:29Z` | 94 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn94 commit touches scoring: room-kit: unify Genoa+Turin profiles and add standalone enclave verif… |
+| `sn132:scoring_commit:2026-12-16T16:20:42Z` | 132 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn132 commit touches scoring: Allow verified rental turnover and preserve vesting for reviewed isol… |
+| `sn137:scoring_commit:2026-12-16T16:23:33Z` | 137 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn137 commit touches scoring: feat(validator): measure the reference head before the candidate |
 | `sn37:readme_task_diff:1270690ee6136948` | 37 | README_TASK_DIFF | 2026-12-10T05:58:56Z | sn37 README task/scoring sections changed |
 | `sn131:readme_task_diff:d5016d8acc619482` | 131 | README_TASK_DIFF | 2026-12-10T05:58:56Z | sn131 README task/scoring sections changed |
 | `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
@@ -241,6 +237,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn28:readme_task_diff:43fdb9ea95a854d4` | 28 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn28 README task/scoring sections changed |
 | `sn116:readme_task_diff:fb097ddfbbf5035c` | 116 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn116 README task/scoring sections changed |
 | `sn137:readme_task_diff:112e14e306bbb517` | 137 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn137 README task/scoring sections changed |
+| `sn42:readme_task_diff:de61778d247149fa` | 42 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn42 README task/scoring sections changed |
+| `sn137:readme_task_diff:6fb1414a5647fd93` | 137 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn137 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

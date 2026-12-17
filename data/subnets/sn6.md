@@ -1,24 +1,24 @@
 # sn6 - Numinous (ζ)
 
-snapshot_utc: 2026-12-17T16:49:43Z  |  block: 9743477  |  row_status: ok
+snapshot_utc: 2026-12-17T21:09:45Z  |  block: 9744778  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.2 TAO (32.186 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 101  |  free: 0
-- subnet age: 906.0 days  |  registered at block 3219949
+- registration cost: 0.2 TAO (32.678 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 92  |  free: 0
+- subnet age: 906.2 days  |  registered at block 3219949
 - weights_version: 4000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 19.276164411626922** (uid 82) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.06864730915821553
-- top_miner_usd_day: 115.91784624456277 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 14.895012673587443** (uid 223) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.08375827182898282
+- top_miner_usd_day: 119.29969850841452 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 88  |  gini: 0.8630281954078352  |  top1_share: 0.12891847734803255  |  top10_share: 0.848666228947489
+- earners: 79  |  gini: 0.8597058009533485  |  top1_share: 0.13048125076340542  |  top10_share: 0.8946042506412606
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,7 +36,7 @@ snapshot_utc: 2026-12-17T16:49:43Z  |  block: 9743477  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -8.1505 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -8.1494 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 

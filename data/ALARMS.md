@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-17T16:49:43Z, block 9743477
+# ALARMS - generated 2026-12-17T21:09:45Z, block 9744778
 
-window: first_seen in [2026-12-17T15:35:12Z, 2026-12-17T16:50:12Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-17T19:55:11Z, 2026-12-17T21:10:11Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,47 +9,38 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.17-1127213230` | 25 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn25 released v2026.12.17-1127213230 |
-| `sn28:release:v0.6.15-dev` | 28 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn28 released v0.6.15-dev |
-| `sn28:scoring_commit:2026-12-17T12:31:13Z` | 28 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506 |
-| `sn42:release:v0.6.61` | 42 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn42 released v0.6.61 |
-| `sn51:release:executor-v1.219` | 51 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn51 released executor-v1.219 |
-| `sn51:scoring_commit:2026-12-17T13:27:00Z` | 51 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker… |
-| `sn67:scoring_commit:2026-12-17T08:40:06Z` | 67 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3 |
-| `sn71:scoring_commit:2026-12-17T16:09:42Z` | 71 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71… |
-| `sn75:release:testnet/v5/step7-92035` | 75 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn75 released testnet/v5/step7-92035 |
-| `sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea` | 76 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff) |
-| `sn81:scoring_commit:2026-12-17T13:03:48Z` | 81 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn81 commit touches scoring: feat(models): one model registry for every task (#771) |
-| `sn132:scoring_commit:2026-12-17T16:41:22Z` | 132 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat… |
-| `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | P2 | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
+| `sn33:burn_drop:0.000` | 33 | BURN_DROP | P0 | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn76:burn_drop:0.640` | 76 | BURN_DROP | P0 | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
+| `sn2:scoring_commit:2026-12-17T19:36:20Z` | 2 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs |
+| `sn37:scoring_commit:2026-12-17T17:28:37Z` | 37 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56) |
+| `sn71:scoring_commit:2026-12-17T19:24:51Z` | 71 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati… |
+| `sn82:scoring_commit:2026-12-17T19:18:19Z` | 82 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance |
+| `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
+| `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
+| `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | P2 | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
+| `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | P2 | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.17-1127213230`** - sn25 released v2026.12.17-1127213230
-  - published 2026-12-17T15:41:41Z (was v2026.12.16-1126789500)
-- **`sn28:release:v0.6.15-dev`** - sn28 released v0.6.15-dev
-  - published 2026-12-17T13:19:16Z (was v0.6.14-dev)
-- **`sn28:scoring_commit:2026-12-17T12:31:13Z`** - sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506
+- **`sn33:burn_drop:0.000`** - sn33 burn fell 1.000 -> 0.000 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn76:burn_drop:0.640`** - sn76 burn fell 0.992 -> 0.640 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn2:scoring_commit:2026-12-17T19:36:20Z`** - sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.61`** - sn42 released v0.6.61
-  - published 2026-12-17T11:42:45Z (was v0.6.60)
-- **`sn51:release:executor-v1.219`** - sn51 released executor-v1.219
-  - published 2026-12-17T16:36:13Z (was lium-protocol-v2.23.0)
-- **`sn51:scoring_commit:2026-12-17T13:27:00Z`** - sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker…
+- **`sn37:scoring_commit:2026-12-17T17:28:37Z`** - sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-17T08:40:06Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3
+- **`sn71:scoring_commit:2026-12-17T19:24:51Z`** - sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-17T16:09:42Z`** - sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71…
+- **`sn82:scoring_commit:2026-12-17T19:18:19Z`** - sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn75:release:testnet/v5/step7-92035`** - sn75 released testnet/v5/step7-92035
-  - published 2026-12-17T10:41:14Z (was testnet/v4/step5-92033)
-- **`sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea`** - sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff)
-  - published 2026-12-17T12:31:54Z (was Ormas External Nitro Host Kit 0.0.19.1 (db7004ea0f72))
-- **`sn81:scoring_commit:2026-12-17T13:03:48Z`** - sn81 commit touches scoring: feat(models): one model registry for every task (#771)
+- **`sn120:scoring_commit:2026-12-17T19:44:41Z`** - sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-17T16:41:22Z`** - sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat…
+- **`sn137:scoring_commit:2026-12-17T21:01:31Z`** - sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn28:readme_task_diff:f397cdd49f0c8263`** - sn28 README task/scoring sections changed
+- **`sn82:readme_task_diff:4ec7f57de54c8777`** - sn82 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn137:readme_task_diff:7264bd21d94b9d3f`** - sn137 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -232,6 +223,18 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn94:scoring_commit:2026-12-17T07:13:13Z` | 94 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn94 commit touches scoring: fix(sandbox): verify /work removal, add root-daemon fallback, and har… |
 | `sn108:scoring_commit:2026-12-16T13:16:18Z` | 108 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn108 commit touches scoring: Miner CLI: burn the submission fee (add_stake_burn) instead of sendin… |
 | `sn111:scoring_commit:2026-12-17T03:35:42Z` | 111 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn111 commit touches scoring: Validate reduced stage policy during round creation |
+| `sn25:release:v2026.12.17-1127213230` | 25 | RELEASE | 2026-12-17T16:50:12Z | sn25 released v2026.12.17-1127213230 |
+| `sn28:release:v0.6.15-dev` | 28 | RELEASE | 2026-12-17T16:50:12Z | sn28 released v0.6.15-dev |
+| `sn28:scoring_commit:2026-12-17T12:31:13Z` | 28 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506 |
+| `sn42:release:v0.6.61` | 42 | RELEASE | 2026-12-17T16:50:12Z | sn42 released v0.6.61 |
+| `sn51:release:executor-v1.219` | 51 | RELEASE | 2026-12-17T16:50:12Z | sn51 released executor-v1.219 |
+| `sn51:scoring_commit:2026-12-17T13:27:00Z` | 51 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker… |
+| `sn67:scoring_commit:2026-12-17T08:40:06Z` | 67 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3 |
+| `sn71:scoring_commit:2026-12-17T16:09:42Z` | 71 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71… |
+| `sn75:release:testnet/v5/step7-92035` | 75 | RELEASE | 2026-12-17T16:50:12Z | sn75 released testnet/v5/step7-92035 |
+| `sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea` | 76 | RELEASE | 2026-12-17T16:50:12Z | sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff) |
+| `sn81:scoring_commit:2026-12-17T13:03:48Z` | 81 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn81 commit touches scoring: feat(models): one model registry for every task (#771) |
+| `sn132:scoring_commit:2026-12-17T16:41:22Z` | 132 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat… |
 | `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
 | `sn70:readme_task_diff:1f1230cdaf6e3244` | 70 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn70 README task/scoring sections changed |
 | `sn90:readme_task_diff:b2d6d0ea0cf30d9c` | 90 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn90 README task/scoring sections changed |
@@ -259,6 +262,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn67:readme_task_diff:168ae8d94fe8ae33` | 67 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn67 README task/scoring sections changed |
 | `sn82:readme_task_diff:1e54e11d2ffe48f1` | 82 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn82 README task/scoring sections changed |
 | `sn130:readme_task_diff:93071e072c3488a6` | 130 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn130 README task/scoring sections changed |
+| `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

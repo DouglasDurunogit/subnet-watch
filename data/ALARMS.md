@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-17T10:25:08Z, block 9741554
+# ALARMS - generated 2026-12-17T16:49:43Z, block 9743477
 
-window: first_seen in [2026-12-17T09:10:29Z, 2026-12-17T10:25:29Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-17T15:35:12Z, 2026-12-17T16:50:12Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,65 +9,47 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn2:scoring_commit:2026-12-17T06:19:53Z` | 2 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn2 commit touches scoring: Credit all verified video duration across model switches |
-| `sn25:release:v2026.12.16-1126789500` | 25 | RELEASE | P1 | 2026-12-17T10:25:29Z | sn25 released v2026.12.16-1126789500 |
-| `sn25:scoring_commit:2026-12-17T06:45:03Z` | 25 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn25 commit touches scoring: protocol, demand: a small-order ed25519 key never verifies where the … |
-| `sn28:release:v0.6.14-dev` | 28 | RELEASE | P1 | 2026-12-17T10:25:29Z | sn28 released v0.6.14-dev |
-| `sn39:scoring_commit:2026-12-16T18:21:02Z` | 39 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn39 commit touches scoring: take each signed addition once and close a day before validators read  |
-| `sn42:release:v0.6.60` | 42 | RELEASE | P1 | 2026-12-17T10:25:29Z | sn42 released v0.6.60 |
-| `sn42:scoring_commit:2026-12-17T09:48:21Z` | 42 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn42 commit touches scoring: release 0.6.60: the reference miner researches, then builds, in two s… |
-| `sn51:scoring_commit:2026-12-17T09:06:43Z` | 51 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn51 commit touches scoring: DAH-8407, reduce redundant waits in validator container tests (#2822) |
-| `sn67:scoring_commit:2026-12-17T06:30:44Z` | 67 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post2 |
-| `sn71:scoring_commit:2026-12-17T08:44:40Z` | 71 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn71 commit touches scoring: Merge pull request #2060 from leadpoet/claude/validator-lag-guidance-… |
-| `sn82:scoring_commit:2026-12-17T01:11:56Z` | 82 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn82 commit touches scoring: Add V2.3 scoring rules and runtime 508 compatibility |
-| `sn94:scoring_commit:2026-12-17T07:13:13Z` | 94 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn94 commit touches scoring: fix(sandbox): verify /work removal, add root-daemon fallback, and har… |
-| `sn108:scoring_commit:2026-12-16T13:16:18Z` | 108 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn108 commit touches scoring: Miner CLI: burn the submission fee (add_stake_burn) instead of sendin… |
-| `sn111:scoring_commit:2026-12-17T03:35:42Z` | 111 | SCORING_COMMIT | P1 | 2026-12-17T10:25:29Z | sn111 commit touches scoring: Validate reduced stage policy during round creation |
-| `sn39:readme_task_diff:45750083ed811b5c` | 39 | README_TASK_DIFF | P2 | 2026-12-17T10:25:29Z | sn39 README task/scoring sections changed |
-| `sn42:readme_task_diff:92ea976b129853b1` | 42 | README_TASK_DIFF | P2 | 2026-12-17T10:25:29Z | sn42 README task/scoring sections changed |
-| `sn67:readme_task_diff:168ae8d94fe8ae33` | 67 | README_TASK_DIFF | P2 | 2026-12-17T10:25:29Z | sn67 README task/scoring sections changed |
-| `sn82:readme_task_diff:1e54e11d2ffe48f1` | 82 | README_TASK_DIFF | P2 | 2026-12-17T10:25:29Z | sn82 README task/scoring sections changed |
-| `sn130:readme_task_diff:93071e072c3488a6` | 130 | README_TASK_DIFF | P2 | 2026-12-17T10:25:29Z | sn130 README task/scoring sections changed |
+| `sn25:release:v2026.12.17-1127213230` | 25 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn25 released v2026.12.17-1127213230 |
+| `sn28:release:v0.6.15-dev` | 28 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn28 released v0.6.15-dev |
+| `sn28:scoring_commit:2026-12-17T12:31:13Z` | 28 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506 |
+| `sn42:release:v0.6.61` | 42 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn42 released v0.6.61 |
+| `sn51:release:executor-v1.219` | 51 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn51 released executor-v1.219 |
+| `sn51:scoring_commit:2026-12-17T13:27:00Z` | 51 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker… |
+| `sn67:scoring_commit:2026-12-17T08:40:06Z` | 67 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3 |
+| `sn71:scoring_commit:2026-12-17T16:09:42Z` | 71 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71… |
+| `sn75:release:testnet/v5/step7-92035` | 75 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn75 released testnet/v5/step7-92035 |
+| `sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea` | 76 | RELEASE | P1 | 2026-12-17T16:50:12Z | sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff) |
+| `sn81:scoring_commit:2026-12-17T13:03:48Z` | 81 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn81 commit touches scoring: feat(models): one model registry for every task (#771) |
+| `sn132:scoring_commit:2026-12-17T16:41:22Z` | 132 | SCORING_COMMIT | P1 | 2026-12-17T16:50:12Z | sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat… |
+| `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | P2 | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
 
 ### detail
 
-- **`sn2:scoring_commit:2026-12-17T06:19:53Z`** - sn2 commit touches scoring: Credit all verified video duration across model switches
+- **`sn25:release:v2026.12.17-1127213230`** - sn25 released v2026.12.17-1127213230
+  - published 2026-12-17T15:41:41Z (was v2026.12.16-1126789500)
+- **`sn28:release:v0.6.15-dev`** - sn28 released v0.6.15-dev
+  - published 2026-12-17T13:19:16Z (was v0.6.14-dev)
+- **`sn28:scoring_commit:2026-12-17T12:31:13Z`** - sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:release:v2026.12.16-1126789500`** - sn25 released v2026.12.16-1126789500
-  - published 2026-12-17T03:55:13Z (was v2026.12.16-1126618010)
-- **`sn25:scoring_commit:2026-12-17T06:45:03Z`** - sn25 commit touches scoring: protocol, demand: a small-order ed25519 key never verifies where the …
+- **`sn42:release:v0.6.61`** - sn42 released v0.6.61
+  - published 2026-12-17T11:42:45Z (was v0.6.60)
+- **`sn51:release:executor-v1.219`** - sn51 released executor-v1.219
+  - published 2026-12-17T16:36:13Z (was lium-protocol-v2.23.0)
+- **`sn51:scoring_commit:2026-12-17T13:27:00Z`** - sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn28:release:v0.6.14-dev`** - sn28 released v0.6.14-dev
-  - published 2026-12-17T10:04:19Z (was v0.6.13-dev)
-- **`sn39:scoring_commit:2026-12-16T18:21:02Z`** - sn39 commit touches scoring: take each signed addition once and close a day before validators read 
+- **`sn67:scoring_commit:2026-12-17T08:40:06Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.60`** - sn42 released v0.6.60
-  - published 2026-12-17T09:52:08Z (was v0.6.57)
-- **`sn42:scoring_commit:2026-12-17T09:48:21Z`** - sn42 commit touches scoring: release 0.6.60: the reference miner researches, then builds, in two s…
+- **`sn71:scoring_commit:2026-12-17T16:09:42Z`** - sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-17T09:06:43Z`** - sn51 commit touches scoring: DAH-8407, reduce redundant waits in validator container tests (#2822)
+- **`sn75:release:testnet/v5/step7-92035`** - sn75 released testnet/v5/step7-92035
+  - published 2026-12-17T10:41:14Z (was testnet/v4/step5-92033)
+- **`sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea`** - sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff)
+  - published 2026-12-17T12:31:54Z (was Ormas External Nitro Host Kit 0.0.19.1 (db7004ea0f72))
+- **`sn81:scoring_commit:2026-12-17T13:03:48Z`** - sn81 commit touches scoring: feat(models): one model registry for every task (#771)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-17T06:30:44Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post2
+- **`sn132:scoring_commit:2026-12-17T16:41:22Z`** - sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-17T08:44:40Z`** - sn71 commit touches scoring: Merge pull request #2060 from leadpoet/claude/validator-lag-guidance-…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-17T01:11:56Z`** - sn82 commit touches scoring: Add V2.3 scoring rules and runtime 508 compatibility
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn94:scoring_commit:2026-12-17T07:13:13Z`** - sn94 commit touches scoring: fix(sandbox): verify /work removal, add root-daemon fallback, and har…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn108:scoring_commit:2026-12-16T13:16:18Z`** - sn108 commit touches scoring: Miner CLI: burn the submission fee (add_stake_burn) instead of sendin…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn111:scoring_commit:2026-12-17T03:35:42Z`** - sn111 commit touches scoring: Validate reduced stage policy during round creation
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn39:readme_task_diff:45750083ed811b5c`** - sn39 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn42:readme_task_diff:92ea976b129853b1`** - sn42 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn67:readme_task_diff:168ae8d94fe8ae33`** - sn67 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn82:readme_task_diff:1e54e11d2ffe48f1`** - sn82 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn130:readme_task_diff:93071e072c3488a6`** - sn130 README task/scoring sections changed
+- **`sn28:readme_task_diff:f397cdd49f0c8263`** - sn28 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -236,6 +218,20 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-17T03:00:18Z` | 71 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn71 commit touches scoring: Bind eight evaluation-only workflow rosters to the reviewed SN71 windo |
 | `sn111:scoring_commit:2026-12-17T02:57:10Z` | 111 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn111 commit touches scoring: Fix Qwen validator schema transport |
 | `sn132:scoring_commit:2026-12-17T00:09:59Z` | 132 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn132 commit touches scoring: Verify signed DeepSeek assignments independently of benchmark readines |
+| `sn2:scoring_commit:2026-12-17T06:19:53Z` | 2 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn2 commit touches scoring: Credit all verified video duration across model switches |
+| `sn25:release:v2026.12.16-1126789500` | 25 | RELEASE | 2026-12-17T10:25:29Z | sn25 released v2026.12.16-1126789500 |
+| `sn25:scoring_commit:2026-12-17T06:45:03Z` | 25 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn25 commit touches scoring: protocol, demand: a small-order ed25519 key never verifies where the … |
+| `sn28:release:v0.6.14-dev` | 28 | RELEASE | 2026-12-17T10:25:29Z | sn28 released v0.6.14-dev |
+| `sn39:scoring_commit:2026-12-16T18:21:02Z` | 39 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn39 commit touches scoring: take each signed addition once and close a day before validators read  |
+| `sn42:release:v0.6.60` | 42 | RELEASE | 2026-12-17T10:25:29Z | sn42 released v0.6.60 |
+| `sn42:scoring_commit:2026-12-17T09:48:21Z` | 42 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn42 commit touches scoring: release 0.6.60: the reference miner researches, then builds, in two s… |
+| `sn51:scoring_commit:2026-12-17T09:06:43Z` | 51 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn51 commit touches scoring: DAH-8407, reduce redundant waits in validator container tests (#2822) |
+| `sn67:scoring_commit:2026-12-17T06:30:44Z` | 67 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post2 |
+| `sn71:scoring_commit:2026-12-17T08:44:40Z` | 71 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn71 commit touches scoring: Merge pull request #2060 from leadpoet/claude/validator-lag-guidance-… |
+| `sn82:scoring_commit:2026-12-17T01:11:56Z` | 82 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn82 commit touches scoring: Add V2.3 scoring rules and runtime 508 compatibility |
+| `sn94:scoring_commit:2026-12-17T07:13:13Z` | 94 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn94 commit touches scoring: fix(sandbox): verify /work removal, add root-daemon fallback, and har… |
+| `sn108:scoring_commit:2026-12-16T13:16:18Z` | 108 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn108 commit touches scoring: Miner CLI: burn the submission fee (add_stake_burn) instead of sendin… |
+| `sn111:scoring_commit:2026-12-17T03:35:42Z` | 111 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn111 commit touches scoring: Validate reduced stage policy during round creation |
 | `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
 | `sn70:readme_task_diff:1f1230cdaf6e3244` | 70 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn70 README task/scoring sections changed |
 | `sn90:readme_task_diff:b2d6d0ea0cf30d9c` | 90 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn90 README task/scoring sections changed |
@@ -258,6 +254,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn42:readme_task_diff:de61778d247149fa` | 42 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn42 README task/scoring sections changed |
 | `sn137:readme_task_diff:6fb1414a5647fd93` | 137 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn137 README task/scoring sections changed |
 | `sn54:readme_task_diff:f10d70a0c3d0a97b` | 54 | README_TASK_DIFF | 2026-12-17T03:26:54Z | sn54 README task/scoring sections changed |
+| `sn39:readme_task_diff:45750083ed811b5c` | 39 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn39 README task/scoring sections changed |
+| `sn42:readme_task_diff:92ea976b129853b1` | 42 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn42 README task/scoring sections changed |
+| `sn67:readme_task_diff:168ae8d94fe8ae33` | 67 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn67 README task/scoring sections changed |
+| `sn82:readme_task_diff:1e54e11d2ffe48f1` | 82 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn82 README task/scoring sections changed |
+| `sn130:readme_task_diff:93071e072c3488a6` | 130 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn130 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

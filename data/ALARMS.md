@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-17T21:09:45Z, block 9744778
+# ALARMS - generated 2026-12-18T00:52:39Z, block 9745892
 
-window: first_seen in [2026-12-17T19:55:11Z, 2026-12-17T21:10:11Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-17T23:38:06Z, 2026-12-18T00:53:06Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,45 +9,20 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn33:burn_drop:0.000` | 33 | BURN_DROP | P0 | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn76:burn_drop:0.640` | 76 | BURN_DROP | P0 | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
-| `sn2:scoring_commit:2026-12-17T19:36:20Z` | 2 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs |
-| `sn37:scoring_commit:2026-12-17T17:28:37Z` | 37 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56) |
-| `sn71:scoring_commit:2026-12-17T19:24:51Z` | 71 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati… |
-| `sn82:scoring_commit:2026-12-17T19:18:19Z` | 82 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance |
-| `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
-| `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | P1 | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
-| `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | P2 | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
-| `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | P2 | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
+| `sn94:scoring_commit:2026-12-17T23:28:03Z` | 94 | SCORING_COMMIT | P1 | 2026-12-18T00:53:06Z | sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w… |
+| `sn37:readme_task_diff:215d6ac7af33afe1` | 37 | README_TASK_DIFF | P2 | 2026-12-18T00:53:06Z | sn37 README task/scoring sections changed |
 
 ### detail
 
-- **`sn33:burn_drop:0.000`** - sn33 burn fell 1.000 -> 0.000 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn76:burn_drop:0.640`** - sn76 burn fell 0.992 -> 0.640 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn2:scoring_commit:2026-12-17T19:36:20Z`** - sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs
+- **`sn94:scoring_commit:2026-12-17T23:28:03Z`** - sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:scoring_commit:2026-12-17T17:28:37Z`** - sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-17T19:24:51Z`** - sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-17T19:18:19Z`** - sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-17T19:44:41Z`** - sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn137:scoring_commit:2026-12-17T21:01:31Z`** - sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:readme_task_diff:4ec7f57de54c8777`** - sn82 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn137:readme_task_diff:7264bd21d94b9d3f`** - sn137 README task/scoring sections changed
+- **`sn37:readme_task_diff:215d6ac7af33afe1`** - sn37 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn136:weights_version_bump:7` | 136 | WEIGHTS_VERSION_BUMP | 2026-12-10T22:28:23Z | sn136 weights_version 0 -> 7 |
 | `sn2:burn_drop:0.757` | 2 | BURN_DROP | 2026-12-11T11:49:23Z | sn2 burn fell 1.000 -> 0.757 - miners can earn again |
 | `sn137:new_subnet:b9704178` | 137 | NEW_SUBNET | 2026-12-12T05:47:08Z | NEW SUBNET sn137 "Prexon" first seen |
 | `sn138:new_subnet:b9717083` | 138 | NEW_SUBNET | 2026-12-14T00:48:51Z | NEW SUBNET sn138 "glagolitic_dobro" first seen |
@@ -58,26 +33,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn137:burn_drop:0.850` | 137 | BURN_DROP | 2026-12-16T23:25:41Z | sn137 burn fell 1.000 -> 0.850 - miners can earn again |
 | `sn71:burn_drop:0.611` | 71 | BURN_DROP | 2026-12-17T03:26:54Z | sn71 burn fell 1.000 -> 0.611 - miners can earn again |
 | `sn76:burn_drop:0.971` | 76 | BURN_DROP | 2026-12-17T03:26:54Z | sn76 burn fell 0.996 -> 0.971 - miners can earn again |
-| `sn7:scoring_commit:2026-12-10T15:18:30Z` | 7 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn7 commit touches scoring: miners can get closed positions with signed request |
-| `sn9:release:v4.14.3` | 9 | RELEASE | 2026-12-10T22:28:23Z | sn9 released v4.14.3 |
-| `sn25:scoring_commit:2026-12-10T09:13:39Z` | 25 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn25 commit touches scoring: Merge fix/miner-self-register-1210: a signed-in device that never sen… |
-| `sn28:release:v0.6.11-dev` | 28 | RELEASE | 2026-12-10T22:28:23Z | sn28 released v0.6.11-dev |
-| `sn28:scoring_commit:2026-12-10T20:02:25Z` | 28 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn28 commit touches scoring: Validate container environment values at startup (#475) |
-| `sn41:scoring_commit:2026-12-10T19:35:34Z` | 41 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn41 commit touches scoring: Merge pull request #72 from corvxai/validator-epoch-scores-api |
-| `sn51:release:executor-v1.215` | 51 | RELEASE | 2026-12-10T22:28:23Z | sn51 released executor-v1.215 |
-| `sn51:scoring_commit:2026-12-10T18:52:32Z` | 51 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn51 commit touches scoring: DAH-7623 - [P2] Validator: map the new host readings and test the ven… |
-| `sn53:scoring_commit:2026-12-10T09:56:41Z` | 53 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn53 commit touches scoring: Merge pull request #75 from hanlinai/fix/tee-miner-attn-dp-size |
-| `sn67:scoring_commit:2026-12-10T06:38:12Z` | 67 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261210.post0 |
-| `sn70:release:validator-v0.15.0 (Protocol v5.4)` | 70 | RELEASE | 2026-12-10T22:28:23Z | sn70 released validator-v0.15.0 (Protocol v5.4) |
-| `sn71:scoring_commit:2026-12-10T21:57:30Z` | 71 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn71 commit touches scoring: Sign and verify SN71 weights on Finney runtime 501 |
-| `sn78:scoring_commit:2026-12-10T19:17:36Z` | 78 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn78 commit touches scoring: Move the TAO Gateway code to an archive branch, 11 outside miners |
-| `sn81:scoring_commit:2026-12-10T08:48:55Z` | 81 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn81 commit touches scoring: Merge pull request #738 from reliquadotai/fix/miner-bridged-state-pre… |
-| `sn92:release:REAX Yardstick — corrected Window 3 guid` | 92 | RELEASE | 2026-12-10T22:28:23Z | sn92 released REAX Yardstick — corrected Window 3 guide |
-| `sn111:release:v2.2.0` | 111 | RELEASE | 2026-12-10T22:28:23Z | sn111 released v2.2.0 |
-| `sn117:release:everycli v1.4.1` | 117 | RELEASE | 2026-12-10T22:28:23Z | sn117 released everycli v1.4.1 |
-| `sn117:scoring_commit:2026-12-10T13:55:55Z` | 117 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn117 commit touches scoring: Prepare everycli v1.4.1 and verify the default Omni video budget |
-| `sn132:scoring_commit:2026-12-10T21:06:30Z` | 132 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn132 commit touches scoring: Resume load-test comparisons on a shared verified prefix |
-| `sn133:scoring_commit:2026-12-10T16:02:48Z` | 133 | SCORING_COMMIT | 2026-12-10T22:28:23Z | sn133 commit touches scoring: Add signet miner winner (#10) |
+| `sn33:burn_drop:0.000` | 33 | BURN_DROP | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn76:burn_drop:0.640` | 76 | BURN_DROP | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
 | `sn7:scoring_commit:2026-12-11T00:10:00Z` | 7 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn7 commit touches scoring: 15-days window performance scoring |
 | `sn25:release:v2026.12.10-1121560310` | 25 | RELEASE | 2026-12-11T11:49:23Z | sn25 released v2026.12.10-1121560310 |
 | `sn27:scoring_commit:2026-12-11T05:38:40Z` | 27 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn27 commit touches scoring: Merge pull request #6 from Komms-protocol/task/burn-and-terms |
@@ -235,9 +192,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea` | 76 | RELEASE | 2026-12-17T16:50:12Z | sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff) |
 | `sn81:scoring_commit:2026-12-17T13:03:48Z` | 81 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn81 commit touches scoring: feat(models): one model registry for every task (#771) |
 | `sn132:scoring_commit:2026-12-17T16:41:22Z` | 132 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat… |
-| `sn7:readme_task_diff:e398c6d075beba29` | 7 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn7 README task/scoring sections changed |
-| `sn70:readme_task_diff:1f1230cdaf6e3244` | 70 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn70 README task/scoring sections changed |
-| `sn90:readme_task_diff:b2d6d0ea0cf30d9c` | 90 | README_TASK_DIFF | 2026-12-10T22:28:23Z | sn90 README task/scoring sections changed |
+| `sn2:scoring_commit:2026-12-17T19:36:20Z` | 2 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs |
+| `sn37:scoring_commit:2026-12-17T17:28:37Z` | 37 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56) |
+| `sn71:scoring_commit:2026-12-17T19:24:51Z` | 71 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati… |
+| `sn82:scoring_commit:2026-12-17T19:18:19Z` | 82 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance |
+| `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
+| `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
 | `sn7:readme_task_diff:62948aa849ac2af5` | 7 | README_TASK_DIFF | 2026-12-11T11:49:23Z | sn7 README task/scoring sections changed |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
@@ -263,6 +223,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn82:readme_task_diff:1e54e11d2ffe48f1` | 82 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn82 README task/scoring sections changed |
 | `sn130:readme_task_diff:93071e072c3488a6` | 130 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn130 README task/scoring sections changed |
 | `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
+| `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
+| `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

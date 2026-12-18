@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-18T00:52:39Z, block 9745892
+# ALARMS - generated 2026-12-18T06:28:54Z, block 9747573
 
-window: first_seen in [2026-12-17T23:38:06Z, 2026-12-18T00:53:06Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-18T05:14:18Z, 2026-12-18T06:29:18Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,15 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn94:scoring_commit:2026-12-17T23:28:03Z` | 94 | SCORING_COMMIT | P1 | 2026-12-18T00:53:06Z | sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w… |
-| `sn37:readme_task_diff:215d6ac7af33afe1` | 37 | README_TASK_DIFF | P2 | 2026-12-18T00:53:06Z | sn37 README task/scoring sections changed |
+| `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | P0 | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
+| `sn28:release:v0.6.16` | 28 | RELEASE | P1 | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
+| `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | P1 | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
+| `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | P1 | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
 
 ### detail
 
-- **`sn94:scoring_commit:2026-12-17T23:28:03Z`** - sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w…
+- **`sn140:new_subnet:b9747573`** - NEW SUBNET sn140 "glagolitic_zhivete" first seen
+  - burn=0.0 reg=0.176097056 TAO repo=NONE
+- **`sn28:release:v0.6.16`** - sn28 released v0.6.16
+  - published 2026-12-18T01:41:11Z (was v0.6.15-dev)
+- **`sn67:scoring_commit:2026-12-18T05:31:26Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:215d6ac7af33afe1`** - sn37 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn71:scoring_commit:2026-12-18T04:41:45Z`** - sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -198,6 +204,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn82:scoring_commit:2026-12-17T19:18:19Z` | 82 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance |
 | `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
 | `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
+| `sn94:scoring_commit:2026-12-17T23:28:03Z` | 94 | SCORING_COMMIT | 2026-12-18T00:53:06Z | sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w… |
 | `sn7:readme_task_diff:62948aa849ac2af5` | 7 | README_TASK_DIFF | 2026-12-11T11:49:23Z | sn7 README task/scoring sections changed |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
@@ -225,6 +232,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
 | `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
 | `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
+| `sn37:readme_task_diff:215d6ac7af33afe1` | 37 | README_TASK_DIFF | 2026-12-18T00:53:06Z | sn37 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

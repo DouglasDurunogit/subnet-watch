@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-18T06:28:54Z, block 9747573
+# ALARMS - generated 2026-12-18T13:26:46Z, block 9749663
 
-window: first_seen in [2026-12-18T05:14:18Z, 2026-12-18T06:29:18Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-18T12:12:15Z, 2026-12-18T13:27:15Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,27 +9,35 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | P0 | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
-| `sn28:release:v0.6.16` | 28 | RELEASE | P1 | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
-| `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | P1 | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
-| `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | P1 | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
+| `sn72:burn_drop:0.640` | 72 | BURN_DROP | P0 | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
+| `sn139:burn_drop:0.000` | 139 | BURN_DROP | P0 | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn28:scoring_commit:2026-12-18T10:31:50Z` | 28 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification … |
+| `sn51:scoring_commit:2026-12-18T13:12:30Z` | 51 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832) |
+| `sn67:scoring_commit:2026-12-18T09:32:58Z` | 67 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6 |
+| `sn71:scoring_commit:2026-12-18T12:26:15Z` | 71 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn71 commit touches scoring: Record the verified finalized-event reader from committed source |
+| `sn137:scoring_commit:2026-12-18T11:50:12Z` | 137 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and… |
 
 ### detail
 
-- **`sn140:new_subnet:b9747573`** - NEW SUBNET sn140 "glagolitic_zhivete" first seen
-  - burn=0.0 reg=0.176097056 TAO repo=NONE
-- **`sn28:release:v0.6.16`** - sn28 released v0.6.16
-  - published 2026-12-18T01:41:11Z (was v0.6.15-dev)
-- **`sn67:scoring_commit:2026-12-18T05:31:26Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1
+- **`sn72:burn_drop:0.640`** - sn72 burn fell 1.000 -> 0.640 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn139:burn_drop:0.000`** - sn139 burn fell 1.000 -> 0.000 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn28:scoring_commit:2026-12-18T10:31:50Z`** - sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-18T04:41:45Z`** - sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th…
+- **`sn51:scoring_commit:2026-12-18T13:12:30Z`** - sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832)
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn67:scoring_commit:2026-12-18T09:32:58Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn71:scoring_commit:2026-12-18T12:26:15Z`** - sn71 commit touches scoring: Record the verified finalized-event reader from committed source
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn137:scoring_commit:2026-12-18T11:50:12Z`** - sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn2:burn_drop:0.757` | 2 | BURN_DROP | 2026-12-11T11:49:23Z | sn2 burn fell 1.000 -> 0.757 - miners can earn again |
 | `sn137:new_subnet:b9704178` | 137 | NEW_SUBNET | 2026-12-12T05:47:08Z | NEW SUBNET sn137 "Prexon" first seen |
 | `sn138:new_subnet:b9717083` | 138 | NEW_SUBNET | 2026-12-14T00:48:51Z | NEW SUBNET sn138 "glagolitic_dobro" first seen |
 | `sn139:new_subnet:b9733054` | 139 | NEW_SUBNET | 2026-12-16T06:03:29Z | NEW SUBNET sn139 "Tisney" first seen |
@@ -41,18 +49,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.971` | 76 | BURN_DROP | 2026-12-17T03:26:54Z | sn76 burn fell 0.996 -> 0.971 - miners can earn again |
 | `sn33:burn_drop:0.000` | 33 | BURN_DROP | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn76:burn_drop:0.640` | 76 | BURN_DROP | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
-| `sn7:scoring_commit:2026-12-11T00:10:00Z` | 7 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn7 commit touches scoring: 15-days window performance scoring |
-| `sn25:release:v2026.12.10-1121560310` | 25 | RELEASE | 2026-12-11T11:49:23Z | sn25 released v2026.12.10-1121560310 |
-| `sn27:scoring_commit:2026-12-11T05:38:40Z` | 27 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn27 commit touches scoring: Merge pull request #6 from Komms-protocol/task/burn-and-terms |
-| `sn42:release:v0.6.46` | 42 | RELEASE | 2026-12-11T11:49:23Z | sn42 released v0.6.46 |
-| `sn51:release:lium-protocol-v2.21.0` | 51 | RELEASE | 2026-12-11T11:49:23Z | sn51 released lium-protocol-v2.21.0 |
-| `sn51:scoring_commit:2026-12-11T10:01:30Z` | 51 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn51 commit touches scoring: DAH-8124 - Validator: idle pay limit for B300, B200 and H200 is 2 sin… |
-| `sn70:release:Miner image image-v2026.12.11 (archive f` | 70 | RELEASE | 2026-12-11T11:49:23Z | sn70 released Miner image image-v2026.12.11 (archive fallback) |
-| `sn70:scoring_commit:2026-12-11T06:44:53Z` | 70 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn70 commit touches scoring: Merge pull request #251 from fugal-ai/fix/validator-format2-collection |
-| `sn81:scoring_commit:2026-12-11T09:40:49Z` | 81 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn81 commit touches scoring: fix(contracts): a contract order contracts only the miners that bid o… |
-| `sn91:scoring_commit:2026-12-10T23:35:58Z` | 91 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn91 commit touches scoring: lane C: stream the miner generator at >= 2x the recipe context (32k c… |
-| `sn94:scoring_commit:2026-12-11T02:47:03Z` | 94 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn94 commit touches scoring: Key handover 2: challenge, decision and handover route (flag off, wra… |
-| `sn111:scoring_commit:2026-12-11T11:27:48Z` | 111 | SCORING_COMMIT | 2026-12-11T11:49:23Z | sn111 commit touches scoring: Reuse immutable packet hashes during scientific verification |
+| `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
 | `sn1:release:v4.8.2` | 1 | RELEASE | 2026-12-12T05:47:08Z | sn1 released v4.8.2 |
 | `sn15:release:v3.0.12: feat(validator): cost cutoff on` | 15 | RELEASE | 2026-12-12T05:47:08Z | sn15 released v3.0.12: feat(validator): cost cutoff on by default (COST_CUTOFF_MODE=on) (#431) |
 | `sn15:scoring_commit:2026-12-11T16:28:59Z` | 15 | SCORING_COMMIT | 2026-12-12T05:47:08Z | sn15 commit touches scoring: feat(validator): cost cutoff on by default (COST_CUTOFF_MODE=on) (#431 |
@@ -205,7 +202,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
 | `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
 | `sn94:scoring_commit:2026-12-17T23:28:03Z` | 94 | SCORING_COMMIT | 2026-12-18T00:53:06Z | sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w… |
-| `sn7:readme_task_diff:62948aa849ac2af5` | 7 | README_TASK_DIFF | 2026-12-11T11:49:23Z | sn7 README task/scoring sections changed |
+| `sn28:release:v0.6.16` | 28 | RELEASE | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
+| `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
+| `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
 | `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |

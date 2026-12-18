@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-18T13:26:46Z, block 9749663
+# ALARMS - generated 2026-12-18T18:19:56Z, block 9751128
 
-window: first_seen in [2026-12-18T12:12:15Z, 2026-12-18T13:27:15Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-18T17:05:28Z, 2026-12-18T18:20:28Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,51 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn72:burn_drop:0.640` | 72 | BURN_DROP | P0 | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
-| `sn139:burn_drop:0.000` | 139 | BURN_DROP | P0 | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn28:scoring_commit:2026-12-18T10:31:50Z` | 28 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification … |
-| `sn51:scoring_commit:2026-12-18T13:12:30Z` | 51 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832) |
-| `sn67:scoring_commit:2026-12-18T09:32:58Z` | 67 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6 |
-| `sn71:scoring_commit:2026-12-18T12:26:15Z` | 71 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn71 commit touches scoring: Record the verified finalized-event reader from committed source |
-| `sn137:scoring_commit:2026-12-18T11:50:12Z` | 137 | SCORING_COMMIT | P1 | 2026-12-18T13:27:15Z | sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and… |
+| `sn121:burn_drop:0.502` | 121 | BURN_DROP | P0 | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
+| `sn3:scoring_commit:2026-12-18T14:49:11Z` | 3 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn3 commit touches scoring: Add 2K Math-Verify scores and use them for benchmark ranking |
+| `sn28:release:v0.6.17` | 28 | RELEASE | P1 | 2026-12-18T18:20:28Z | sn28 released v0.6.17 |
+| `sn28:scoring_commit:2026-12-18T14:14:06Z` | 28 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn28 commit touches scoring: Add four Chutes TEE models to the verified target list (#520) |
+| `sn42:release:v0.6.62` | 42 | RELEASE | P1 | 2026-12-18T18:20:28Z | sn42 released v0.6.62 |
+| `sn42:scoring_commit:2026-12-18T16:30:48Z` | 42 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn42 commit touches scoring: release 0.6.62: the reference miner can fail over between model provi… |
+| `sn51:release:lium-protocol-v2.24.0` | 51 | RELEASE | P1 | 2026-12-18T18:20:28Z | sn51 released lium-protocol-v2.24.0 |
+| `sn51:scoring_commit:2026-12-18T15:05:09Z` | 51 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn51 commit touches scoring: DAH-8279 - [P4] Validator reports a pulled image's layers and size so… |
+| `sn71:scoring_commit:2026-12-18T16:12:46Z` | 71 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn71 commit touches scoring: Merge pull request #2094 from leadpoet/claude/p8-grader-audit-rescore |
+| `sn137:scoring_commit:2026-12-18T17:02:14Z` | 137 | SCORING_COMMIT | P1 | 2026-12-18T18:20:28Z | sn137 commit touches scoring: feat(validator): rent from one GPU provider, chosen by GPU_PROVIDER |
+| `sn37:readme_task_diff:4eb97f0acb13d967` | 37 | README_TASK_DIFF | P2 | 2026-12-18T18:20:28Z | sn37 README task/scoring sections changed |
+| `sn42:readme_task_diff:d9691c1779cf1821` | 42 | README_TASK_DIFF | P2 | 2026-12-18T18:20:28Z | sn42 README task/scoring sections changed |
+| `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | P2 | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |
+| `sn137:readme_task_diff:1b04f81bbaac63be` | 137 | README_TASK_DIFF | P2 | 2026-12-18T18:20:28Z | sn137 README task/scoring sections changed |
 
 ### detail
 
-- **`sn72:burn_drop:0.640`** - sn72 burn fell 1.000 -> 0.640 - miners can earn again
+- **`sn121:burn_drop:0.502`** - sn121 burn fell 1.000 -> 0.502 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn139:burn_drop:0.000`** - sn139 burn fell 1.000 -> 0.000 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn28:scoring_commit:2026-12-18T10:31:50Z`** - sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification …
+- **`sn3:scoring_commit:2026-12-18T14:49:11Z`** - sn3 commit touches scoring: Add 2K Math-Verify scores and use them for benchmark ranking
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-18T13:12:30Z`** - sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832)
+- **`sn28:release:v0.6.17`** - sn28 released v0.6.17
+  - published 2026-12-18T15:33:04Z (was v0.6.16)
+- **`sn28:scoring_commit:2026-12-18T14:14:06Z`** - sn28 commit touches scoring: Add four Chutes TEE models to the verified target list (#520)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-18T09:32:58Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6
+- **`sn42:release:v0.6.62`** - sn42 released v0.6.62
+  - published 2026-12-18T16:38:06Z (was v0.6.61)
+- **`sn42:scoring_commit:2026-12-18T16:30:48Z`** - sn42 commit touches scoring: release 0.6.62: the reference miner can fail over between model provi…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-18T12:26:15Z`** - sn71 commit touches scoring: Record the verified finalized-event reader from committed source
+- **`sn51:release:lium-protocol-v2.24.0`** - sn51 released lium-protocol-v2.24.0
+  - published 2026-12-18T15:20:07Z (was executor-v1.219)
+- **`sn51:scoring_commit:2026-12-18T15:05:09Z`** - sn51 commit touches scoring: DAH-8279 - [P4] Validator reports a pulled image's layers and size so…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn137:scoring_commit:2026-12-18T11:50:12Z`** - sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and…
+- **`sn71:scoring_commit:2026-12-18T16:12:46Z`** - sn71 commit touches scoring: Merge pull request #2094 from leadpoet/claude/p8-grader-audit-rescore
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn137:scoring_commit:2026-12-18T17:02:14Z`** - sn137 commit touches scoring: feat(validator): rent from one GPU provider, chosen by GPU_PROVIDER
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn37:readme_task_diff:4eb97f0acb13d967`** - sn37 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn42:readme_task_diff:d9691c1779cf1821`** - sn42 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn121:readme_task_diff:4e3fd9abeaffebe3`** - sn121 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn137:readme_task_diff:1b04f81bbaac63be`** - sn137 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -50,6 +71,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn33:burn_drop:0.000` | 33 | BURN_DROP | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn76:burn_drop:0.640` | 76 | BURN_DROP | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
 | `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
+| `sn72:burn_drop:0.640` | 72 | BURN_DROP | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
+| `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn1:release:v4.8.2` | 1 | RELEASE | 2026-12-12T05:47:08Z | sn1 released v4.8.2 |
 | `sn15:release:v3.0.12: feat(validator): cost cutoff on` | 15 | RELEASE | 2026-12-12T05:47:08Z | sn15 released v3.0.12: feat(validator): cost cutoff on by default (COST_CUTOFF_MODE=on) (#431) |
 | `sn15:scoring_commit:2026-12-11T16:28:59Z` | 15 | SCORING_COMMIT | 2026-12-12T05:47:08Z | sn15 commit touches scoring: feat(validator): cost cutoff on by default (COST_CUTOFF_MODE=on) (#431 |
@@ -205,6 +228,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn28:release:v0.6.16` | 28 | RELEASE | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
 | `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
 | `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
+| `sn28:scoring_commit:2026-12-18T10:31:50Z` | 28 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification … |
+| `sn51:scoring_commit:2026-12-18T13:12:30Z` | 51 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832) |
+| `sn67:scoring_commit:2026-12-18T09:32:58Z` | 67 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6 |
+| `sn71:scoring_commit:2026-12-18T12:26:15Z` | 71 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn71 commit touches scoring: Record the verified finalized-event reader from committed source |
+| `sn137:scoring_commit:2026-12-18T11:50:12Z` | 137 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and… |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
 | `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |

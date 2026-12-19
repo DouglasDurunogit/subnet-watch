@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-19T07:00:54Z · block 9754933 · run_status **ok**_
+_snapshot 2026-12-19T13:07:50Z · block 9756768 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 62 of 140
+# 61 of 140
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -15,10 +15,10 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | | count | meaning |
 |---|---:|---|
 | Total subnets | 140 | everything on chain |
-| Pays miners at all | 119 | `miner_burn` < 0.99 |
-| Ranked | 119 | passed every gate |
-| **Positive margin** | **62** | income beats machine cost |
-| New events this window | 3 | see ALARMS.md |
+| Pays miners at all | 120 | `miner_burn` < 0.99 |
+| Ranked | 120 | passed every gate |
+| **Positive margin** | **61** | income beats machine cost |
+| New events this window | 4 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 91 | `████████████████████████████` |
+| 0 (none) | 92 | `████████████████████████████` |
 | 0–0.2 | 6 | `██` |
 | 0.2–0.4 | 5 | `██` |
 | 0.4–0.6 | 5 | `██` |
 | 0.6–0.8 | 6 | `██` |
 | 0.8–0.99 | 6 | `██` |
-| ≥0.99 dead | 21 | `██████` |
+| ≥0.99 dead | 20 | `██████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 79.2 | 129 | 238 | cpu-small | 7 | 24% |
-| 2 | sn35 TTedu | 74.3 | 1,299 | 2,079 | cpu-small | 11 | 22% |
-| 3 | sn121 sundae_bar | 73.3 | 772 | 772 = | cpu-small | 2 | 50% |
-| 4 | sn97 Ingot | 72.3 | 1,473 | 1,473 = | rtx4090* | 3 | 33% |
-| 5 | sn3 Teutonic | 70.8 | 940 | 940 = | rtx4090* | 5 | 50% |
-| 6 | sn116 Carbon | 69.8 | 699 | 3,497 | rtx4090* | 6 | 48% |
-| 7 | sn120 Affine | 69.1 | 218 | 2,263 | cpu-small | 107 | 9% |
-| 8 | sn137 Prexon AI | 67.1 | 310 | 446 | rtx4090* | 4 | 70% |
-| 9 | sn53 engy | 66.9 | 299 | 2,907 | rtx4090 | 9 | 57% |
-| 10 | sn39 Kokoah | 65.1 | 169 | 1,357 | rtx4090* | 14 | 27% |
-| 11 | sn91 cascade | 63.9 | 121 | 450 | rtx4090* | 5 | 40% |
-| 12 | sn107 Minos | 63.7 | 100 | 8,560 | cpu-small | 20 | 80% |
-| 13 | sn67 Harnyx | 63.7 | 1.76 | 268 | cpu-small | 136 | 22% |
-| 14 | sn56 Gradients | 61.6 | 406 | 2,535 | a100-80 | 8 | 38% |
-| 15 | sn127 Zils | 59.5 | 31.45 | 41.36 | rtx4090 | 7 | 79% |
-| 16 | sn82 Noah | 58.8 | 64.24 | 184 | rtx4090* | 79 | 4% |
-| 17 | sn114 bitts.io | 58.3 | 318 | 484 | cpu-small | 9 | 34% |
-| 18 | sn117 everyframe.studi | 56.7 | 13.86 | 214 | rtx4090* | 27 | 33% |
-| 19 | sn135 Layer 1 | 55 | 7,947 | 12,705 | rtx4090* | 2 | 80% |
-| 20 | sn14 Cacheon | 55 | 291 | 1,682 | rtx4090* | 5 | 74% |
+| 1 | sn42 CADmind | 78.7 | 114 | 225 | cpu-small | 8 | 22% |
+| 2 | sn35 TTedu | 74.4 | 1,317 | 2,371 | cpu-small | 11 | 24% |
+| 3 | sn121 sundae_bar | 73.4 | 800 | 800 = | cpu-small | 2 | 50% |
+| 4 | sn97 Ingot | 72.4 | 1,526 | 1,526 = | rtx4090* | 3 | 33% |
+| 5 | sn116 Carbon | 71.4 | 1,127 | 2,209 | rtx4090* | 6 | 30% |
+| 6 | sn3 Teutonic | 70.9 | 975 | 975 = | rtx4090* | 5 | 50% |
+| 7 | sn120 Affine | 69.2 | 227 | 2,350 | cpu-small | 107 | 9% |
+| 8 | sn53 engy | 67.4 | 341 | 8,226 | rtx4090 | 9 | 57% |
+| 9 | sn137 Prexon AI | 67.2 | 325 | 468 | rtx4090* | 4 | 70% |
+| 10 | sn39 Kokoah | 65.1 | 172 | 1,462 | rtx4090* | 14 | 28% |
+| 11 | sn91 cascade | 64 | 125 | 466 | rtx4090* | 5 | 40% |
+| 12 | sn107 Minos | 63.8 | 104 | 8,901 | cpu-small | 20 | 80% |
+| 13 | sn67 Harnyx | 63.5 | 1.75 | 267 | cpu-small | 136 | 22% |
+| 14 | sn56 Gradients | 61.7 | 422 | 2,631 | a100-80 | 8 | 38% |
+| 15 | sn127 Zils | 59.6 | 32.92 | 41.15 | rtx4090 | 6 | 84% |
+| 16 | sn82 Noah | 59 | 66.81 | 191 | rtx4090* | 79 | 4% |
+| 17 | sn114 bitts.io | 58.7 | 358 | 544 | cpu-small | 9 | 34% |
+| 18 | sn54 Yanez | 57 | 0.27 | 9.77 | a4000 | 177 | 51% |
+| 19 | sn135 Layer 1 | 55.2 | 8,492 | 13,748 | rtx4090* | 2 | 81% |
+| 20 | sn14 Cacheon | 55.1 | 301 | 1,738 | rtx4090* | 5 | 74% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -88,7 +88,7 @@ single UID takes almost everything, so the headline income is not reachable.
 | wide (<30%) | 29 |
 | concentrated (30–60%) | 29 |
 | dominated (60–90%) | 23 |
-| captured (>90%) | 34 |
+| captured (>90%) | 35 |
 
 ## Hardware evidence quality
 
@@ -106,6 +106,10 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-19T13:08 | sn61 | RELEASE | sn61 released 4.12.3 |
+| 2026-12-19T13:08 | sn61 | SCORING_COMMIT | sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' |
+| 2026-12-19T13:08 | sn90 | README_TASK_DIFF | sn90 README task/scoring sections changed |
+| 2026-12-19T13:08 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporti |
 | 2026-12-19T07:01 | sn25 | RELEASE | sn25 released v2026.12.18-1128571400 |
 | 2026-12-19T07:01 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: |
 | 2026-12-19T07:01 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/co |
@@ -117,10 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-18T18:20 | sn3 | SCORING_COMMIT | sn3 commit touches scoring: Add 2K Math-Verify scores and use them for |
 | 2026-12-18T18:20 | sn28 | RELEASE | sn28 released v0.6.17 |
 | 2026-12-18T18:20 | sn28 | SCORING_COMMIT | sn28 commit touches scoring: Add four Chutes TEE models to the verifie |
-| 2026-12-18T18:20 | sn37 | README_TASK_DIFF | sn37 README task/scoring sections changed |
-| 2026-12-18T18:20 | sn42 | RELEASE | sn42 released v0.6.62 |
-| 2026-12-18T18:20 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: release 0.6.62: the reference miner can f |
-| 2026-12-18T18:20 | sn42 | README_TASK_DIFF | sn42 README task/scoring sections changed |
 
 ---
 

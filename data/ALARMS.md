@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-19T07:00:54Z, block 9754933
+# ALARMS - generated 2026-12-19T13:07:50Z, block 9756768
 
-window: first_seen in [2026-12-19T05:46:21Z, 2026-12-19T07:01:21Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-19T11:53:11Z, 2026-12-19T13:08:11Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,18 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.18-1128571400` | 25 | RELEASE | P1 | 2026-12-19T07:01:21Z | sn25 released v2026.12.18-1128571400 |
-| `sn25:scoring_commit:2026-12-19T05:42:51Z` | 25 | SCORING_COMMIT | P1 | 2026-12-19T07:01:21Z | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: the miner's legacy network … |
-| `sn71:scoring_commit:2026-12-19T05:51:43Z` | 71 | SCORING_COMMIT | P1 | 2026-12-19T07:01:21Z | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/codex/intellect-4-evaluation-13 |
+| `sn61:release:4.12.3` | 61 | RELEASE | P1 | 2026-12-19T13:08:11Z | sn61 released 4.12.3 |
+| `sn61:scoring_commit:2026-12-19T12:38:16Z` | 61 | SCORING_COMMIT | P1 | 2026-12-19T13:08:11Z | sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1 |
+| `sn132:scoring_commit:2026-12-19T08:11:38Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T13:08:11Z | sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context |
+| `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | P2 | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.18-1128571400`** - sn25 released v2026.12.18-1128571400
-  - published 2026-12-19T05:24:27Z (was v2026.12.18-1128403250)
-- **`sn25:scoring_commit:2026-12-19T05:42:51Z`** - sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: the miner's legacy network …
+- **`sn61:release:4.12.3`** - sn61 released 4.12.3
+  - published 2026-12-19T12:57:08Z (was 4.12.1)
+- **`sn61:scoring_commit:2026-12-19T12:38:16Z`** - sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-19T05:51:43Z`** - sn71 commit touches scoring: Merge pull request #2102 from leadpoet/codex/intellect-4-evaluation-13
+- **`sn132:scoring_commit:2026-12-19T08:11:38Z`** - sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn90:readme_task_diff:ff661e9d7930c0ac`** - sn90 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -198,6 +201,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn137:scoring_commit:2026-12-18T18:28:09Z` | 137 | SCORING_COMMIT | 2026-12-18T22:16:50Z | sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt |
 | `sn25:release:v2026.12.18-1128403250` | 25 | RELEASE | 2026-12-19T01:29:40Z | sn25 released v2026.12.18-1128403250 |
 | `sn132:scoring_commit:2026-12-19T01:26:17Z` | 132 | SCORING_COMMIT | 2026-12-19T01:29:40Z | sn132 commit touches scoring: Validate customer parameters before dispatch and corroborate input re… |
+| `sn25:release:v2026.12.18-1128571400` | 25 | RELEASE | 2026-12-19T07:01:21Z | sn25 released v2026.12.18-1128571400 |
+| `sn25:scoring_commit:2026-12-19T05:42:51Z` | 25 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: the miner's legacy network … |
+| `sn71:scoring_commit:2026-12-19T05:51:43Z` | 71 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/codex/intellect-4-evaluation-13 |
 | `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
 | `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |

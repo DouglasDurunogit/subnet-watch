@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-19T01:29:11Z · block 9753275 · run_status **ok**_
+_snapshot 2026-12-19T07:00:54Z · block 9754933 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 65 of 140
+# 62 of 140
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,7 +17,7 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 140 | everything on chain |
 | Pays miners at all | 119 | `miner_burn` < 0.99 |
 | Ranked | 119 | passed every gate |
-| **Positive margin** | **65** | income beats machine cost |
+| **Positive margin** | **62** | income beats machine cost |
 | New events this window | 3 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 79.1 | 125 | 234 | cpu-small | 7 | 25% |
-| 2 | sn133 signet | 75.3 | 1,407 | 1,407 = | cpu-small | 1 | 100% |
-| 3 | sn35 TTedu | 74.2 | 1,257 | 2,012 | cpu-small | 11 | 22% |
-| 4 | sn121 sundae_bar | 73.2 | 753 | 753 = | cpu-small | 2 | 50% |
-| 5 | sn97 Ingot | 72.2 | 1,422 | 1,422 = | rtx4090* | 3 | 33% |
-| 6 | sn3 Teutonic | 70.7 | 906 | 906 = | rtx4090* | 5 | 50% |
-| 7 | sn116 Carbon | 69.7 | 669 | 3,348 | rtx4090* | 6 | 48% |
-| 8 | sn120 Affine | 69 | 216 | 2,238 | cpu-small | 107 | 9% |
-| 9 | sn1 Apex | 67.8 | 387 | 460 | rtx4090* | 4 | 56% |
-| 10 | sn137 Prexon AI | 67 | 303 | 436 | rtx4090* | 4 | 70% |
-| 11 | sn53 engy | 66.7 | 284 | 2,764 | rtx4090 | 9 | 57% |
-| 12 | sn67 Harnyx | 64 | 1.89 | 249 | cpu-small | 134 | 21% |
-| 13 | sn91 cascade | 63.8 | 116 | 434 | rtx4090* | 5 | 40% |
-| 14 | sn107 Minos | 63.5 | 96.81 | 8,275 | cpu-small | 20 | 80% |
-| 15 | sn39 Kokoah | 62.5 | 77.50 | 906 | rtx4090* | 14 | 28% |
-| 16 | sn56 Gradients | 61.5 | 390 | 2,445 | a100-80 | 8 | 38% |
-| 17 | sn2 DaniLabs | 61.4 | 55.45 | 167 | rtx4090* | 4 | 81% |
-| 18 | sn127 Zils | 59.3 | 30.06 | 39.63 | rtx4090 | 7 | 79% |
-| 19 | sn15 ORO | 59 | 1.32 | 3.44 | cpu-small | 46 | 98% |
-| 20 | sn82 Noah | 58.6 | 62.15 | 179 | rtx4090* | 79 | 4% |
+| 1 | sn42 CADmind | 79.2 | 129 | 238 | cpu-small | 7 | 24% |
+| 2 | sn35 TTedu | 74.3 | 1,299 | 2,079 | cpu-small | 11 | 22% |
+| 3 | sn121 sundae_bar | 73.3 | 772 | 772 = | cpu-small | 2 | 50% |
+| 4 | sn97 Ingot | 72.3 | 1,473 | 1,473 = | rtx4090* | 3 | 33% |
+| 5 | sn3 Teutonic | 70.8 | 940 | 940 = | rtx4090* | 5 | 50% |
+| 6 | sn116 Carbon | 69.8 | 699 | 3,497 | rtx4090* | 6 | 48% |
+| 7 | sn120 Affine | 69.1 | 218 | 2,263 | cpu-small | 107 | 9% |
+| 8 | sn137 Prexon AI | 67.1 | 310 | 446 | rtx4090* | 4 | 70% |
+| 9 | sn53 engy | 66.9 | 299 | 2,907 | rtx4090 | 9 | 57% |
+| 10 | sn39 Kokoah | 65.1 | 169 | 1,357 | rtx4090* | 14 | 27% |
+| 11 | sn91 cascade | 63.9 | 121 | 450 | rtx4090* | 5 | 40% |
+| 12 | sn107 Minos | 63.7 | 100 | 8,560 | cpu-small | 20 | 80% |
+| 13 | sn67 Harnyx | 63.7 | 1.76 | 268 | cpu-small | 136 | 22% |
+| 14 | sn56 Gradients | 61.6 | 406 | 2,535 | a100-80 | 8 | 38% |
+| 15 | sn127 Zils | 59.5 | 31.45 | 41.36 | rtx4090 | 7 | 79% |
+| 16 | sn82 Noah | 58.8 | 64.24 | 184 | rtx4090* | 79 | 4% |
+| 17 | sn114 bitts.io | 58.3 | 318 | 484 | cpu-small | 9 | 34% |
+| 18 | sn117 everyframe.studi | 56.7 | 13.86 | 214 | rtx4090* | 27 | 33% |
+| 19 | sn135 Layer 1 | 55 | 7,947 | 12,705 | rtx4090* | 2 | 80% |
+| 20 | sn14 Cacheon | 55 | 291 | 1,682 | rtx4090* | 5 | 74% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -86,8 +86,8 @@ single UID takes almost everything, so the headline income is not reachable.
 | top-1 share | subnets (of those that pay) |
 |---|---:|
 | wide (<30%) | 29 |
-| concentrated (30–60%) | 28 |
-| dominated (60–90%) | 24 |
+| concentrated (30–60%) | 29 |
+| dominated (60–90%) | 23 |
 | captured (>90%) | 34 |
 
 ## Hardware evidence quality
@@ -106,6 +106,9 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-19T07:01 | sn25 | RELEASE | sn25 released v2026.12.18-1128571400 |
+| 2026-12-19T07:01 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: |
+| 2026-12-19T07:01 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/co |
 | 2026-12-19T01:29 | sn25 | RELEASE | sn25 released v2026.12.18-1128403250 |
 | 2026-12-19T01:29 | sn37 | README_TASK_DIFF | sn37 README task/scoring sections changed |
 | 2026-12-19T01:29 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Validate customer parameters before disp |
@@ -118,9 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-18T18:20 | sn42 | RELEASE | sn42 released v0.6.62 |
 | 2026-12-18T18:20 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: release 0.6.62: the reference miner can f |
 | 2026-12-18T18:20 | sn42 | README_TASK_DIFF | sn42 README task/scoring sections changed |
-| 2026-12-18T18:20 | sn51 | RELEASE | sn51 released lium-protocol-v2.24.0 |
-| 2026-12-18T18:20 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-8279 - [P4] Validator reports a pulle |
-| 2026-12-18T18:20 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2094 from leadpoet/cl |
 
 ---
 

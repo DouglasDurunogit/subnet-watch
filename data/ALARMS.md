@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-19T20:36:29Z, block 9759011
+# ALARMS - generated 2026-12-19T23:35:50Z, block 9759908
 
-window: first_seen in [2026-12-19T19:21:57Z, 2026-12-19T20:36:57Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-19T22:21:21Z, 2026-12-19T23:36:21Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,17 +9,20 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | P0 | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
-| `sn132:scoring_commit:2026-12-19T20:31:27Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T20:36:57Z | sn132 commit touches scoring: Show fully rolled out connector versions separately from the reward m… |
-| `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | P2 | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
+| `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | P1 | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
+| `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | P1 | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
+| `sn132:scoring_commit:2026-12-19T22:29:49Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T23:36:21Z | sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an… |
+| `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | P2 | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
 
 ### detail
 
-- **`sn141:new_subnet:b9759011`** - NEW SUBNET sn141 "TensorArx" first seen
-  - burn=0.0 reg=0.999999999 TAO repo=NONE
-- **`sn132:scoring_commit:2026-12-19T20:31:27Z`** - sn132 commit touches scoring: Show fully rolled out connector versions separately from the reward m…
+- **`sn12:release:validator-staging-2026-12-19-50548791863`** - sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900)
+  - published 2026-12-19T22:36:14Z (was validator-staging-2026-12-15-49640724019-639-1: fix: more robust miner EVM collateral caching (#898))
+- **`sn12:scoring_commit:2026-12-19T22:36:14Z`** - sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:4b7f367a9276ec4a`** - sn116 README task/scoring sections changed
+- **`sn132:scoring_commit:2026-12-19T22:29:49Z`** - sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:readme_task_diff:b041ebc0af93acf3`** - sn116 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -40,15 +43,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn72:burn_drop:0.640` | 72 | BURN_DROP | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
 | `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
-| `sn25:release:v2026.12.12-1123002430` | 25 | RELEASE | 2026-12-12T21:06:20Z | sn25 released v2026.12.12-1123002430 |
-| `sn27:scoring_commit:2026-12-12T20:32:12Z` | 27 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn27 commit touches scoring: Clarify the permanent HTTPS step for new miners |
-| `sn37:scoring_commit:2026-12-12T20:56:12Z` | 37 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn37 commit touches scoring: Show SAE crown scorecards and compare completed attempts (#55) |
-| `sn51:scoring_commit:2026-12-12T06:29:51Z` | 51 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn51 commit touches scoring: DAH-8156 Speed up validator fixtures and pin machine spec publication… |
-| `sn56:scoring_commit:2026-12-12T20:35:26Z` | 56 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn56 commit touches scoring: Point Grafana link and trainer Loki default at new validator host (#1… |
-| `sn71:scoring_commit:2026-12-12T17:52:17Z` | 71 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn71 commit touches scoring: Merge pull request #1877 from leadpoet/fix/report-verified-c1-task-qu… |
-| `sn81:scoring_commit:2026-12-12T14:40:46Z` | 81 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn81 commit touches scoring: feat(orders): serve bridged eval jobs' prompts so miners need no env … |
-| `sn116:scoring_commit:2026-12-12T12:11:50Z` | 116 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn116 commit touches scoring: Release SN116 Carbon-JAX v3.2 Wave 3A challenges, starter kits, and 8… |
-| `sn129:scoring_commit:2026-12-12T15:18:20Z` | 129 | SCORING_COMMIT | 2026-12-12T21:06:20Z | sn129 commit touches scoring: Pin the 0.13.0 validator image in compose files and docs (#266) |
+| `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
 | `sn25:release:v2026.12.12-1123250460` | 25 | RELEASE | 2026-12-13T09:05:49Z | sn25 released v2026.12.12-1123250460 |
 | `sn42:release:v0.6.48` | 42 | RELEASE | 2026-12-13T09:05:49Z | sn42 released v0.6.48 |
 | `sn42:scoring_commit:2026-12-12T22:34:26Z` | 42 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn42 commit touches scoring: release 0.6.48: the miner loads only the built-in tool it names, and … |
@@ -207,7 +202,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn25:release:v2026.12.19-1128867900` | 25 | RELEASE | 2026-12-19T17:46:27Z | sn25 released v2026.12.19-1128867900 |
 | `sn71:scoring_commit:2026-12-19T14:59:07Z` | 71 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk |
 | `sn81:scoring_commit:2026-12-19T16:37:33Z` | 81 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi… |
-| `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |
+| `sn132:scoring_commit:2026-12-19T20:31:27Z` | 132 | SCORING_COMMIT | 2026-12-19T20:36:57Z | sn132 commit touches scoring: Show fully rolled out connector versions separately from the reward m… |
 | `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
 | `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |
 | `sn91:readme_task_diff:150f1243999c2536` | 91 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn91 README task/scoring sections changed |
@@ -238,6 +233,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn137:readme_task_diff:1b04f81bbaac63be` | 137 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn137 README task/scoring sections changed |
 | `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
 | `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
+| `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

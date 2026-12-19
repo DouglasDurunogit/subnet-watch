@@ -1,25 +1,25 @@
 # sn2 - DaniLabs (β)
 
-snapshot_utc: 2026-12-19T20:36:29Z  |  block: 9759011  |  row_status: ok
+snapshot_utc: 2026-12-19T23:35:50Z  |  block: 9759908  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.8007200935389847**
-- registration cost: 0.0005 TAO (0.088265 USD), open=True
+- miner_burn: **0.8014125437475741**
+- registration cost: 0.0005 TAO (0.089355 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 6  |  free: 0
-- subnet age: 975.7 days  |  registered at block 2734060
+- subnet age: 975.8 days  |  registered at block 2734060
 - weights_version: 11003  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 268.12148064502935** (uid 147) <- the only figure quotable as achievable
-- median_miner_usd_day: 268.12148064502935
-- top_miner_usd_day: 1218.364625636293 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 260.4864540651651** (uid 147) <- the only figure quotable as achievable
+- median_miner_usd_day: 260.4864540651651
+- top_miner_usd_day: 1224.5567998122513 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 3  |  gini: 0.5184484389782404  |  top1_share: 0.8007293923764763  |  top10_share: 1.0
-- owner_incentive_share: 0.8007293923764763 (independent check on miner_burn; disagreement 0.0)
+- earners: 3  |  gini: 0.5155570475943418  |  top1_share: 0.8014282880380876  |  top10_share: 1.0
+- owner_incentive_share: 0.8014282880380877 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-19T20:36:29Z  |  block: 9759011  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 143.3828 USD/day  |  payback on registration: 0.0 days
+- net margin: 143.4864 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 45.5 (rank 40), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
+- score: 45.5 (rank 41), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
 - components: income 19.64 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: SCORING_COMMIT 2.0d ago
+- freshness basis: SCORING_COMMIT 2.1d ago
 
 ## On-chain description
 

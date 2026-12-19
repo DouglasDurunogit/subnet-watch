@@ -1,24 +1,24 @@
 # sn6 - Numinous (ζ)
 
-snapshot_utc: 2026-12-19T20:36:29Z  |  block: 9759011  |  row_status: ok
+snapshot_utc: 2026-12-19T23:35:50Z  |  block: 9759908  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.2 TAO (35.306000000000004 USD), open=True
+- registration cost: 0.2 TAO (35.742000000000004 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 73  |  free: 0
-- subnet age: 908.2 days  |  registered at block 3219949
+- subnet age: 908.3 days  |  registered at block 3219949
 - weights_version: 4000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 11.571188453536669** (uid 120) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.1357766572122947
-- top_miner_usd_day: 141.6904849486524 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 11.714113968279834** (uid 120) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.13745374930184942
+- top_miner_usd_day: 143.4406237158855 (uid 237, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 60  |  gini: 0.8319619576832658  |  top1_share: 0.1433761792812872  |  top10_share: 0.9215339052911183
+- earners: 60  |  gini: 0.8319619576832658  |  top1_share: 0.14337617928128718  |  top10_share: 0.9215339052911183
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,12 +36,12 @@ snapshot_utc: 2026-12-19T20:36:29Z  |  block: 9759011  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -8.0985 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -8.097 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 87), confidence 0.85 - hardware requirement unknown
+- score: 27.4 (rank 86), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
 - freshness basis: README_TASK_DIFF 23d ago
 

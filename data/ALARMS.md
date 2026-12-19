@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-19T13:07:50Z, block 9756768
+# ALARMS - generated 2026-12-19T17:45:57Z, block 9758159
 
-window: first_seen in [2026-12-19T11:53:11Z, 2026-12-19T13:08:11Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-19T16:31:27Z, 2026-12-19T17:46:27Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,21 +9,18 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn61:release:4.12.3` | 61 | RELEASE | P1 | 2026-12-19T13:08:11Z | sn61 released 4.12.3 |
-| `sn61:scoring_commit:2026-12-19T12:38:16Z` | 61 | SCORING_COMMIT | P1 | 2026-12-19T13:08:11Z | sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1 |
-| `sn132:scoring_commit:2026-12-19T08:11:38Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T13:08:11Z | sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context |
-| `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | P2 | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
+| `sn25:release:v2026.12.19-1128867900` | 25 | RELEASE | P1 | 2026-12-19T17:46:27Z | sn25 released v2026.12.19-1128867900 |
+| `sn71:scoring_commit:2026-12-19T14:59:07Z` | 71 | SCORING_COMMIT | P1 | 2026-12-19T17:46:27Z | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk |
+| `sn81:scoring_commit:2026-12-19T16:37:33Z` | 81 | SCORING_COMMIT | P1 | 2026-12-19T17:46:27Z | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi… |
 
 ### detail
 
-- **`sn61:release:4.12.3`** - sn61 released 4.12.3
-  - published 2026-12-19T12:57:08Z (was 4.12.1)
-- **`sn61:scoring_commit:2026-12-19T12:38:16Z`** - sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1
+- **`sn25:release:v2026.12.19-1128867900`** - sn25 released v2026.12.19-1128867900
+  - published 2026-12-19T13:38:44Z (was v2026.12.18-1128571400)
+- **`sn71:scoring_commit:2026-12-19T14:59:07Z`** - sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-19T08:11:38Z`** - sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context
+- **`sn81:scoring_commit:2026-12-19T16:37:33Z`** - sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn90:readme_task_diff:ff661e9d7930c0ac`** - sn90 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -204,6 +201,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn25:release:v2026.12.18-1128571400` | 25 | RELEASE | 2026-12-19T07:01:21Z | sn25 released v2026.12.18-1128571400 |
 | `sn25:scoring_commit:2026-12-19T05:42:51Z` | 25 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: the miner's legacy network … |
 | `sn71:scoring_commit:2026-12-19T05:51:43Z` | 71 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/codex/intellect-4-evaluation-13 |
+| `sn61:release:4.12.3` | 61 | RELEASE | 2026-12-19T13:08:11Z | sn61 released 4.12.3 |
+| `sn61:scoring_commit:2026-12-19T12:38:16Z` | 61 | SCORING_COMMIT | 2026-12-19T13:08:11Z | sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1 |
+| `sn132:scoring_commit:2026-12-19T08:11:38Z` | 132 | SCORING_COMMIT | 2026-12-19T13:08:11Z | sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context |
 | `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
 | `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |
@@ -234,6 +234,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |
 | `sn137:readme_task_diff:1b04f81bbaac63be` | 137 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn137 README task/scoring sections changed |
 | `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
+| `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

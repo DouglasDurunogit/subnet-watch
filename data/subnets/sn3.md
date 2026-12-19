@@ -1,20 +1,20 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-19T17:45:57Z  |  block: 9758159  |  row_status: ok
+snapshot_utc: 2026-12-19T20:36:29Z  |  block: 9759011  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.05 TAO (8.91 USD), open=True
+- registration cost: 0.05 TAO (8.826500000000001 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 6  |  free: 0
-- subnet age: 776.7 days  |  registered at block 4165565
+- subnet age: 776.9 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 967.9496053783155** (uid 20) <- the only figure quotable as achievable
-- median_miner_usd_day: 967.9496053783155
-- top_miner_usd_day: 3872.1529385217023 (uid 60, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 959.3697314690539** (uid 28) <- the only figure quotable as achievable
+- median_miner_usd_day: 959.3697314690539
+- top_miner_usd_day: 3837.8303004573904 (uid 60, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,14 +36,14 @@ snapshot_utc: 2026-12-19T17:45:57Z  |  block: 9758159  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 959.7304 USD/day  |  payback on registration: 0.01 days
+- net margin: 951.1506 USD/day  |  payback on registration: 0.01 days
 
 ## Score
 
 - gate: **OK** 
-- score: 70.9 (rank 5), confidence 0.85 - hardware requirement unknown
-- components: income 27.13 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: SCORING_COMMIT 1.0d ago
+- score: 70.8 (rank 6), confidence 0.85 - hardware requirement unknown
+- components: income 27.09 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: SCORING_COMMIT 1.1d ago
 
 ## On-chain description
 

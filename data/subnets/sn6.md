@@ -1,20 +1,20 @@
 # sn6 - Numinous (ζ)
 
-snapshot_utc: 2026-12-18T22:16:25Z  |  block: 9752311  |  row_status: ok
+snapshot_utc: 2026-12-19T01:29:11Z  |  block: 9753275  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.2 TAO (32.87 USD), open=True
+- registration cost: 0.2 TAO (33.692 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 90  |  free: 0
-- subnet age: 907.3 days  |  registered at block 3219949
+- subnet age: 907.4 days  |  registered at block 3219949
 - weights_version: 4000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 8.543953922139965** (uid 120) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.08431533475796021
-- top_miner_usd_day: 115.73684951109334 (uid 123, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 8.75546317262837** (uid 120) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.08640259709830626
+- top_miner_usd_day: 118.60196495027506 (uid 123, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,12 +36,12 @@ snapshot_utc: 2026-12-18T22:16:25Z  |  block: 9752311  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -8.1349 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -8.1328 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 88), confidence 0.85 - hardware requirement unknown
+- score: 27.4 (rank 90), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
 - freshness basis: README_TASK_DIFF 22d ago
 

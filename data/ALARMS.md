@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-18T22:16:25Z, block 9752311
+# ALARMS - generated 2026-12-19T01:29:11Z, block 9753275
 
-window: first_seen in [2026-12-18T21:01:50Z, 2026-12-18T22:16:50Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-19T00:14:40Z, 2026-12-19T01:29:40Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,15 +9,18 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn28:release:v0.6.18` | 28 | RELEASE | P1 | 2026-12-18T22:16:50Z | sn28 released v0.6.18 |
-| `sn137:scoring_commit:2026-12-18T18:28:09Z` | 137 | SCORING_COMMIT | P1 | 2026-12-18T22:16:50Z | sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt |
+| `sn25:release:v2026.12.18-1128403250` | 25 | RELEASE | P1 | 2026-12-19T01:29:40Z | sn25 released v2026.12.18-1128403250 |
+| `sn132:scoring_commit:2026-12-19T01:26:17Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T01:29:40Z | sn132 commit touches scoring: Validate customer parameters before dispatch and corroborate input re… |
+| `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | P2 | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
 
 ### detail
 
-- **`sn28:release:v0.6.18`** - sn28 released v0.6.18
-  - published 2026-12-18T21:24:42Z (was v0.6.17)
-- **`sn137:scoring_commit:2026-12-18T18:28:09Z`** - sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt
+- **`sn25:release:v2026.12.18-1128403250`** - sn25 released v2026.12.18-1128403250
+  - published 2026-12-19T00:44:11Z (was v2026.12.17-1127213230)
+- **`sn132:scoring_commit:2026-12-19T01:26:17Z`** - sn132 commit touches scoring: Validate customer parameters before dispatch and corroborate input re…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn37:readme_task_diff:3c87eb8eeace59dd`** - sn37 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -207,6 +210,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn51:scoring_commit:2026-12-18T15:05:09Z` | 51 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn51 commit touches scoring: DAH-8279 - [P4] Validator reports a pulled image's layers and size so… |
 | `sn71:scoring_commit:2026-12-18T16:12:46Z` | 71 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn71 commit touches scoring: Merge pull request #2094 from leadpoet/claude/p8-grader-audit-rescore |
 | `sn137:scoring_commit:2026-12-18T17:02:14Z` | 137 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn137 commit touches scoring: feat(validator): rent from one GPU provider, chosen by GPU_PROVIDER |
+| `sn28:release:v0.6.18` | 28 | RELEASE | 2026-12-18T22:16:50Z | sn28 released v0.6.18 |
+| `sn137:scoring_commit:2026-12-18T18:28:09Z` | 137 | SCORING_COMMIT | 2026-12-18T22:16:50Z | sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt |
 | `sn37:readme_task_diff:af0ba4290e55ca64` | 37 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn37 README task/scoring sections changed |
 | `sn82:readme_task_diff:5ff6e0b806dfee14` | 82 | README_TASK_DIFF | 2026-12-12T05:47:08Z | sn82 README task/scoring sections changed |
 | `sn37:readme_task_diff:60becfaa3e69f6d8` | 37 | README_TASK_DIFF | 2026-12-12T21:06:20Z | sn37 README task/scoring sections changed |

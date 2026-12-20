@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-20T08:39:16Z · block 9762625 · run_status **ok**_
+_snapshot 2026-12-20T14:53:34Z · block 9764497 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 62 of 141
+# 61 of 141
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,8 +17,8 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 141 | everything on chain |
 | Pays miners at all | 120 | `miner_burn` < 0.99 |
 | Ranked | 120 | passed every gate |
-| **Positive margin** | **62** | income beats machine cost |
-| New events this window | 3 | see ALARMS.md |
+| **Positive margin** | **61** | income beats machine cost |
+| New events this window | 4 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 91 | `████████████████████████████` |
+| 0 (none) | 90 | `████████████████████████████` |
 | 0–0.2 | 6 | `██` |
-| 0.2–0.4 | 5 | `██` |
-| 0.4–0.6 | 7 | `██` |
-| 0.6–0.8 | 3 | `█` |
-| 0.8–0.99 | 8 | `██` |
-| ≥0.99 dead | 21 | `██████` |
+| 0.2–0.4 | 6 | `██` |
+| 0.4–0.6 | 6 | `██` |
+| 0.6–0.8 | 5 | `██` |
+| 0.8–0.99 | 7 | `██` |
+| ≥0.99 dead | 21 | `███████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.7 | 112 | 222 | cpu-small | 8 | 23% |
-| 2 | sn35 TTedu | 74.7 | 1,444 | 3,117 | cpu-small | 10 | 24% |
-| 3 | sn121 sundae_bar | 73.3 | 770 | 770 = | cpu-small | 2 | 50% |
-| 4 | sn3 Teutonic | 70.8 | 946 | 3,809 | rtx4090* | 5 | 50% |
-| 5 | sn116 Carbon | 70 | 751 | 1,456 | rtx4090* | 8 | 20% |
-| 6 | sn120 Affine | 69.1 | 218 | 2,258 | cpu-small | 107 | 9% |
-| 7 | sn137 Prexon AI | 67.4 | 343 | 494 | rtx4090* | 4 | 70% |
-| 8 | sn53 engy | 67.2 | 326 | 3,133 | rtx4090 | 9 | 57% |
-| 9 | sn39 Kokoah | 65.1 | 171 | 874 | rtx4090* | 15 | 19% |
-| 10 | sn67 Harnyx | 64.3 | 2.09 | 247 | cpu-small | 132 | 21% |
-| 11 | sn107 Minos | 63.7 | 101 | 8,604 | cpu-small | 20 | 80% |
-| 12 | sn108 ChipForge | 63.4 | 105 | 295 | rtx4090* | 4 | 50% |
-| 13 | sn2 DaniLabs | 63.4 | 104 | 141 | rtx4090* | 4 | 80% |
-| 14 | sn91 cascade | 62.4 | 77.84 | 164 | rtx4090* | 5 | 40% |
-| 15 | sn56 Gradients | 61.6 | 408 | 2,548 | a100-80 | 8 | 38% |
-| 16 | sn117 everyframe.studi | 59.6 | 33.31 | 125 | rtx4090* | 29 | 14% |
-| 17 | sn127 Zils | 59.5 | 31.60 | 39.57 | rtx4090 | 6 | 84% |
-| 18 | sn82 Noah | 59.2 | 63.99 | 183 | rtx4090* | 79 | 4% |
-| 19 | sn114 bitts.io | 58.7 | 350 | 535 | cpu-small | 9 | 34% |
-| 20 | sn54 Yanez | 58.6 | 0.84 | 857 | a4000 | 154 | 50% |
+| 1 | sn42 CADmind | 78.6 | 109 | 213 | cpu-small | 8 | 22% |
+| 2 | sn35 TTedu | 74.8 | 1,454 | 3,141 | cpu-small | 10 | 25% |
+| 3 | sn97 Ingot | 72.3 | 1,465 | 1,465 = | rtx4090* | 3 | 33% |
+| 4 | sn3 Teutonic | 70.7 | 924 | 3,720 | rtx4090* | 5 | 50% |
+| 5 | sn116 Carbon | 70.5 | 862 | 1,600 | rtx4090* | 7 | 22% |
+| 6 | sn120 Affine | 69 | 213 | 2,206 | cpu-small | 107 | 9% |
+| 7 | sn137 Prexon AI | 67.4 | 340 | 489 | rtx4090* | 4 | 70% |
+| 8 | sn53 engy | 67.1 | 319 | 3,066 | rtx4090 | 9 | 57% |
+| 9 | sn39 Kokoah | 65 | 166 | 852 | rtx4090* | 15 | 19% |
+| 10 | sn67 Harnyx | 64.1 | 2.01 | 240 | cpu-small | 131 | 21% |
+| 11 | sn2 DaniLabs | 63.7 | 111 | 114 | rtx4090* | 4 | 80% |
+| 12 | sn107 Minos | 63.6 | 98.58 | 8,424 | cpu-small | 20 | 80% |
+| 13 | sn56 Gradients | 61.5 | 399 | 2,493 | a100-80 | 8 | 38% |
+| 14 | sn108 ChipForge | 61.2 | 53.53 | 352 | rtx4090* | 4 | 50% |
+| 15 | sn127 Zils | 59.4 | 30.73 | 38.52 | rtx4090 | 6 | 84% |
+| 16 | sn82 Noah | 59.3 | 63.27 | 182 | rtx4090* | 79 | 4% |
+| 17 | sn114 bitts.io | 58.5 | 339 | 518 | cpu-small | 9 | 34% |
+| 18 | sn54 Yanez | 57.9 | 0.55 | 841 | a4000 | 148 | 51% |
+| 19 | sn117 everyframe.studi | 57 | 15.29 | 53.91 | rtx4090* | 29 | 54% |
+| 20 | sn1 Apex | 56.3 | 437 | 475 | rtx4090* | 4 | 53% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,9 +85,9 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 29 |
+| wide (<30%) | 28 |
 | concentrated (30–60%) | 29 |
-| dominated (60–90%) | 23 |
+| dominated (60–90%) | 24 |
 | captured (>90%) | 35 |
 
 ## Hardware evidence quality
@@ -106,6 +106,10 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-20T14:54 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Roadmap: Affine model compression task (# |
+| 2026-12-20T14:54 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Pin both independently verified vault rec |
+| 2026-12-20T14:54 | sn116 | SCORING_COMMIT | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma |
+| 2026-12-20T14:54 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
 | 2026-12-20T08:39 | sn21 | RELEASE | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
 | 2026-12-20T08:39 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/cl |
 | 2026-12-20T08:39 | sn129 | SCORING_COMMIT | sn129 commit touches scoring: Score pages by their components when the |
@@ -117,10 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-19T20:36 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
 | 2026-12-19T20:36 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Show fully rolled out connector versions |
 | 2026-12-19T20:36 | sn141 | NEW_SUBNET | NEW SUBNET sn141 "TensorArx" first seen |
-| 2026-12-19T17:46 | sn25 | RELEASE | sn25 released v2026.12.19-1128867900 |
-| 2026-12-19T17:46 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/cl |
-| 2026-12-19T17:46 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack,  |
-| 2026-12-19T13:08 | sn61 | RELEASE | sn61 released 4.12.3 |
 
 ---
 

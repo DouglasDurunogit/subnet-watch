@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-20T08:39:16Z, block 9762625
+# ALARMS - generated 2026-12-20T14:53:34Z, block 9764497
 
-window: first_seen in [2026-12-20T07:24:37Z, 2026-12-20T08:39:37Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-20T13:39:02Z, 2026-12-20T14:54:02Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,18 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | P1 | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
-| `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | P1 | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
-| `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | P1 | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
+| `sn56:scoring_commit:2026-12-20T12:57:32Z` | 56 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn56 commit touches scoring: Roadmap: Affine model compression task (#1558) |
+| `sn71:scoring_commit:2026-12-20T11:11:31Z` | 71 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa… |
+| `sn116:scoring_commit:2026-12-20T11:14:50Z` | 116 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre… |
+| `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | P2 | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
 
 ### detail
 
-- **`sn21:release:SN21 training data v9 (windows 2026-10-1`** - sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01)
-  - published 2026-12-20T05:15:09Z (was SN21 training data v8 (windows 2026-10-05 to 2026-10-18))
-- **`sn71:scoring_commit:2026-12-20T04:00:37Z`** - sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks
+- **`sn56:scoring_commit:2026-12-20T12:57:32Z`** - sn56 commit touches scoring: Roadmap: Affine model compression task (#1558)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn129:scoring_commit:2026-12-20T03:44:10Z`** - sn129 commit touches scoring: Score pages by their components when the grading lists them, and add …
+- **`sn71:scoring_commit:2026-12-20T11:11:31Z`** - sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:scoring_commit:2026-12-20T11:14:50Z`** - sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:readme_task_diff:ecce92b9785d15d8`** - sn116 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -42,16 +45,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
 | `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
 | `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
-| `sn25:release:v2026.12.12-1123250460` | 25 | RELEASE | 2026-12-13T09:05:49Z | sn25 released v2026.12.12-1123250460 |
-| `sn42:release:v0.6.48` | 42 | RELEASE | 2026-12-13T09:05:49Z | sn42 released v0.6.48 |
-| `sn42:scoring_commit:2026-12-12T22:34:26Z` | 42 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn42 commit touches scoring: release 0.6.48: the miner loads only the built-in tool it names, and … |
-| `sn71:scoring_commit:2026-12-13T07:34:20Z` | 71 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn71 commit touches scoring: Merge pull request #1896 from leadpoet/codex/panel-verification |
-| `sn81:scoring_commit:2026-12-13T09:02:24Z` | 81 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn81 commit touches scoring: fix(sandbox): a customer task's CPU budget is its wall time on every … |
-| `sn90:release:v1.6.2` | 90 | RELEASE | 2026-12-13T09:05:49Z | sn90 released v1.6.2 |
-| `sn90:scoring_commit:2026-12-13T05:30:56Z` | 90 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn90 commit touches scoring: docs: validator v1.6.0 to v1.6.2 (Hopper not rewarded, Targon Target … |
-| `sn91:release:laneb-v0.1.0-rc1` | 91 | RELEASE | 2026-12-13T09:05:49Z | sn91 released laneb-v0.1.0-rc1 |
-| `sn116:scoring_commit:2026-12-13T08:10:36Z` | 116 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn116 commit touches scoring: dashboard: refine miner UX, frontier climb, burn labels, and self-con… |
-| `sn132:scoring_commit:2026-12-13T01:08:21Z` | 132 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn132 commit touches scoring: Merge pull request #36 from kitani-inc/codex/idle-spot-verifier-retry |
 | `sn21:scoring_commit:2026-12-13T14:22:06Z` | 21 | SCORING_COMMIT | 2026-12-14T00:48:51Z | sn21 commit touches scoring: test(miner stop): a stop committed in the notice week is not honoured… |
 | `sn25:release:v2026.12.13-1123900360` | 25 | RELEASE | 2026-12-14T00:48:51Z | sn25 released v2026.12.13-1123900360 |
 | `sn42:release:v0.6.49` | 42 | RELEASE | 2026-12-14T00:48:51Z | sn42 released v0.6.49 |
@@ -204,9 +197,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
 | `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
 | `sn132:scoring_commit:2026-12-19T22:29:49Z` | 132 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an… |
-| `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
-| `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |
-| `sn91:readme_task_diff:150f1243999c2536` | 91 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn91 README task/scoring sections changed |
+| `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
+| `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
+| `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
 | `sn116:readme_task_diff:1f981b07f86ba5bf` | 116 | README_TASK_DIFF | 2026-12-14T00:48:51Z | sn116 README task/scoring sections changed |
 | `sn67:readme_task_diff:ffc557b061d405b7` | 67 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn67 README task/scoring sections changed |
 | `sn137:readme_task_diff:aa097160646d8e75` | 137 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn137 README task/scoring sections changed |

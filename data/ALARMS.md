@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-20T02:26:04Z, block 9760759
+# ALARMS - generated 2026-12-20T08:39:16Z, block 9762625
 
-window: first_seen in [2026-12-20T01:11:31Z, 2026-12-20T02:26:31Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-20T07:24:37Z, 2026-12-20T08:39:37Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,12 +9,18 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn108:burn_drop:0.519` | 108 | BURN_DROP | P0 | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
+| `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | P1 | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
+| `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | P1 | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
+| `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | P1 | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
 
 ### detail
 
-- **`sn108:burn_drop:0.519`** - sn108 burn fell 1.000 -> 0.519 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn21:release:SN21 training data v9 (windows 2026-10-1`** - sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01)
+  - published 2026-12-20T05:15:09Z (was SN21 training data v8 (windows 2026-10-05 to 2026-10-18))
+- **`sn71:scoring_commit:2026-12-20T04:00:37Z`** - sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn129:scoring_commit:2026-12-20T03:44:10Z`** - sn129 commit touches scoring: Score pages by their components when the grading lists them, and add …
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -35,6 +41,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
 | `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
+| `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | `sn25:release:v2026.12.12-1123250460` | 25 | RELEASE | 2026-12-13T09:05:49Z | sn25 released v2026.12.12-1123250460 |
 | `sn42:release:v0.6.48` | 42 | RELEASE | 2026-12-13T09:05:49Z | sn42 released v0.6.48 |
 | `sn42:scoring_commit:2026-12-12T22:34:26Z` | 42 | SCORING_COMMIT | 2026-12-13T09:05:49Z | sn42 commit touches scoring: release 0.6.48: the miner loads only the built-in tool it names, and … |

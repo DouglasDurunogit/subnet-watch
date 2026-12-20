@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-20T14:53:34Z, block 9764497
+# ALARMS - generated 2026-12-20T19:15:58Z, block 9765809
 
-window: first_seen in [2026-12-20T13:39:02Z, 2026-12-20T14:54:02Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-20T18:01:20Z, 2026-12-20T19:16:20Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,20 +9,26 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn56:scoring_commit:2026-12-20T12:57:32Z` | 56 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn56 commit touches scoring: Roadmap: Affine model compression task (#1558) |
-| `sn71:scoring_commit:2026-12-20T11:11:31Z` | 71 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa… |
-| `sn116:scoring_commit:2026-12-20T11:14:50Z` | 116 | SCORING_COMMIT | P1 | 2026-12-20T14:54:02Z | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre… |
-| `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | P2 | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
+| `sn74:burn_drop:0.000` | 74 | BURN_DROP | P0 | 2026-12-20T19:16:20Z | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn28:release:v0.6.19-dev` | 28 | RELEASE | P1 | 2026-12-20T19:16:20Z | sn28 released v0.6.19-dev |
+| `sn28:scoring_commit:2026-12-20T18:53:07Z` | 28 | SCORING_COMMIT | P1 | 2026-12-20T19:16:20Z | sn28 commit touches scoring: Add a Bedrock Runtime setup checklist for new miners (#536) |
+| `sn90:release:v1.7.1` | 90 | RELEASE | P1 | 2026-12-20T19:16:20Z | sn90 released v1.7.1 |
+| `sn90:scoring_commit:2026-12-20T18:27:17Z` | 90 | SCORING_COMMIT | P1 | 2026-12-20T19:16:20Z | sn90 commit touches scoring: release(validator): v1.7.1: dashboard names the average rule (#69) |
+| `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | P2 | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
 
 ### detail
 
-- **`sn56:scoring_commit:2026-12-20T12:57:32Z`** - sn56 commit touches scoring: Roadmap: Affine model compression task (#1558)
+- **`sn74:burn_drop:0.000`** - sn74 burn fell 1.000 -> 0.000 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn28:release:v0.6.19-dev`** - sn28 released v0.6.19-dev
+  - published 2026-12-20T18:42:15Z (was v0.6.18)
+- **`sn28:scoring_commit:2026-12-20T18:53:07Z`** - sn28 commit touches scoring: Add a Bedrock Runtime setup checklist for new miners (#536)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-20T11:11:31Z`** - sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa…
+- **`sn90:release:v1.7.1`** - sn90 released v1.7.1
+  - published 2026-12-20T18:27:21Z (was v1.6.2)
+- **`sn90:scoring_commit:2026-12-20T18:27:17Z`** - sn90 commit touches scoring: release(validator): v1.7.1: dashboard names the average rule (#69)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-20T11:14:50Z`** - sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:ecce92b9785d15d8`** - sn116 README task/scoring sections changed
+- **`sn28:readme_task_diff:2f1aa9c60bdd6fcf`** - sn28 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -200,6 +206,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
 | `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
 | `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
+| `sn56:scoring_commit:2026-12-20T12:57:32Z` | 56 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn56 commit touches scoring: Roadmap: Affine model compression task (#1558) |
+| `sn71:scoring_commit:2026-12-20T11:11:31Z` | 71 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa… |
+| `sn116:scoring_commit:2026-12-20T11:14:50Z` | 116 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre… |
 | `sn116:readme_task_diff:1f981b07f86ba5bf` | 116 | README_TASK_DIFF | 2026-12-14T00:48:51Z | sn116 README task/scoring sections changed |
 | `sn67:readme_task_diff:ffc557b061d405b7` | 67 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn67 README task/scoring sections changed |
 | `sn137:readme_task_diff:aa097160646d8e75` | 137 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn137 README task/scoring sections changed |
@@ -229,6 +238,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
+| `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-20T14:53:34Z · block 9764497 · run_status **ok**_
+_snapshot 2026-12-20T19:15:58Z · block 9765809 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 61 of 141
+# 59 of 141
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,8 +17,8 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 141 | everything on chain |
 | Pays miners at all | 120 | `miner_burn` < 0.99 |
 | Ranked | 120 | passed every gate |
-| **Positive margin** | **61** | income beats machine cost |
-| New events this window | 4 | see ALARMS.md |
+| **Positive margin** | **59** | income beats machine cost |
+| New events this window | 6 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 90 | `████████████████████████████` |
-| 0–0.2 | 6 | `██` |
+| 0 (none) | 92 | `████████████████████████████` |
+| 0–0.2 | 4 | `█` |
 | 0.2–0.4 | 6 | `██` |
 | 0.4–0.6 | 6 | `██` |
 | 0.6–0.8 | 5 | `██` |
 | 0.8–0.99 | 7 | `██` |
-| ≥0.99 dead | 21 | `███████` |
+| ≥0.99 dead | 21 | `██████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.6 | 109 | 213 | cpu-small | 8 | 22% |
-| 2 | sn35 TTedu | 74.8 | 1,454 | 3,141 | cpu-small | 10 | 25% |
-| 3 | sn97 Ingot | 72.3 | 1,465 | 1,465 = | rtx4090* | 3 | 33% |
-| 4 | sn3 Teutonic | 70.7 | 924 | 3,720 | rtx4090* | 5 | 50% |
-| 5 | sn116 Carbon | 70.5 | 862 | 1,600 | rtx4090* | 7 | 22% |
-| 6 | sn120 Affine | 69 | 213 | 2,206 | cpu-small | 107 | 9% |
-| 7 | sn137 Prexon AI | 67.4 | 340 | 489 | rtx4090* | 4 | 70% |
-| 8 | sn53 engy | 67.1 | 319 | 3,066 | rtx4090 | 9 | 57% |
-| 9 | sn39 Kokoah | 65 | 166 | 852 | rtx4090* | 15 | 19% |
-| 10 | sn67 Harnyx | 64.1 | 2.01 | 240 | cpu-small | 131 | 21% |
-| 11 | sn2 DaniLabs | 63.7 | 111 | 114 | rtx4090* | 4 | 80% |
-| 12 | sn107 Minos | 63.6 | 98.58 | 8,424 | cpu-small | 20 | 80% |
-| 13 | sn56 Gradients | 61.5 | 399 | 2,493 | a100-80 | 8 | 38% |
-| 14 | sn108 ChipForge | 61.2 | 53.53 | 352 | rtx4090* | 4 | 50% |
-| 15 | sn127 Zils | 59.4 | 30.73 | 38.52 | rtx4090 | 6 | 84% |
-| 16 | sn82 Noah | 59.3 | 63.27 | 182 | rtx4090* | 79 | 4% |
-| 17 | sn114 bitts.io | 58.5 | 339 | 518 | cpu-small | 9 | 34% |
-| 18 | sn54 Yanez | 57.9 | 0.55 | 841 | a4000 | 148 | 51% |
-| 19 | sn117 everyframe.studi | 57 | 15.29 | 53.91 | rtx4090* | 29 | 54% |
-| 20 | sn1 Apex | 56.3 | 437 | 475 | rtx4090* | 4 | 53% |
+| 1 | sn42 CADmind | 78.7 | 112 | 212 | cpu-small | 8 | 22% |
+| 2 | sn97 Ingot | 72.3 | 1,459 | 1,459 = | rtx4090* | 3 | 33% |
+| 3 | sn116 Carbon | 70.9 | 971 | 1,333 | rtx4090* | 7 | 19% |
+| 4 | sn3 Teutonic | 67.3 | 332 | 1,353 | rtx4090* | 5 | 50% |
+| 5 | sn53 engy | 67.1 | 319 | 3,067 | rtx4090 | 9 | 57% |
+| 6 | sn137 Prexon AI | 66.7 | 278 | 400 | rtx4090* | 4 | 70% |
+| 7 | sn39 Kokoah | 65 | 165 | 846 | rtx4090* | 15 | 19% |
+| 8 | sn67 Harnyx | 64.2 | 2.02 | 241 | cpu-small | 132 | 21% |
+| 9 | sn2 DaniLabs | 63.6 | 110 | 120 | rtx4090* | 4 | 80% |
+| 10 | sn107 Minos | 63.6 | 99.22 | 8,478 | cpu-small | 20 | 80% |
+| 11 | sn35 TTedu | 62 | 917 | 1,298 | cpu-small | 10 | 25% |
+| 12 | sn56 Gradients | 61.6 | 400 | 2,505 | a100-80 | 8 | 38% |
+| 13 | sn108 ChipForge | 61.3 | 55.22 | 317 | rtx4090* | 4 | 50% |
+| 14 | sn127 Zils | 59.4 | 30.81 | 38.61 | rtx4090 | 6 | 84% |
+| 15 | sn82 Noah | 59.3 | 63.43 | 183 | rtx4090* | 79 | 4% |
+| 16 | sn114 bitts.io | 58.6 | 342 | 527 | cpu-small | 9 | 34% |
+| 17 | sn54 Yanez | 57.6 | 0.43 | 833 | a4000 | 146 | 50% |
+| 18 | sn1 Apex | 56.3 | 429 | 485 | rtx4090* | 4 | 53% |
+| 19 | sn135 Layer 1 | 55.1 | 8,145 | 13,054 | rtx4090* | 2 | 80% |
+| 20 | sn23 Trishool | 54.8 | 1,523 | 1,523 = | cpu-small | 1 | 100% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 28 |
-| concentrated (30–60%) | 29 |
-| dominated (60–90%) | 24 |
-| captured (>90%) | 35 |
+| wide (<30%) | 27 |
+| concentrated (30–60%) | 27 |
+| dominated (60–90%) | 25 |
+| captured (>90%) | 37 |
 
 ## Hardware evidence quality
 
@@ -106,6 +106,12 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-20T19:16 | sn28 | RELEASE | sn28 released v0.6.19-dev |
+| 2026-12-20T19:16 | sn28 | SCORING_COMMIT | sn28 commit touches scoring: Add a Bedrock Runtime setup checklist for |
+| 2026-12-20T19:16 | sn28 | README_TASK_DIFF | sn28 README task/scoring sections changed |
+| 2026-12-20T19:16 | sn74 | BURN_DROP | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
+| 2026-12-20T19:16 | sn90 | RELEASE | sn90 released v1.7.1 |
+| 2026-12-20T19:16 | sn90 | SCORING_COMMIT | sn90 commit touches scoring: release(validator): v1.7.1: dashboard nam |
 | 2026-12-20T14:54 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Roadmap: Affine model compression task (# |
 | 2026-12-20T14:54 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Pin both independently verified vault rec |
 | 2026-12-20T14:54 | sn116 | SCORING_COMMIT | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma |
@@ -115,12 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-20T08:39 | sn129 | SCORING_COMMIT | sn129 commit touches scoring: Score pages by their components when the |
 | 2026-12-20T02:26 | sn108 | BURN_DROP | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | 2026-12-19T23:36 | sn12 | RELEASE | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: acc |
-| 2026-12-19T23:36 | sn12 | SCORING_COMMIT | sn12 commit touches scoring: fix: accept 2 MiB chain messages in valid |
-| 2026-12-19T23:36 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
-| 2026-12-19T23:36 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Validate stop sequences and explain disp |
-| 2026-12-19T20:36 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
-| 2026-12-19T20:36 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Show fully rolled out connector versions |
-| 2026-12-19T20:36 | sn141 | NEW_SUBNET | NEW SUBNET sn141 "TensorArx" first seen |
 
 ---
 

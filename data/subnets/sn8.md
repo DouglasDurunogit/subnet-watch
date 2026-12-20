@@ -1,20 +1,20 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-12-20T19:15:58Z  |  block: 9765809  |  row_status: ok
+snapshot_utc: 2026-12-20T22:38:49Z  |  block: 9766823  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.086185 USD), open=True
+- registration cost: 0.0005 TAO (0.084025 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 29  |  free: 0
-- subnet age: 1151.2 days  |  registered at block 1477264
+- subnet age: 1151.3 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.0433120154667275** (uid 98) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.6955413436444849
-- top_miner_usd_day: 21154.19442560337 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.0400723637390712** (uid 98) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.6933815758260475
+- top_miner_usd_day: 21088.507247173413 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,12 +36,12 @@ snapshot_utc: 2026-12-20T19:15:58Z  |  block: 9765809  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.5236 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.5258 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 80), confidence 0.85 - hardware requirement unknown
+- score: 27.4 (rank 81), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
 - freshness basis: SCORING_COMMIT 13d ago
 

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-19T23:35:50Z, block 9759908
+# ALARMS - generated 2026-12-20T02:26:04Z, block 9760759
 
-window: first_seen in [2026-12-19T22:21:21Z, 2026-12-19T23:36:21Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-20T01:11:31Z, 2026-12-20T02:26:31Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,21 +9,12 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | P1 | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
-| `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | P1 | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
-| `sn132:scoring_commit:2026-12-19T22:29:49Z` | 132 | SCORING_COMMIT | P1 | 2026-12-19T23:36:21Z | sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an… |
-| `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | P2 | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
+| `sn108:burn_drop:0.519` | 108 | BURN_DROP | P0 | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 
 ### detail
 
-- **`sn12:release:validator-staging-2026-12-19-50548791863`** - sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900)
-  - published 2026-12-19T22:36:14Z (was validator-staging-2026-12-15-49640724019-639-1: fix: more robust miner EVM collateral caching (#898))
-- **`sn12:scoring_commit:2026-12-19T22:36:14Z`** - sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-19T22:29:49Z`** - sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:b041ebc0af93acf3`** - sn116 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn108:burn_drop:0.519`** - sn108 burn fell 1.000 -> 0.519 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -203,6 +194,9 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-19T14:59:07Z` | 71 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk |
 | `sn81:scoring_commit:2026-12-19T16:37:33Z` | 81 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi… |
 | `sn132:scoring_commit:2026-12-19T20:31:27Z` | 132 | SCORING_COMMIT | 2026-12-19T20:36:57Z | sn132 commit touches scoring: Show fully rolled out connector versions separately from the reward m… |
+| `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
+| `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
+| `sn132:scoring_commit:2026-12-19T22:29:49Z` | 132 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an… |
 | `sn42:readme_task_diff:3fa8672c3041ba53` | 42 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn42 README task/scoring sections changed |
 | `sn90:readme_task_diff:e769ec31a74be0d6` | 90 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn90 README task/scoring sections changed |
 | `sn91:readme_task_diff:150f1243999c2536` | 91 | README_TASK_DIFF | 2026-12-13T09:05:49Z | sn91 README task/scoring sections changed |
@@ -234,6 +228,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
 | `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
+| `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

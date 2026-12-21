@@ -1,6 +1,6 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-20T22:38:49Z · block 9766823 · run_status **ok**_
+_snapshot 2026-12-21T01:35:46Z · block 9767708 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
@@ -18,7 +18,7 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Pays miners at all | 120 | `miner_burn` < 0.99 |
 | Ranked | 120 | passed every gate |
 | **Positive margin** | **60** | income beats machine cost |
-| New events this window | 3 | see ALARMS.md |
+| New events this window | 4 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.6 | 110 | 212 | cpu-small | 8 | 22% |
-| 2 | sn133 signet | 75.4 | 1,420 | 1,420 = | cpu-small | 1 | 100% |
-| 3 | sn97 Ingot | 72.2 | 1,415 | 1,415 = | rtx4090* | 3 | 33% |
-| 4 | sn116 Carbon | 70.8 | 931 | 1,289 | rtx4090* | 7 | 19% |
-| 5 | sn53 engy | 67.2 | 321 | 3,090 | rtx4090 | 9 | 57% |
-| 6 | sn137 Prexon AI | 66.5 | 265 | 383 | rtx4090* | 4 | 70% |
-| 7 | sn39 Kokoah | 64.9 | 161 | 826 | rtx4090* | 15 | 19% |
-| 8 | sn3 Teutonic | 64.2 | 131 | 547 | rtx4090* | 5 | 50% |
-| 9 | sn67 Harnyx | 64.1 | 1.94 | 235 | cpu-small | 133 | 21% |
-| 10 | sn107 Minos | 63.6 | 98.73 | 8,437 | cpu-small | 20 | 80% |
-| 11 | sn2 DaniLabs | 63.5 | 105 | 122 | rtx4090* | 4 | 80% |
-| 12 | sn108 ChipForge | 62.3 | 74.55 | 299 | rtx4090* | 4 | 51% |
-| 13 | sn56 Gradients | 61.1 | 346 | 2,441 | a100-80 | 8 | 38% |
-| 14 | sn35 TTedu | 61 | 689 | 920 | cpu-small | 10 | 22% |
-| 15 | sn82 Noah | 59.3 | 61.60 | 178 | rtx4090* | 79 | 4% |
-| 16 | sn127 Zils | 59.3 | 29.83 | 37.43 | rtx4090 | 6 | 84% |
-| 17 | sn117 everyframe.studi | 58.9 | 26.62 | 110 | rtx4090* | 29 | 23% |
-| 18 | sn114 bitts.io | 58.5 | 333 | 514 | cpu-small | 9 | 34% |
-| 19 | sn54 Yanez | 56.2 | 0.07 | 808 | a4000 | 146 | 50% |
-| 20 | sn1 Apex | 56.1 | 412 | 465 | rtx4090* | 4 | 54% |
+| 1 | sn42 CADmind | 79.9 | 154 | 261 | cpu-small | 6 | 28% |
+| 2 | sn133 signet | 75.3 | 1,371 | 1,371 = | cpu-small | 1 | 100% |
+| 3 | sn97 Ingot | 72.2 | 1,410 | 1,410 = | rtx4090* | 3 | 33% |
+| 4 | sn116 Carbon | 70.7 | 921 | 1,817 | rtx4090* | 7 | 27% |
+| 5 | sn53 engy | 67.2 | 321 | 3,092 | rtx4090 | 9 | 57% |
+| 6 | sn137 Prexon AI | 66.4 | 258 | 372 | rtx4090* | 4 | 70% |
+| 7 | sn3 Teutonic | 66.3 | 247 | 1,166 | rtx4090* | 5 | 46% |
+| 8 | sn39 Kokoah | 64.9 | 161 | 825 | rtx4090* | 15 | 19% |
+| 9 | sn67 Harnyx | 63.8 | 1.72 | 161 | cpu-small | 161 | 14% |
+| 10 | sn107 Minos | 63.6 | 98.93 | 8,453 | cpu-small | 20 | 80% |
+| 11 | sn2 DaniLabs | 63.5 | 107 | 120 | rtx4090* | 4 | 80% |
+| 12 | sn108 ChipForge | 62.1 | 70.67 | 290 | rtx4090* | 4 | 51% |
+| 13 | sn56 Gradients | 61.1 | 345 | 2,434 | a100-80 | 8 | 38% |
+| 14 | sn35 TTedu | 61 | 683 | 910 | cpu-small | 10 | 22% |
+| 15 | sn117 everyframe.studi | 60.2 | 40.33 | 181 | rtx4090* | 25 | 24% |
+| 16 | sn82 Noah | 59.3 | 61.25 | 177 | rtx4090* | 79 | 4% |
+| 17 | sn114 bitts.io | 58.4 | 328 | 507 | cpu-small | 9 | 34% |
+| 18 | sn1 Apex | 56.1 | 404 | 458 | rtx4090* | 4 | 55% |
+| 19 | sn135 Layer 1 | 55.1 | 8,115 | 13,098 | rtx4090* | 2 | 81% |
+| 20 | sn23 Trishool | 54.7 | 1,483 | 1,483 = | cpu-small | 1 | 100% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 28 |
-| concentrated (30–60%) | 28 |
-| dominated (60–90%) | 25 |
-| captured (>90%) | 35 |
+| wide (<30%) | 27 |
+| concentrated (30–60%) | 30 |
+| dominated (60–90%) | 23 |
+| captured (>90%) | 36 |
 
 ## Hardware evidence quality
 
@@ -106,6 +106,10 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-21T01:36 | sn8 | SCORING_COMMIT | sn8 commit touches scoring: Read miners' burns on the collateral node  |
+| 2026-12-21T01:36 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-8464: validator keeps saved check mea |
+| 2026-12-21T01:36 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Boss round: release the next task 10 min  |
+| 2026-12-21T01:36 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Open verified DeepSeek traffic and start |
 | 2026-12-20T22:39 | sn25 | RELEASE | sn25 released v2026.12.20-1129941130 |
 | 2026-12-20T22:39 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Validate each predecessor ID and check th |
 | 2026-12-20T22:39 | sn90 | SCORING_COMMIT | sn90 commit touches scoring: docs(tokenomics): name no miner operator  |
@@ -117,10 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-20T19:16 | sn90 | SCORING_COMMIT | sn90 commit touches scoring: release(validator): v1.7.1: dashboard nam |
 | 2026-12-20T14:54 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Roadmap: Affine model compression task (# |
 | 2026-12-20T14:54 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Pin both independently verified vault rec |
-| 2026-12-20T14:54 | sn116 | SCORING_COMMIT | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma |
-| 2026-12-20T14:54 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
-| 2026-12-20T08:39 | sn21 | RELEASE | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
-| 2026-12-20T08:39 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/cl |
 
 ---
 

@@ -1,24 +1,24 @@
 # sn8 - Vanta (θ)
 
-snapshot_utc: 2026-12-20T22:38:49Z  |  block: 9766823  |  row_status: ok
+snapshot_utc: 2026-12-21T01:35:46Z  |  block: 9767708  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.084025 USD), open=True
+- registration cost: 0.0005 TAO (0.08385 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 29  |  free: 0
-- subnet age: 1151.3 days  |  registered at block 1477264
+- subnet age: 1151.5 days  |  registered at block 1477264
 - weights_version: 199  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 1.0400723637390712** (uid 98) <- the only figure quotable as achievable
-- median_miner_usd_day: 0.6933815758260475
-- top_miner_usd_day: 21088.507247173413 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 1.0370365793844352** (uid 98) <- the only figure quotable as achievable
+- median_miner_usd_day: 0.6913577195896236
+- top_miner_usd_day: 21039.743801411216 (uid 117, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 16  |  gini: 0.9283093571897871  |  top1_share: 0.9294238085779333  |  top10_share: 0.999847204608309
+- earners: 16  |  gini: 0.9283800250584444  |  top1_share: 0.92998915152719  |  top10_share: 0.999847204608309
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,24 +26,24 @@ snapshot_utc: 2026-12-20T22:38:49Z  |  block: 9766823  |  row_status: ok
 - on-chain URL: `https://github.com/taoshidev/vanta-network`
 - resolved URL: `https://github.com/taoshidev/vanta-network`
 - status: **ok** 
-- README: 14191 bytes, sha 545e790b77a1baaf
+- README: 15609 bytes, sha 20b213356dee1e2a
 - latest release: (none) 
-- last commit: 2026-12-18T21:22:41Z
-- scoring-related commit: Validate order UUID format (#1001) 2026-12-07T21:33:16Z
+- last commit: 2026-12-20T23:58:57Z
+- scoring-related commit: Read miners' burns on the collateral node first, and on the archive n… 2026-12-20T07:14:57Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: -7.5258 USD/day  |  payback on registration: [UNKNOWN] days
+- net margin: -7.5278 USD/day  |  payback on registration: [UNKNOWN] days
 
 ## Score
 
 - gate: **OK** 
-- score: 27.4 (rank 81), confidence 0.85 - hardware requirement unknown
-- components: income 0.0 / freshness 21.0 / resource 11.25 / registration 0.0
-- freshness basis: SCORING_COMMIT 13d ago
+- score: 39.3 (rank 57), confidence 0.85 - hardware requirement unknown
+- components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
+- freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description
 
@@ -171,4 +171,4 @@ earn the most rewards.
 3. There is a fee for leaving positions open "carry fee". The fee is equal to 10.95%/3% per year for a 1x leverage position (crypto/forex respectively); equities instead pay a 3%/yr stock-borrow fee (short) or 6.6%/yr margin interest on the borrowed amount (long). Positions in Hyperliquid-sourced trade pairs (most crypto pairs, commodities, indices, and some equities) pay live Hyperliquid funding rates instead of the flat rates above <a href="h
 ```
 
-_(truncated at 6000 of 14191 chars - read the full file at https://github.com/taoshidev/vanta-network)_
+_(truncated at 6000 of 15609 chars - read the full file at https://github.com/taoshidev/vanta-network)_

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-21T01:35:46Z, block 9767708
+# ALARMS - generated 2026-12-21T07:56:48Z, block 9769613
 
-window: first_seen in [2026-12-21T00:21:10Z, 2026-12-21T01:36:10Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-21T06:42:14Z, 2026-12-21T07:57:14Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,20 +9,23 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn8:scoring_commit:2026-12-20T07:14:57Z` | 8 | SCORING_COMMIT | P1 | 2026-12-21T01:36:10Z | sn8 commit touches scoring: Read miners' burns on the collateral node first, and on the archive n… |
-| `sn51:scoring_commit:2026-12-21T01:10:11Z` | 51 | SCORING_COMMIT | P1 | 2026-12-21T01:36:10Z | sn51 commit touches scoring: DAH-8464: validator keeps saved check measurements across a restart (… |
-| `sn56:scoring_commit:2026-12-21T01:17:32Z` | 56 | SCORING_COMMIT | P1 | 2026-12-21T01:36:10Z | sn56 commit touches scoring: Boss round: release the next task 10 min into an evaluation; cancel t… |
-| `sn132:scoring_commit:2026-12-21T01:34:14Z` | 132 | SCORING_COMMIT | P1 | 2026-12-21T01:36:10Z | sn132 commit touches scoring: Open verified DeepSeek traffic and start a seven-day Open roster laun… |
+| `sn51:scoring_commit:2026-12-21T05:50:05Z` | 51 | SCORING_COMMIT | P1 | 2026-12-21T07:57:14Z | sn51 commit touches scoring: Validator: log the task time left as each all-cards proof starts (#285 |
+| `sn56:scoring_commit:2026-12-21T07:15:47Z` | 56 | SCORING_COMMIT | P1 | 2026-12-21T07:57:14Z | sn56 commit touches scoring: Roadmap: Affine compression task to testing (#1565) |
+| `sn70:release:validator-v0.16.2` | 70 | RELEASE | P1 | 2026-12-21T07:57:14Z | sn70 released validator-v0.16.2 |
+| `sn70:scoring_commit:2026-12-21T03:41:41Z` | 70 | SCORING_COMMIT | P1 | 2026-12-21T07:57:14Z | sn70 commit touches scoring: v0.16.2: version bump (miner image + validators: cold-start fix, #261) |
+| `sn71:scoring_commit:2026-12-21T05:35:23Z` | 71 | SCORING_COMMIT | P1 | 2026-12-21T07:57:14Z | sn71 commit touches scoring: Verify installed Astra size references separately on migration recheck |
 
 ### detail
 
-- **`sn8:scoring_commit:2026-12-20T07:14:57Z`** - sn8 commit touches scoring: Read miners' burns on the collateral node first, and on the archive n…
+- **`sn51:scoring_commit:2026-12-21T05:50:05Z`** - sn51 commit touches scoring: Validator: log the task time left as each all-cards proof starts (#285
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-21T01:10:11Z`** - sn51 commit touches scoring: DAH-8464: validator keeps saved check measurements across a restart (…
+- **`sn56:scoring_commit:2026-12-21T07:15:47Z`** - sn56 commit touches scoring: Roadmap: Affine compression task to testing (#1565)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-21T01:17:32Z`** - sn56 commit touches scoring: Boss round: release the next task 10 min into an evaluation; cancel t…
+- **`sn70:release:validator-v0.16.2`** - sn70 released validator-v0.16.2
+  - published 2026-12-21T04:07:04Z (was validator-v0.16.1)
+- **`sn70:scoring_commit:2026-12-21T03:41:41Z`** - sn70 commit touches scoring: v0.16.2: version bump (miner image + validators: cold-start fix, #261)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-21T01:34:14Z`** - sn132 commit touches scoring: Open verified DeepSeek traffic and start a seven-day Open roster laun…
+- **`sn71:scoring_commit:2026-12-21T05:35:23Z`** - sn71 commit touches scoring: Verify installed Astra size references separately on migration recheck
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -200,6 +203,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn25:release:v2026.12.20-1129941130` | 25 | RELEASE | 2026-12-20T22:39:22Z | sn25 released v2026.12.20-1129941130 |
 | `sn71:scoring_commit:2026-12-20T20:03:38Z` | 71 | SCORING_COMMIT | 2026-12-20T22:39:22Z | sn71 commit touches scoring: Validate each predecessor ID and check the expanded roster in PostgreS |
 | `sn90:scoring_commit:2026-12-20T19:39:59Z` | 90 | SCORING_COMMIT | 2026-12-20T22:39:22Z | sn90 commit touches scoring: docs(tokenomics): name no miner operator in the corporate structure (… |
+| `sn8:scoring_commit:2026-12-20T07:14:57Z` | 8 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn8 commit touches scoring: Read miners' burns on the collateral node first, and on the archive n… |
+| `sn51:scoring_commit:2026-12-21T01:10:11Z` | 51 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn51 commit touches scoring: DAH-8464: validator keeps saved check measurements across a restart (… |
+| `sn56:scoring_commit:2026-12-21T01:17:32Z` | 56 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn56 commit touches scoring: Boss round: release the next task 10 min into an evaluation; cancel t… |
+| `sn132:scoring_commit:2026-12-21T01:34:14Z` | 132 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn132 commit touches scoring: Open verified DeepSeek traffic and start a seven-day Open roster laun… |
 | `sn67:readme_task_diff:ffc557b061d405b7` | 67 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn67 README task/scoring sections changed |
 | `sn137:readme_task_diff:aa097160646d8e75` | 137 | README_TASK_DIFF | 2026-12-14T15:32:47Z | sn137 README task/scoring sections changed |
 | `sn76:readme_task_diff:6ff9abc205a63a0c` | 76 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn76 README task/scoring sections changed |

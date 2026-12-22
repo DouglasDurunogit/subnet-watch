@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-22T00:25:41Z, block 9774557
+# ALARMS - generated 2026-12-22T06:57:23Z, block 9776516
 
-window: first_seen in [2026-12-21T23:11:08Z, 2026-12-22T00:26:08Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-22T05:42:52Z, 2026-12-22T06:57:52Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,29 +9,29 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn28:release:v0.6.20` | 28 | RELEASE | P1 | 2026-12-22T00:26:08Z | sn28 released v0.6.20 |
-| `sn51:scoring_commit:2026-12-21T18:04:04Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-anchor onto a placeholder or a… |
-| `sn71:scoring_commit:2026-12-21T18:34:29Z` | 71 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn71 commit touches scoring: Enable only the remaining twenty synthetic controls after six verifie… |
-| `sn81:scoring_commit:2026-12-21T17:33:43Z` | 81 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn81 commit touches scoring: docs(validating): weight-only is the only validator mode |
-| `sn82:scoring_commit:2026-12-21T20:46:17Z` | 82 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122 |
-| `sn90:release:v1.7.2` | 90 | RELEASE | P1 | 2026-12-22T00:26:08Z | sn90 released v1.7.2 |
-| `sn90:scoring_commit:2026-12-21T22:42:36Z` | 90 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.… |
+| `sn126:burn_drop:0.900` | 126 | BURN_DROP | P0 | 2026-12-22T06:57:52Z | sn126 burn fell 1.000 -> 0.900 - miners can earn again |
+| `sn8:scoring_commit:2026-12-22T02:57:30Z` | 8 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn8 commit touches scoring: Update Miner Cap (#1023) |
+| `sn51:release:executor-v1.221` | 51 | RELEASE | P1 | 2026-12-22T06:57:52Z | sn51 released executor-v1.221 |
+| `sn51:scoring_commit:2026-12-22T06:40:35Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot … |
+| `sn56:scoring_commit:2026-12-22T02:02:02Z` | 56 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578) |
+| `sn71:scoring_commit:2026-12-22T03:03:21Z` | 71 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl |
+| `sn132:scoring_commit:2026-12-22T01:15:20Z` | 132 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha… |
 
 ### detail
 
-- **`sn28:release:v0.6.20`** - sn28 released v0.6.20
-  - published 2026-12-21T18:12:58Z (was v0.6.20-dev)
-- **`sn51:scoring_commit:2026-12-21T18:04:04Z`** - sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-anchor onto a placeholder or a…
+- **`sn126:burn_drop:0.900`** - sn126 burn fell 1.000 -> 0.900 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn8:scoring_commit:2026-12-22T02:57:30Z`** - sn8 commit touches scoring: Update Miner Cap (#1023)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-21T18:34:29Z`** - sn71 commit touches scoring: Enable only the remaining twenty synthetic controls after six verifie…
+- **`sn51:release:executor-v1.221`** - sn51 released executor-v1.221
+  - published 2026-12-22T06:43:04Z (was executor-v1.220)
+- **`sn51:scoring_commit:2026-12-22T06:40:35Z`** - sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-21T17:33:43Z`** - sn81 commit touches scoring: docs(validating): weight-only is the only validator mode
+- **`sn56:scoring_commit:2026-12-22T02:02:02Z`** - sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn82:scoring_commit:2026-12-21T20:46:17Z`** - sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122
+- **`sn71:scoring_commit:2026-12-22T03:03:21Z`** - sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn90:release:v1.7.2`** - sn90 released v1.7.2
-  - published 2026-12-21T22:42:45Z (was v1.7.1)
-- **`sn90:scoring_commit:2026-12-21T22:42:36Z`** - sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.…
+- **`sn132:scoring_commit:2026-12-22T01:15:20Z`** - sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -218,6 +218,13 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-21T08:42:44Z` | 71 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn71 commit touches scoring: Gate Sales 1000 pilot remainder on 30 verified opening pairs |
 | `sn81:scoring_commit:2026-12-20T21:03:14Z` | 81 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn81 commit touches scoring: fix(customer-env): the reward host clients present their client certi… |
 | `sn91:scoring_commit:2026-12-21T10:12:28Z` | 91 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn91 commit touches scoring: feat(scoreboard): shareable links to the MASE and CRPS views (#1104) |
+| `sn28:release:v0.6.20` | 28 | RELEASE | 2026-12-22T00:26:08Z | sn28 released v0.6.20 |
+| `sn51:scoring_commit:2026-12-21T18:04:04Z` | 51 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-anchor onto a placeholder or a… |
+| `sn71:scoring_commit:2026-12-21T18:34:29Z` | 71 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn71 commit touches scoring: Enable only the remaining twenty synthetic controls after six verifie… |
+| `sn81:scoring_commit:2026-12-21T17:33:43Z` | 81 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn81 commit touches scoring: docs(validating): weight-only is the only validator mode |
+| `sn82:scoring_commit:2026-12-21T20:46:17Z` | 82 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122 |
+| `sn90:release:v1.7.2` | 90 | RELEASE | 2026-12-22T00:26:08Z | sn90 released v1.7.2 |
+| `sn90:scoring_commit:2026-12-21T22:42:36Z` | 90 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.… |
 | `sn76:readme_task_diff:6ff9abc205a63a0c` | 76 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:da87bdd98ee1ff83` | 116 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn116 README task/scoring sections changed |
 | `sn137:readme_task_diff:93882e6c68bc6740` | 137 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn137 README task/scoring sections changed |

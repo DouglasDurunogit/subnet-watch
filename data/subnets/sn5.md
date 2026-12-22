@@ -1,24 +1,24 @@
 # sn5 - Hone (ε)
 
-snapshot_utc: 2026-12-22T00:25:41Z  |  block: 9774557  |  row_status: ok
+snapshot_utc: 2026-12-22T06:57:23Z  |  block: 9776516  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.445292108 TAO (74.05653048148001 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 255  |  free: 0
-- subnet age: 1011.5 days  |  registered at block 2491604
+- registration cost: 0.475048778 TAO (77.89374812866 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 254  |  free: 0
+- subnet age: 1011.8 days  |  registered at block 2491604
 - weights_version: 803  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 39.8436286105462** (uid 86) <- the only figure quotable as achievable
-- median_miner_usd_day: 21.295732533222967
-- top_miner_usd_day: 39.8436286105462 (uid 86, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 39.264364839547575** (uid 97) <- the only figure quotable as achievable
+- median_miner_usd_day: 21.239990462772504
+- top_miner_usd_day: 39.264364839547575 (uid 97, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 246  |  gini: 0.20155713664636576  |  top1_share: 0.007093282783502002  |  top10_share: 0.06929709236554867
+- earners: 245  |  gini: 0.20009374365831056  |  top1_share: 0.007109258890404033  |  top10_share: 0.069407204253298
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-22T00:25:41Z  |  block: 9774557  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 13.0766 USD/day  |  payback on registration: 5.66 days
+- net margin: 13.0208 USD/day  |  payback on registration: 5.98 days
 
 ## Score
 
 - gate: **OK** 
-- score: 34.3 (rank 65), confidence 0.85 - hardware requirement unknown
-- components: income 10.45 / freshness 10.5 / resource 11.25 / registration 8.11
+- score: 34.2 (rank 65), confidence 0.85 - hardware requirement unknown
+- components: income 10.43 / freshness 10.5 / resource 11.25 / registration 8.01
 - freshness basis: SCORING_COMMIT 38d ago
 
 ## On-chain description

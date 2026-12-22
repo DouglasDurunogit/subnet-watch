@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-21T17:51:04Z · block 9772584 · run_status **ok**_
+_snapshot 2026-12-22T00:25:41Z · block 9774557 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 54 of 142
+# 55 of 142
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,8 +17,8 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 142 | everything on chain |
 | Pays miners at all | 118 | `miner_burn` < 0.99 |
 | Ranked | 118 | passed every gate |
-| **Positive margin** | **54** | income beats machine cost |
-| New events this window | 13 | see ALARMS.md |
+| **Positive margin** | **55** | income beats machine cost |
+| New events this window | 7 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,12 +29,12 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 91 | `████████████████████████████` |
-| 0–0.2 | 4 | `█` |
+| 0 (none) | 90 | `████████████████████████████` |
+| 0–0.2 | 5 | `██` |
 | 0.2–0.4 | 5 | `██` |
 | 0.4–0.6 | 6 | `██` |
-| 0.6–0.8 | 3 | `█` |
-| 0.8–0.99 | 9 | `███` |
+| 0.6–0.8 | 4 | `█` |
+| 0.8–0.99 | 8 | `██` |
 | ≥0.99 dead | 24 | `███████` |
 
 ![burn distribution](charts/burn.svg)
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.6 | 109 | 196 | cpu-small | 8 | 21% |
-| 2 | sn121 sundae_bar | 73 | 704 | 704 = | cpu-small | 2 | 50% |
-| 3 | sn97 Ingot | 72.2 | 1,413 | 1,413 = | rtx4090* | 3 | 33% |
-| 4 | sn116 Carbon | 69 | 543 | 1,645 | rtx4090* | 8 | 25% |
-| 5 | sn53 engy | 67.1 | 319 | 7,652 | rtx4090 | 9 | 57% |
-| 6 | sn39 Kokoah | 66.7 | 274 | 833 | rtx4090* | 14 | 18% |
-| 7 | sn137 Prexon AI | 66.3 | 250 | 361 | rtx4090* | 4 | 70% |
-| 8 | sn67 Harnyx | 63.8 | 1.62 | 170 | cpu-small | 163 | 15% |
-| 9 | sn107 Minos | 63.5 | 96.89 | 8,280 | cpu-small | 20 | 80% |
-| 10 | sn108 ChipForge | 63.1 | 93.51 | 280 | rtx4090* | 4 | 52% |
-| 11 | sn91 cascade | 62.2 | 72.62 | 153 | rtx4090* | 5 | 40% |
-| 12 | sn3 Teutonic | 61.7 | 61.68 | 625 | rtx4090* | 20 | 20% |
-| 13 | sn98 NeverPlayAlone | 60.1 | 526 | 526 = | cpu-small | 1 | 100% |
-| 14 | sn111 Claims | 58 | 20.60 | 92.68 | rtx4090* | 4 | 89% |
-| 15 | sn114 bitts.io | 56.9 | 226 | 2,615 | cpu-small | 10 | 37% |
-| 16 | sn1 Apex | 55.8 | 375 | 424 | rtx4090* | 4 | 57% |
-| 17 | sn23 Trishool | 54.7 | 1,488 | 1,488 = | cpu-small | 1 | 100% |
-| 18 | sn61 RedTeam | 54.6 | 7.02 | 9.58 | rtx4090* | 132 | 1% |
-| 19 | sn141 TensorArx | 54.4 | 6,065 | 8,737 | rtx4090* | 2 | 72% |
-| 20 | sn82 Noah | 54 | 54.67 | 241 | rtx4090* | 79 | 5% |
+| 1 | sn42 CADmind | 78.7 | 112 | 189 | cpu-small | 8 | 20% |
+| 2 | sn121 sundae_bar | 73 | 707 | 707 = | cpu-small | 2 | 50% |
+| 3 | sn97 Ingot | 72.1 | 1,405 | 1,405 = | rtx4090* | 3 | 33% |
+| 4 | sn116 Carbon | 69 | 542 | 1,642 | rtx4090* | 8 | 25% |
+| 5 | sn53 engy | 67.1 | 317 | 3,051 | rtx4090 | 9 | 57% |
+| 6 | sn39 Kokoah | 66.7 | 277 | 842 | rtx4090* | 14 | 18% |
+| 7 | sn137 Prexon AI | 66.4 | 257 | 371 | rtx4090* | 4 | 70% |
+| 8 | sn3 Teutonic | 64.7 | 151 | 1,000 | rtx4090* | 10 | 27% |
+| 9 | sn67 Harnyx | 64.7 | 2.35 | 144 | cpu-small | 124 | 13% |
+| 10 | sn108 ChipForge | 63.5 | 107 | 248 | rtx4090* | 4 | 51% |
+| 11 | sn107 Minos | 63.5 | 96.21 | 8,224 | cpu-small | 20 | 80% |
+| 12 | sn35 TTedu | 62.5 | 1,069 | 1,069 = | cpu-small | 7 | 27% |
+| 13 | sn91 cascade | 62.2 | 72.95 | 154 | rtx4090* | 5 | 40% |
+| 14 | sn56 Gradients | 61.4 | 383 | 2,685 | a100-80 | 10 | 38% |
+| 15 | sn111 Claims | 58 | 20.66 | 92.89 | rtx4090* | 4 | 89% |
+| 16 | sn114 bitts.io | 57.3 | 247 | 2,853 | cpu-small | 10 | 37% |
+| 17 | sn1 Apex | 55.7 | 360 | 469 | rtx4090* | 4 | 55% |
+| 18 | sn23 Trishool | 54.7 | 1,469 | 1,469 = | cpu-small | 1 | 100% |
+| 19 | sn61 RedTeam | 54.5 | 7.36 | 10.05 | rtx4090* | 130 | 1% |
+| 20 | sn141 TensorArx | 54.3 | 5,883 | 8,826 | rtx4090* | 2 | 75% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 29 |
-| concentrated (30–60%) | 27 |
-| dominated (60–90%) | 21 |
-| captured (>90%) | 37 |
+| wide (<30%) | 27 |
+| concentrated (30–60%) | 29 |
+| dominated (60–90%) | 19 |
+| captured (>90%) | 39 |
 
 ## Hardware evidence quality
 
@@ -106,6 +106,13 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-22T00:26 | sn28 | RELEASE | sn28 released v0.6.20 |
+| 2026-12-22T00:26 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-an |
+| 2026-12-22T00:26 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Enable only the remaining twenty syntheti |
+| 2026-12-22T00:26 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: docs(validating): weight-only is the only |
+| 2026-12-22T00:26 | sn82 | SCORING_COMMIT | sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/rele |
+| 2026-12-22T00:26 | sn90 | RELEASE | sn90 released v1.7.2 |
+| 2026-12-22T00:26 | sn90 | SCORING_COMMIT | sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11. |
 | 2026-12-21T17:51 | sn28 | RELEASE | sn28 released v0.6.20-dev |
 | 2026-12-21T17:51 | sn28 | SCORING_COMMIT | sn28 commit touches scoring: Validate Bedrock stream usage and share S |
 | 2026-12-21T17:51 | sn42 | RELEASE | sn42 released v0.6.64 |
@@ -114,13 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-21T17:51 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-8406, register verified executor iden |
 | 2026-12-21T17:51 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Miner docs: images are built without a GP |
 | 2026-12-21T17:51 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
-| 2026-12-21T17:51 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Gate Sales 1000 pilot remainder on 30 ver |
-| 2026-12-21T17:51 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: fix(customer-env): the reward host client |
-| 2026-12-21T17:51 | sn91 | SCORING_COMMIT | sn91 commit touches scoring: feat(scoreboard): shareable links to the  |
-| 2026-12-21T17:51 | sn91 | README_TASK_DIFF | sn91 README task/scoring sections changed |
-| 2026-12-21T17:51 | sn142 | NEW_SUBNET | NEW SUBNET sn142 "glagolitic_izhe" first seen |
-| 2026-12-21T07:57 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: Validator: log the task time left as each |
-| 2026-12-21T07:57 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Roadmap: Affine compression task to testi |
 
 ---
 

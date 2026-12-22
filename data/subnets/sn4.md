@@ -1,20 +1,20 @@
 # sn4 - Targon (δ)
 
-snapshot_utc: 2026-12-21T17:51:04Z  |  block: 9772584  |  row_status: ok
+snapshot_utc: 2026-12-22T00:25:41Z  |  block: 9774557  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **3.175041638314724e-05**
-- registration cost: 0.0005 TAO (0.08296500000000001 USD), open=True
+- miner_burn: **3.1750183552503586e-05**
+- registration cost: 0.0005 TAO (0.083155 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 16  |  free: 0
-- subnet age: 1161.3 days  |  registered at block 1411451
+- subnet age: 1161.5 days  |  registered at block 1411451
 - weights_version: 70001  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 16649.79163430924** (uid 156) <- the only figure quotable as achievable
-- median_miner_usd_day: 3676.5725873235433
-- top_miner_usd_day: 16649.79163430924 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 16658.807422467868** (uid 156) <- the only figure quotable as achievable
+- median_miner_usd_day: 3678.5634350365453
+- top_miner_usd_day: 16658.807422467868 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-21T17:51:04Z  |  block: 9772584  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 16641.5725 USD/day  |  payback on registration: 0.0 days
+- net margin: 11120.3743 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 48.4 (rank 31), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
-- components: income 38.39 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 47.4 (rank 31), confidence 0.6 - hardware requirement unknown; income rests on 2 competitive miners (n<=2: not a distribution)
+- components: income 36.8 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: RELEASE 16d ago
 
 ## On-chain description

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-21T17:51:04Z, block 9772584
+# ALARMS - generated 2026-12-22T00:25:41Z, block 9774557
 
-window: first_seen in [2026-12-21T16:36:27Z, 2026-12-21T17:51:27Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-21T23:11:08Z, 2026-12-22T00:26:08Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,48 +9,30 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn142:new_subnet:b9772584` | 142 | NEW_SUBNET | P0 | 2026-12-21T17:51:27Z | NEW SUBNET sn142 "glagolitic_izhe" first seen |
-| `sn28:release:v0.6.20-dev` | 28 | RELEASE | P1 | 2026-12-21T17:51:27Z | sn28 released v0.6.20-dev |
-| `sn28:scoring_commit:2026-12-21T16:37:46Z` | 28 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn28 commit touches scoring: Validate Bedrock stream usage and share SSE framing and JSON rewritin… |
-| `sn42:release:v0.6.64` | 42 | RELEASE | P1 | 2026-12-21T17:51:27Z | sn42 released v0.6.64 |
-| `sn42:scoring_commit:2026-12-21T08:16:49Z` | 42 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn42 commit touches scoring: validator: a shadow spot check after the gate, a log of the readings … |
-| `sn51:release:executor-v1.220` | 51 | RELEASE | P1 | 2026-12-21T17:51:27Z | sn51 released executor-v1.220 |
-| `sn51:scoring_commit:2026-12-21T13:28:36Z` | 51 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn51 commit touches scoring: DAH-8406, register verified executor identities for manual telemetry … |
-| `sn56:scoring_commit:2026-12-21T10:51:10Z` | 56 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn56 commit touches scoring: Miner docs: images are built without a GPU (#1570) |
-| `sn67:scoring_commit:2026-12-21T07:33:32Z` | 67 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261221.post2 |
-| `sn71:scoring_commit:2026-12-21T08:42:44Z` | 71 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn71 commit touches scoring: Gate Sales 1000 pilot remainder on 30 verified opening pairs |
-| `sn81:scoring_commit:2026-12-20T21:03:14Z` | 81 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn81 commit touches scoring: fix(customer-env): the reward host clients present their client certi… |
-| `sn91:scoring_commit:2026-12-21T10:12:28Z` | 91 | SCORING_COMMIT | P1 | 2026-12-21T17:51:27Z | sn91 commit touches scoring: feat(scoreboard): shareable links to the MASE and CRPS views (#1104) |
-| `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | P2 | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
+| `sn28:release:v0.6.20` | 28 | RELEASE | P1 | 2026-12-22T00:26:08Z | sn28 released v0.6.20 |
+| `sn51:scoring_commit:2026-12-21T18:04:04Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-anchor onto a placeholder or a… |
+| `sn71:scoring_commit:2026-12-21T18:34:29Z` | 71 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn71 commit touches scoring: Enable only the remaining twenty synthetic controls after six verifie… |
+| `sn81:scoring_commit:2026-12-21T17:33:43Z` | 81 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn81 commit touches scoring: docs(validating): weight-only is the only validator mode |
+| `sn82:scoring_commit:2026-12-21T20:46:17Z` | 82 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122 |
+| `sn90:release:v1.7.2` | 90 | RELEASE | P1 | 2026-12-22T00:26:08Z | sn90 released v1.7.2 |
+| `sn90:scoring_commit:2026-12-21T22:42:36Z` | 90 | SCORING_COMMIT | P1 | 2026-12-22T00:26:08Z | sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.… |
 
 ### detail
 
-- **`sn142:new_subnet:b9772584`** - NEW SUBNET sn142 "glagolitic_izhe" first seen
-  - burn=0.0 reg=0.108622763 TAO repo=NONE
-- **`sn28:release:v0.6.20-dev`** - sn28 released v0.6.20-dev
-  - published 2026-12-21T17:13:16Z (was v0.6.19-dev)
-- **`sn28:scoring_commit:2026-12-21T16:37:46Z`** - sn28 commit touches scoring: Validate Bedrock stream usage and share SSE framing and JSON rewritin…
+- **`sn28:release:v0.6.20`** - sn28 released v0.6.20
+  - published 2026-12-21T18:12:58Z (was v0.6.20-dev)
+- **`sn51:scoring_commit:2026-12-21T18:04:04Z`** - sn51 commit touches scoring: DAH-8083 - [P1] Validator: refuse a re-anchor onto a placeholder or a…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.64`** - sn42 released v0.6.64
-  - published 2026-12-21T16:05:48Z (was v0.6.62)
-- **`sn42:scoring_commit:2026-12-21T08:16:49Z`** - sn42 commit touches scoring: validator: a shadow spot check after the gate, a log of the readings …
+- **`sn71:scoring_commit:2026-12-21T18:34:29Z`** - sn71 commit touches scoring: Enable only the remaining twenty synthetic controls after six verifie…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:executor-v1.220`** - sn51 released executor-v1.220
-  - published 2026-12-21T11:41:06Z (was lium-protocol-v2.24.0)
-- **`sn51:scoring_commit:2026-12-21T13:28:36Z`** - sn51 commit touches scoring: DAH-8406, register verified executor identities for manual telemetry …
+- **`sn81:scoring_commit:2026-12-21T17:33:43Z`** - sn81 commit touches scoring: docs(validating): weight-only is the only validator mode
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-21T10:51:10Z`** - sn56 commit touches scoring: Miner docs: images are built without a GPU (#1570)
+- **`sn82:scoring_commit:2026-12-21T20:46:17Z`** - sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-21T07:33:32Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261221.post2
+- **`sn90:release:v1.7.2`** - sn90 released v1.7.2
+  - published 2026-12-21T22:42:45Z (was v1.7.1)
+- **`sn90:scoring_commit:2026-12-21T22:42:36Z`** - sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-21T08:42:44Z`** - sn71 commit touches scoring: Gate Sales 1000 pilot remainder on 30 verified opening pairs
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-20T21:03:14Z`** - sn81 commit touches scoring: fix(customer-env): the reward host clients present their client certi…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-21T10:12:28Z`** - sn91 commit touches scoring: feat(scoreboard): shareable links to the MASE and CRPS views (#1104)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:readme_task_diff:5797517eb10827bf`** - sn91 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -72,6 +54,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
 | `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | `sn74:burn_drop:0.000` | 74 | BURN_DROP | 2026-12-20T19:16:20Z | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
+| `sn142:new_subnet:b9772584` | 142 | NEW_SUBNET | 2026-12-21T17:51:27Z | NEW SUBNET sn142 "glagolitic_izhe" first seen |
 | `sn3:scoring_commit:2026-12-15T08:34:17Z` | 3 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn3 commit touches scoring: Default evaluation history to All Current |
 | `sn12:release:validator-staging-2026-12-14-49401172859` | 12 | RELEASE | 2026-12-15T12:15:09Z | sn12 released validator-staging-2026-12-14-49401172859-638-1: chore: bump lib and sdk (#897) |
 | `sn25:release:validator-v2026.12.15` | 25 | RELEASE | 2026-12-15T12:15:09Z | sn25 released validator-v2026.12.15 |
@@ -224,6 +207,17 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:release:validator-v0.16.2` | 70 | RELEASE | 2026-12-21T07:57:14Z | sn70 released validator-v0.16.2 |
 | `sn70:scoring_commit:2026-12-21T03:41:41Z` | 70 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn70 commit touches scoring: v0.16.2: version bump (miner image + validators: cold-start fix, #261) |
 | `sn71:scoring_commit:2026-12-21T05:35:23Z` | 71 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn71 commit touches scoring: Verify installed Astra size references separately on migration recheck |
+| `sn28:release:v0.6.20-dev` | 28 | RELEASE | 2026-12-21T17:51:27Z | sn28 released v0.6.20-dev |
+| `sn28:scoring_commit:2026-12-21T16:37:46Z` | 28 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn28 commit touches scoring: Validate Bedrock stream usage and share SSE framing and JSON rewritin… |
+| `sn42:release:v0.6.64` | 42 | RELEASE | 2026-12-21T17:51:27Z | sn42 released v0.6.64 |
+| `sn42:scoring_commit:2026-12-21T08:16:49Z` | 42 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn42 commit touches scoring: validator: a shadow spot check after the gate, a log of the readings … |
+| `sn51:release:executor-v1.220` | 51 | RELEASE | 2026-12-21T17:51:27Z | sn51 released executor-v1.220 |
+| `sn51:scoring_commit:2026-12-21T13:28:36Z` | 51 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn51 commit touches scoring: DAH-8406, register verified executor identities for manual telemetry … |
+| `sn56:scoring_commit:2026-12-21T10:51:10Z` | 56 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn56 commit touches scoring: Miner docs: images are built without a GPU (#1570) |
+| `sn67:scoring_commit:2026-12-21T07:33:32Z` | 67 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261221.post2 |
+| `sn71:scoring_commit:2026-12-21T08:42:44Z` | 71 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn71 commit touches scoring: Gate Sales 1000 pilot remainder on 30 verified opening pairs |
+| `sn81:scoring_commit:2026-12-20T21:03:14Z` | 81 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn81 commit touches scoring: fix(customer-env): the reward host clients present their client certi… |
+| `sn91:scoring_commit:2026-12-21T10:12:28Z` | 91 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn91 commit touches scoring: feat(scoreboard): shareable links to the MASE and CRPS views (#1104) |
 | `sn76:readme_task_diff:6ff9abc205a63a0c` | 76 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:da87bdd98ee1ff83` | 116 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn116 README task/scoring sections changed |
 | `sn137:readme_task_diff:93882e6c68bc6740` | 137 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn137 README task/scoring sections changed |
@@ -252,6 +246,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
 | `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
+| `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

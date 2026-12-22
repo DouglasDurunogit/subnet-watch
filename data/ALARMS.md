@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-22T06:57:23Z, block 9776516
+# ALARMS - generated 2026-12-22T14:56:04Z, block 9778909
 
-window: first_seen in [2026-12-22T05:42:52Z, 2026-12-22T06:57:52Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-22T13:41:30Z, 2026-12-22T14:56:30Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,57 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn126:burn_drop:0.900` | 126 | BURN_DROP | P0 | 2026-12-22T06:57:52Z | sn126 burn fell 1.000 -> 0.900 - miners can earn again |
-| `sn8:scoring_commit:2026-12-22T02:57:30Z` | 8 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn8 commit touches scoring: Update Miner Cap (#1023) |
-| `sn51:release:executor-v1.221` | 51 | RELEASE | P1 | 2026-12-22T06:57:52Z | sn51 released executor-v1.221 |
-| `sn51:scoring_commit:2026-12-22T06:40:35Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot … |
-| `sn56:scoring_commit:2026-12-22T02:02:02Z` | 56 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578) |
-| `sn71:scoring_commit:2026-12-22T03:03:21Z` | 71 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl |
-| `sn132:scoring_commit:2026-12-22T01:15:20Z` | 132 | SCORING_COMMIT | P1 | 2026-12-22T06:57:52Z | sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha… |
+| `sn46:burn_drop:0.593` | 46 | BURN_DROP | P0 | 2026-12-22T14:56:30Z | sn46 burn fell 0.999 -> 0.593 - miners can earn again |
+| `sn71:burn_drop:0.967` | 71 | BURN_DROP | P0 | 2026-12-22T14:56:30Z | sn71 burn fell 0.998 -> 0.967 - miners can earn again |
+| `sn140:burn_drop:0.637` | 140 | BURN_DROP | P0 | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
+| `sn51:release:executor-v1.223` | 51 | RELEASE | P1 | 2026-12-22T14:56:30Z | sn51 released executor-v1.223 |
+| `sn51:scoring_commit:2026-12-22T11:11:16Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn51 commit touches scoring: DAH-8556 - [P4] Validator: idle disk write also measures sustained wr… |
+| `sn56:scoring_commit:2026-12-22T08:32:37Z` | 56 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn56 commit touches scoring: Release tournament task data once the winner is recorded (#1581) |
+| `sn61:release:4.12.4` | 61 | RELEASE | P1 | 2026-12-22T14:56:30Z | sn61 released 4.12.4 |
+| `sn61:scoring_commit:2026-12-22T07:32:38Z` | 61 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn61 commit touches scoring: fix: update volume path for ag_detection_v1 challenge |
+| `sn67:scoring_commit:2026-12-22T07:44:02Z` | 67 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261222.post3 |
+| `sn71:scoring_commit:2026-12-22T08:14:56Z` | 71 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn71 commit touches scoring: Verify optional roster inventory, collector, reader and vault agreemen |
+| `sn75:scoring_commit:2026-12-21T08:22:10Z` | 75 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn75 commit touches scoring: fix(runtime): compute-scoring authority falls back to the legacy acco… |
+| `sn81:scoring_commit:2026-12-22T03:25:14Z` | 81 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn81 commit touches scoring: perf(eval): score a customer env's replies a few at a time |
+| `sn103:release:Terza miner 0.2.0` | 103 | RELEASE | P1 | 2026-12-22T14:56:30Z | sn103 released Terza miner 0.2.0 |
+| `sn103:scoring_commit:2026-12-22T10:45:43Z` | 103 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn103 commit touches scoring: Terza miner 0.2.0 |
+| `sn142:scoring_commit:2026-12-22T09:05:19Z` | 142 | SCORING_COMMIT | P1 | 2026-12-22T14:56:30Z | sn142 commit touches scoring: feat(sdk,worker): make Modal validate optional and cap per-hotkey gat… |
+| `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | P2 | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
 
 ### detail
 
-- **`sn126:burn_drop:0.900`** - sn126 burn fell 1.000 -> 0.900 - miners can earn again
+- **`sn46:burn_drop:0.593`** - sn46 burn fell 0.999 -> 0.593 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn8:scoring_commit:2026-12-22T02:57:30Z`** - sn8 commit touches scoring: Update Miner Cap (#1023)
+- **`sn71:burn_drop:0.967`** - sn71 burn fell 0.998 -> 0.967 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn140:burn_drop:0.637`** - sn140 burn fell 1.000 -> 0.637 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn51:release:executor-v1.223`** - sn51 released executor-v1.223
+  - published 2026-12-22T14:20:23Z (was executor-v1.221)
+- **`sn51:scoring_commit:2026-12-22T11:11:16Z`** - sn51 commit touches scoring: DAH-8556 - [P4] Validator: idle disk write also measures sustained wr…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:executor-v1.221`** - sn51 released executor-v1.221
-  - published 2026-12-22T06:43:04Z (was executor-v1.220)
-- **`sn51:scoring_commit:2026-12-22T06:40:35Z`** - sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot …
+- **`sn56:scoring_commit:2026-12-22T08:32:37Z`** - sn56 commit touches scoring: Release tournament task data once the winner is recorded (#1581)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-22T02:02:02Z`** - sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578)
+- **`sn61:release:4.12.4`** - sn61 released 4.12.4
+  - published 2026-12-22T07:33:59Z (was 4.12.3)
+- **`sn61:scoring_commit:2026-12-22T07:32:38Z`** - sn61 commit touches scoring: fix: update volume path for ag_detection_v1 challenge
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-22T03:03:21Z`** - sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl
+- **`sn67:scoring_commit:2026-12-22T07:44:02Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261222.post3
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-22T01:15:20Z`** - sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha…
+- **`sn71:scoring_commit:2026-12-22T08:14:56Z`** - sn71 commit touches scoring: Verify optional roster inventory, collector, reader and vault agreemen
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn75:scoring_commit:2026-12-21T08:22:10Z`** - sn75 commit touches scoring: fix(runtime): compute-scoring authority falls back to the legacy acco…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn81:scoring_commit:2026-12-22T03:25:14Z`** - sn81 commit touches scoring: perf(eval): score a customer env's replies a few at a time
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn103:release:Terza miner 0.2.0`** - sn103 released Terza miner 0.2.0
+  - published 2026-12-22T10:47:33Z (was Terza miner 0.1.0)
+- **`sn103:scoring_commit:2026-12-22T10:45:43Z`** - sn103 commit touches scoring: Terza miner 0.2.0
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn142:scoring_commit:2026-12-22T09:05:19Z`** - sn142 commit touches scoring: feat(sdk,worker): make Modal validate optional and cap per-hotkey gat…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn91:readme_task_diff:c67a385728f55cff`** - sn91 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -55,17 +82,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | `sn74:burn_drop:0.000` | 74 | BURN_DROP | 2026-12-20T19:16:20Z | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn142:new_subnet:b9772584` | 142 | NEW_SUBNET | 2026-12-21T17:51:27Z | NEW SUBNET sn142 "glagolitic_izhe" first seen |
-| `sn3:scoring_commit:2026-12-15T08:34:17Z` | 3 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn3 commit touches scoring: Default evaluation history to All Current |
-| `sn12:release:validator-staging-2026-12-14-49401172859` | 12 | RELEASE | 2026-12-15T12:15:09Z | sn12 released validator-staging-2026-12-14-49401172859-638-1: chore: bump lib and sdk (#897) |
-| `sn25:release:validator-v2026.12.15` | 25 | RELEASE | 2026-12-15T12:15:09Z | sn25 released validator-v2026.12.15 |
-| `sn25:scoring_commit:2026-12-15T00:27:47Z` | 25 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn25 commit touches scoring: Merge feat/root-window-onchain-1214: validators accept a root commit … |
-| `sn45:scoring_commit:2026-12-15T03:13:57Z` | 45 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn45 commit touches scoring: Foreign scoops: re-verify matches the confirm record, tighter sentenc… |
-| `sn51:scoring_commit:2026-12-15T11:57:49Z` | 51 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn51 commit touches scoring: DAH-8341, price USD targets from miner allocation and alpha issuance … |
-| `sn117:release:everycli v1.4.2` | 117 | RELEASE | 2026-12-15T12:15:09Z | sn117 released everycli v1.4.2 |
-| `sn120:scoring_commit:2026-12-15T03:47:56Z` | 120 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn120 commit touches scoring: docs: simplify miner contract guide |
-| `sn131:scoring_commit:2026-12-14T23:44:38Z` | 131 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn131 commit touches scoring: Remove the reward-period dataset reserve note from the README. |
-| `sn132:scoring_commit:2026-12-15T01:46:23Z` | 132 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn132 commit touches scoring: Bound group load test launch skew and allow verified lower-level tria… |
-| `sn137:scoring_commit:2026-12-14T20:27:57Z` | 137 | SCORING_COMMIT | 2026-12-15T12:15:09Z | sn137 commit touches scoring: feat(evaluate): compare a head with the winner, and smaller developme… |
+| `sn126:burn_drop:0.900` | 126 | BURN_DROP | 2026-12-22T06:57:52Z | sn126 burn fell 1.000 -> 0.900 - miners can earn again |
 | `sn2:scoring_commit:2026-12-15T21:59:05Z` | 2 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn2 commit touches scoring: Reconcile validator worker and signer with model-neutral eligibility … |
 | `sn3:scoring_commit:2026-12-15T15:13:07Z` | 3 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn3 commit touches scoring: Verify proxied channel receipts and add --proxy-for to miner submissio |
 | `sn7:scoring_commit:2026-12-15T23:51:00Z` | 7 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn7 commit touches scoring: validator auto-update |
@@ -225,9 +242,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn82:scoring_commit:2026-12-21T20:46:17Z` | 82 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn82 commit touches scoring: Merge pull request #34 from Vora-Inc/release/scoring-reporting-2026122 |
 | `sn90:release:v1.7.2` | 90 | RELEASE | 2026-12-22T00:26:08Z | sn90 released v1.7.2 |
 | `sn90:scoring_commit:2026-12-21T22:42:36Z` | 90 | SCORING_COMMIT | 2026-12-22T00:26:08Z | sn90 commit touches scoring: release(validator): v1.7.2: bittensor 11.3.16 and bittensor-core 0.1.… |
-| `sn76:readme_task_diff:6ff9abc205a63a0c` | 76 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn76 README task/scoring sections changed |
-| `sn116:readme_task_diff:da87bdd98ee1ff83` | 116 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn116 README task/scoring sections changed |
-| `sn137:readme_task_diff:93882e6c68bc6740` | 137 | README_TASK_DIFF | 2026-12-15T12:15:09Z | sn137 README task/scoring sections changed |
+| `sn8:scoring_commit:2026-12-22T02:57:30Z` | 8 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn8 commit touches scoring: Update Miner Cap (#1023) |
+| `sn51:release:executor-v1.221` | 51 | RELEASE | 2026-12-22T06:57:52Z | sn51 released executor-v1.221 |
+| `sn51:scoring_commit:2026-12-22T06:40:35Z` | 51 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot … |
+| `sn56:scoring_commit:2026-12-22T02:02:02Z` | 56 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578) |
+| `sn71:scoring_commit:2026-12-22T03:03:21Z` | 71 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl |
+| `sn132:scoring_commit:2026-12-22T01:15:20Z` | 132 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha… |
 | `sn28:readme_task_diff:43fdb9ea95a854d4` | 28 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn28 README task/scoring sections changed |
 | `sn116:readme_task_diff:fb097ddfbbf5035c` | 116 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn116 README task/scoring sections changed |
 | `sn137:readme_task_diff:112e14e306bbb517` | 137 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn137 README task/scoring sections changed |

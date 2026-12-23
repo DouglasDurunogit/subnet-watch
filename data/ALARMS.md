@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-22T20:48:44Z, block 9780673
+# ALARMS - generated 2026-12-23T01:16:49Z, block 9782013
 
-window: first_seen in [2026-12-22T19:34:27Z, 2026-12-22T20:49:27Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-23T00:02:17Z, 2026-12-23T01:17:17Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,30 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn28:release:v0.6.21` | 28 | RELEASE | P1 | 2026-12-22T20:49:27Z | sn28 released v0.6.21 |
-| `sn28:scoring_commit:2026-12-22T18:22:01Z` | 28 | SCORING_COMMIT | P1 | 2026-12-22T20:49:27Z | sn28 commit touches scoring: Render Phala's managed init script into the miner compose (#545) |
-| `sn41:scoring_commit:2026-12-22T17:46:17Z` | 41 | SCORING_COMMIT | P1 | 2026-12-22T20:49:27Z | sn41 commit touches scoring: Merge pull request #75 from corvxai/market-scoring-v3 |
-| `sn51:release:watchtower-v1.2.6` | 51 | RELEASE | P1 | 2026-12-22T20:49:27Z | sn51 released watchtower-v1.2.6 |
-| `sn51:scoring_commit:2026-12-22T16:18:36Z` | 51 | SCORING_COMMIT | P1 | 2026-12-22T20:49:27Z | sn51 commit touches scoring: DAH-6590 release builds check validator messages against the release … |
-| `sn76:release:External Nitro host kit 0.0.19.4 (b604c8` | 76 | RELEASE | P1 | 2026-12-22T20:49:27Z | sn76 released External Nitro host kit 0.0.19.4 (b604c8740b00) |
-| `sn76:scoring_commit:2026-12-22T18:02:07Z` | 76 | SCORING_COMMIT | P1 | 2026-12-22T20:49:27Z | sn76 commit touches scoring: Add Nitro idle autoscaler.py alongside 0.0.19.4 protected miner manife |
-| `sn137:scoring_commit:2026-12-22T15:34:25Z` | 137 | SCORING_COMMIT | P1 | 2026-12-22T20:49:27Z | sn137 commit touches scoring: feat(scoring): score acceptance divided by a step cost table, open th… |
-| `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | P2 | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
+| `sn34:scoring_commit:2026-12-22T21:25:21Z` | 34 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards |
+| `sn42:release:v0.6.65` | 42 | RELEASE | P1 | 2026-12-23T01:17:17Z | sn42 released v0.6.65 |
+| `sn42:scoring_commit:2026-12-23T00:03:48Z` | 42 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo… |
+| `sn71:scoring_commit:2026-12-22T23:33:47Z` | 71 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22 |
+| `sn120:scoring_commit:2026-12-22T21:22:13Z` | 120 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch … |
+| `sn132:scoring_commit:2026-12-23T00:45:37Z` | 132 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese… |
+| `sn142:scoring_commit:2026-12-22T22:36:51Z` | 142 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,… |
 
 ### detail
 
-- **`sn28:release:v0.6.21`** - sn28 released v0.6.21
-  - published 2026-12-22T20:28:46Z (was v0.6.20)
-- **`sn28:scoring_commit:2026-12-22T18:22:01Z`** - sn28 commit touches scoring: Render Phala's managed init script into the miner compose (#545)
+- **`sn34:scoring_commit:2026-12-22T21:25:21Z`** - sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn41:scoring_commit:2026-12-22T17:46:17Z`** - sn41 commit touches scoring: Merge pull request #75 from corvxai/market-scoring-v3
+- **`sn42:release:v0.6.65`** - sn42 released v0.6.65
+  - published 2026-12-23T00:55:47Z (was v0.6.64)
+- **`sn42:scoring_commit:2026-12-23T00:03:48Z`** - sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:watchtower-v1.2.6`** - sn51 released watchtower-v1.2.6
-  - published 2026-12-22T16:41:40Z (was executor-v1.223)
-- **`sn51:scoring_commit:2026-12-22T16:18:36Z`** - sn51 commit touches scoring: DAH-6590 release builds check validator messages against the release …
+- **`sn71:scoring_commit:2026-12-22T23:33:47Z`** - sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:release:External Nitro host kit 0.0.19.4 (b604c8`** - sn76 released External Nitro host kit 0.0.19.4 (b604c8740b00)
-  - published 2026-12-22T18:04:57Z (was External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff))
-- **`sn76:scoring_commit:2026-12-22T18:02:07Z`** - sn76 commit touches scoring: Add Nitro idle autoscaler.py alongside 0.0.19.4 protected miner manife
+- **`sn120:scoring_commit:2026-12-22T21:22:13Z`** - sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn137:scoring_commit:2026-12-22T15:34:25Z`** - sn137 commit touches scoring: feat(scoring): score acceptance divided by a step cost table, open th…
+- **`sn132:scoring_commit:2026-12-23T00:45:37Z`** - sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn41:readme_task_diff:6cab0f82b58b241b`** - sn41 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn142:scoring_commit:2026-12-22T22:36:51Z`** - sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -242,6 +236,14 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn103:release:Terza miner 0.2.0` | 103 | RELEASE | 2026-12-22T14:56:30Z | sn103 released Terza miner 0.2.0 |
 | `sn103:scoring_commit:2026-12-22T10:45:43Z` | 103 | SCORING_COMMIT | 2026-12-22T14:56:30Z | sn103 commit touches scoring: Terza miner 0.2.0 |
 | `sn142:scoring_commit:2026-12-22T09:05:19Z` | 142 | SCORING_COMMIT | 2026-12-22T14:56:30Z | sn142 commit touches scoring: feat(sdk,worker): make Modal validate optional and cap per-hotkey gat… |
+| `sn28:release:v0.6.21` | 28 | RELEASE | 2026-12-22T20:49:27Z | sn28 released v0.6.21 |
+| `sn28:scoring_commit:2026-12-22T18:22:01Z` | 28 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn28 commit touches scoring: Render Phala's managed init script into the miner compose (#545) |
+| `sn41:scoring_commit:2026-12-22T17:46:17Z` | 41 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn41 commit touches scoring: Merge pull request #75 from corvxai/market-scoring-v3 |
+| `sn51:release:watchtower-v1.2.6` | 51 | RELEASE | 2026-12-22T20:49:27Z | sn51 released watchtower-v1.2.6 |
+| `sn51:scoring_commit:2026-12-22T16:18:36Z` | 51 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn51 commit touches scoring: DAH-6590 release builds check validator messages against the release … |
+| `sn76:release:External Nitro host kit 0.0.19.4 (b604c8` | 76 | RELEASE | 2026-12-22T20:49:27Z | sn76 released External Nitro host kit 0.0.19.4 (b604c8740b00) |
+| `sn76:scoring_commit:2026-12-22T18:02:07Z` | 76 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn76 commit touches scoring: Add Nitro idle autoscaler.py alongside 0.0.19.4 protected miner manife |
+| `sn137:scoring_commit:2026-12-22T15:34:25Z` | 137 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn137 commit touches scoring: feat(scoring): score acceptance divided by a step cost table, open th… |
 | `sn28:readme_task_diff:43fdb9ea95a854d4` | 28 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn28 README task/scoring sections changed |
 | `sn116:readme_task_diff:fb097ddfbbf5035c` | 116 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn116 README task/scoring sections changed |
 | `sn137:readme_task_diff:112e14e306bbb517` | 137 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn137 README task/scoring sections changed |
@@ -269,6 +271,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
+| `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

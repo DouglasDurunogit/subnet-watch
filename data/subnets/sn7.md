@@ -1,20 +1,20 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-22T20:48:44Z  |  block: 9780673  |  row_status: ok
+snapshot_utc: 2026-12-23T01:16:49Z  |  block: 9782013  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (167.67999983232002 USD), open=True
+- registration cost: 0.999999999 TAO (162.98999983701 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 6  |  free: 0
-- subnet age: 29.5 days  |  registered at block 9568319
+- subnet age: 29.7 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
 - **competitive_miner_usd_day: [UNKNOWN]** (uid [UNKNOWN]) <- the only figure quotable as achievable
-- median_miner_usd_day: 1016.0521032654804
-- top_miner_usd_day: 1016.0521032654804 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- median_miner_usd_day: 1034.8405775777348
+- top_miner_usd_day: 1034.8405775777348 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
@@ -41,7 +41,7 @@ snapshot_utc: 2026-12-22T20:48:44Z  |  block: 9780673  |  row_status: ok
 ## Score
 
 - gate: **OK** 
-- score: 39.3 (rank 58), confidence 0.85 - hardware requirement unknown
+- score: 39.3 (rank 57), confidence 0.85 - hardware requirement unknown
 - components: income 0.0 / freshness 35.0 / resource 11.25 / registration 0.0
 - freshness basis: subnet is 30 days old
 

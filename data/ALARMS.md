@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-23T07:36:22Z, block 9783911
+# ALARMS - generated 2026-12-23T15:14:35Z, block 9786202
 
-window: first_seen in [2026-12-23T06:21:49Z, 2026-12-23T07:36:49Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-23T14:00:11Z, 2026-12-23T15:15:11Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,27 +9,45 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.22-1131888770` | 25 | RELEASE | P1 | 2026-12-23T07:36:49Z | sn25 released v2026.12.22-1131888770 |
-| `sn25:scoring_commit:2026-12-23T01:12:23Z` | 25 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t |
-| `sn51:release:executor-v1.227` | 51 | RELEASE | P1 | 2026-12-23T07:36:49Z | sn51 released executor-v1.227 |
-| `sn51:scoring_commit:2026-12-23T04:11:28Z` | 51 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we… |
-| `sn67:scoring_commit:2026-12-23T07:08:43Z` | 67 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1 |
-| `sn71:scoring_commit:2026-12-23T05:31:41Z` | 71 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at … |
+| `sn71:burn_drop:0.880` | 71 | BURN_DROP | P0 | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
+| `sn38:scoring_commit:2026-12-23T08:40:01Z` | 38 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn38 commit touches scoring: Run the validator on a CPU TEE (#33) |
+| `sn42:release:v0.6.66` | 42 | RELEASE | P1 | 2026-12-23T15:15:11Z | sn42 released v0.6.66 |
+| `sn42:scoring_commit:2026-12-23T09:10:21Z` | 42 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn42 commit touches scoring: release 0.6.66: the reference miner writes the plan first where Watt … |
+| `sn51:release:miner-v1.013` | 51 | RELEASE | P1 | 2026-12-23T15:15:11Z | sn51 released miner-v1.013 |
+| `sn51:scoring_commit:2026-12-23T10:51:30Z` | 51 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn51 commit touches scoring: DAH-6394 - [P4] Validator: one helper-record read per check wave (#224 |
+| `sn71:scoring_commit:2026-12-23T13:33:02Z` | 71 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn71 commit touches scoring: Continue five linked Haiku evaluations only from authenticated parent… |
+| `sn81:scoring_commit:2026-12-23T07:33:41Z` | 81 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn81 commit touches scoring: fix(docker): keep the tasksets' OpenTelemetry out of the service image |
+| `sn120:scoring_commit:2026-12-23T14:24:58Z` | 120 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn120 commit touches scoring: Document current king fetch, signed URL refresh and verified checkpoi… |
+| `sn137:scoring_commit:2026-12-23T12:13:43Z` | 137 | SCORING_COMMIT | P1 | 2026-12-23T15:15:11Z | sn137 commit touches scoring: fix(evaluation): read a measurement's step cost in a way mypy can chec |
+| `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | P2 | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
+| `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | P2 | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.22-1131888770`** - sn25 released v2026.12.22-1131888770
-  - published 2026-12-23T01:34:20Z (was v2026.12.20-1129941130)
-- **`sn25:scoring_commit:2026-12-23T01:12:23Z`** - sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t
+- **`sn71:burn_drop:0.880`** - sn71 burn fell 1.000 -> 0.880 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn38:scoring_commit:2026-12-23T08:40:01Z`** - sn38 commit touches scoring: Run the validator on a CPU TEE (#33)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:executor-v1.227`** - sn51 released executor-v1.227
-  - published 2026-12-23T02:24:33Z (was watchtower-v1.2.6)
-- **`sn51:scoring_commit:2026-12-23T04:11:28Z`** - sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we…
+- **`sn42:release:v0.6.66`** - sn42 released v0.6.66
+  - published 2026-12-23T09:12:15Z (was v0.6.65)
+- **`sn42:scoring_commit:2026-12-23T09:10:21Z`** - sn42 commit touches scoring: release 0.6.66: the reference miner writes the plan first where Watt …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-23T07:08:43Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1
+- **`sn51:release:miner-v1.013`** - sn51 released miner-v1.013
+  - published 2026-12-23T10:11:32Z (was executor-v1.227)
+- **`sn51:scoring_commit:2026-12-23T10:51:30Z`** - sn51 commit touches scoring: DAH-6394 - [P4] Validator: one helper-record read per check wave (#224
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-23T05:31:41Z`** - sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at …
+- **`sn71:scoring_commit:2026-12-23T13:33:02Z`** - sn71 commit touches scoring: Continue five linked Haiku evaluations only from authenticated parent…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn81:scoring_commit:2026-12-23T07:33:41Z`** - sn81 commit touches scoring: fix(docker): keep the tasksets' OpenTelemetry out of the service image
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn120:scoring_commit:2026-12-23T14:24:58Z`** - sn120 commit touches scoring: Document current king fetch, signed URL refresh and verified checkpoi…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn137:scoring_commit:2026-12-23T12:13:43Z`** - sn137 commit touches scoring: fix(evaluation): read a measurement's step cost in a way mypy can chec
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn137:readme_task_diff:3e1cb8d833a83156`** - sn137 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn142:readme_task_diff:d91ea4563034e7a9`** - sn142 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -225,6 +243,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn120:scoring_commit:2026-12-22T21:22:13Z` | 120 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch … |
 | `sn132:scoring_commit:2026-12-23T00:45:37Z` | 132 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese… |
 | `sn142:scoring_commit:2026-12-22T22:36:51Z` | 142 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,… |
+| `sn25:release:v2026.12.22-1131888770` | 25 | RELEASE | 2026-12-23T07:36:49Z | sn25 released v2026.12.22-1131888770 |
+| `sn25:scoring_commit:2026-12-23T01:12:23Z` | 25 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t |
+| `sn51:release:executor-v1.227` | 51 | RELEASE | 2026-12-23T07:36:49Z | sn51 released executor-v1.227 |
+| `sn51:scoring_commit:2026-12-23T04:11:28Z` | 51 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we… |
+| `sn67:scoring_commit:2026-12-23T07:08:43Z` | 67 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1 |
+| `sn71:scoring_commit:2026-12-23T05:31:41Z` | 71 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at … |
 | `sn42:readme_task_diff:de61778d247149fa` | 42 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn42 README task/scoring sections changed |
 | `sn137:readme_task_diff:6fb1414a5647fd93` | 137 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn137 README task/scoring sections changed |
 | `sn54:readme_task_diff:f10d70a0c3d0a97b` | 54 | README_TASK_DIFF | 2026-12-17T03:26:54Z | sn54 README task/scoring sections changed |

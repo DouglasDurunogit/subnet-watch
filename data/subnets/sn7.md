@@ -1,20 +1,20 @@
 # sn7 - Tensorader (η)
 
-snapshot_utc: 2026-12-23T01:16:49Z  |  block: 9782013  |  row_status: ok
+snapshot_utc: 2026-12-23T07:36:22Z  |  block: 9783911  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.999999999 TAO (162.98999983701 USD), open=True
+- registration cost: 0.999999999 TAO (162.08999983791 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 6  |  free: 0
-- subnet age: 29.7 days  |  registered at block 9568319
+- subnet age: 29.9 days  |  registered at block 9568319
 - weights_version: 0  |  mechanisms: 1
 
 ## Income (miner side)
 
 - **competitive_miner_usd_day: [UNKNOWN]** (uid [UNKNOWN]) <- the only figure quotable as achievable
-- median_miner_usd_day: 1034.8405775777348
-- top_miner_usd_day: 1034.8405775777348 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- median_miner_usd_day: 1028.800835535295
+- top_miner_usd_day: 1028.800835535295 (uid 212, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-23T01:16:49Z, block 9782013
+# ALARMS - generated 2026-12-23T07:36:22Z, block 9783911
 
-window: first_seen in [2026-12-23T00:02:17Z, 2026-12-23T01:17:17Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-23T06:21:49Z, 2026-12-23T07:36:49Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn34:scoring_commit:2026-12-22T21:25:21Z` | 34 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards |
-| `sn42:release:v0.6.65` | 42 | RELEASE | P1 | 2026-12-23T01:17:17Z | sn42 released v0.6.65 |
-| `sn42:scoring_commit:2026-12-23T00:03:48Z` | 42 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo… |
-| `sn71:scoring_commit:2026-12-22T23:33:47Z` | 71 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22 |
-| `sn120:scoring_commit:2026-12-22T21:22:13Z` | 120 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch … |
-| `sn132:scoring_commit:2026-12-23T00:45:37Z` | 132 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese… |
-| `sn142:scoring_commit:2026-12-22T22:36:51Z` | 142 | SCORING_COMMIT | P1 | 2026-12-23T01:17:17Z | sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,… |
+| `sn25:release:v2026.12.22-1131888770` | 25 | RELEASE | P1 | 2026-12-23T07:36:49Z | sn25 released v2026.12.22-1131888770 |
+| `sn25:scoring_commit:2026-12-23T01:12:23Z` | 25 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t |
+| `sn51:release:executor-v1.227` | 51 | RELEASE | P1 | 2026-12-23T07:36:49Z | sn51 released executor-v1.227 |
+| `sn51:scoring_commit:2026-12-23T04:11:28Z` | 51 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we… |
+| `sn67:scoring_commit:2026-12-23T07:08:43Z` | 67 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1 |
+| `sn71:scoring_commit:2026-12-23T05:31:41Z` | 71 | SCORING_COMMIT | P1 | 2026-12-23T07:36:49Z | sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at … |
 
 ### detail
 
-- **`sn34:scoring_commit:2026-12-22T21:25:21Z`** - sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards
+- **`sn25:release:v2026.12.22-1131888770`** - sn25 released v2026.12.22-1131888770
+  - published 2026-12-23T01:34:20Z (was v2026.12.20-1129941130)
+- **`sn25:scoring_commit:2026-12-23T01:12:23Z`** - sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn42:release:v0.6.65`** - sn42 released v0.6.65
-  - published 2026-12-23T00:55:47Z (was v0.6.64)
-- **`sn42:scoring_commit:2026-12-23T00:03:48Z`** - sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo…
+- **`sn51:release:executor-v1.227`** - sn51 released executor-v1.227
+  - published 2026-12-23T02:24:33Z (was watchtower-v1.2.6)
+- **`sn51:scoring_commit:2026-12-23T04:11:28Z`** - sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-22T23:33:47Z`** - sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22
+- **`sn67:scoring_commit:2026-12-23T07:08:43Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-22T21:22:13Z`** - sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch …
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-23T00:45:37Z`** - sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn142:scoring_commit:2026-12-22T22:36:51Z`** - sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,…
+- **`sn71:scoring_commit:2026-12-23T05:31:41Z`** - sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn139:new_subnet:b9733054` | 139 | NEW_SUBNET | 2026-12-16T06:03:29Z | NEW SUBNET sn139 "Tisney" first seen |
 | `sn43:burn_drop:0.000` | 43 | BURN_DROP | 2026-12-16T17:04:58Z | sn43 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn46:burn_drop:0.428` | 46 | BURN_DROP | 2026-12-16T17:04:58Z | sn46 burn fell 0.998 -> 0.428 - miners can earn again |
 | `sn86:burn_drop:0.000` | 86 | BURN_DROP | 2026-12-16T17:04:58Z | sn86 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -59,28 +55,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn46:burn_drop:0.593` | 46 | BURN_DROP | 2026-12-22T14:56:30Z | sn46 burn fell 0.999 -> 0.593 - miners can earn again |
 | `sn71:burn_drop:0.967` | 71 | BURN_DROP | 2026-12-22T14:56:30Z | sn71 burn fell 0.998 -> 0.967 - miners can earn again |
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
-| `sn2:scoring_commit:2026-12-15T21:59:05Z` | 2 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn2 commit touches scoring: Reconcile validator worker and signer with model-neutral eligibility … |
-| `sn3:scoring_commit:2026-12-15T15:13:07Z` | 3 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn3 commit touches scoring: Verify proxied channel receipts and add --proxy-for to miner submissio |
-| `sn7:scoring_commit:2026-12-15T23:51:00Z` | 7 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn7 commit touches scoring: validator auto-update |
-| `sn12:release:validator-staging-2026-12-15-49640724019` | 12 | RELEASE | 2026-12-16T06:03:29Z | sn12 released validator-staging-2026-12-15-49640724019-639-1: fix: more robust miner EVM collateral caching (#898) |
-| `sn12:scoring_commit:2026-12-15T20:32:06Z` | 12 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn12 commit touches scoring: fix: more robust miner EVM collateral caching (#898) |
-| `sn25:scoring_commit:2026-12-15T23:22:35Z` | 25 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn25 commit touches scoring: Merge feat/treasury-window-accessor-1215: the validator upload admiss… |
-| `sn28:release:v0.6.13-dev` | 28 | RELEASE | 2026-12-16T06:03:29Z | sn28 released v0.6.13-dev |
-| `sn41:scoring_commit:2026-12-15T15:19:28Z` | 41 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn41 commit touches scoring: Enabling research requirement in forecasting scoring |
-| `sn51:release:executor-v1.218` | 51 | RELEASE | 2026-12-16T06:03:29Z | sn51 released executor-v1.218 |
-| `sn51:scoring_commit:2026-12-15T23:24:30Z` | 51 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn51 commit touches scoring: DAH-8336 - [P4] Retry a stalled validator host read once on a fresh c… |
-| `sn67:scoring_commit:2026-12-16T03:24:24Z` | 67 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261216.post0 |
-| `sn70:scoring_commit:2026-12-15T05:03:48Z` | 70 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn70 commit touches scoring: docs: receipts rollback line of its own; validators check relays from… |
-| `sn71:scoring_commit:2026-12-16T03:55:13Z` | 71 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn71 commit touches scoring: Verify capacity is unavailable on the frozen pre-980 PostgREST stack |
-| `sn76:release:Ormas External Nitro Host Kit 0.0.19.1 (` | 76 | RELEASE | 2026-12-16T06:03:29Z | sn76 released Ormas External Nitro Host Kit 0.0.19.1 (db7004ea0f72) |
-| `sn76:scoring_commit:2026-12-15T20:17:41Z` | 76 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn76 commit touches scoring: fix(verifier): hand off oversized python -c verifier scripts via stdi… |
-| `sn82:scoring_commit:2026-12-15T22:30:02Z` | 82 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn82 commit touches scoring: Ship verified runtime 506 registry and update public qualification bi… |
-| `sn90:scoring_commit:2026-12-15T15:43:30Z` | 90 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn90 commit touches scoring: chore(subnet): Dependabot skips Python 3.15 and later for the validat… |
-| `sn97:scoring_commit:2026-12-15T15:55:15Z` | 97 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn97 commit touches scoring: perf(validation): check llama.cpp block types by their scales, not ev… |
-| `sn116:scoring_commit:2026-12-16T00:12:13Z` | 116 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn116 commit touches scoring: List the 12 live challenges in the miner playbook |
-| `sn120:scoring_commit:2026-12-15T19:56:59Z` | 120 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn120 commit touches scoring: Open checkpoint performance against the king from each Live evaluatio… |
-| `sn132:scoring_commit:2026-12-15T23:53:30Z` | 132 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn132 commit touches scoring: Restore uniform rolling latency evidence and guard against miner-spec… |
-| `sn137:scoring_commit:2026-12-15T22:10:15Z` | 137 | SCORING_COMMIT | 2026-12-16T06:03:29Z | sn137 commit touches scoring: feat(dashboard): flag models with an open evaluation session |
 | `sn28:scoring_commit:2026-12-16T13:57:21Z` | 28 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn28 commit touches scoring: feat(attestd): add Phala Confidential AI verifier library (#494) |
 | `sn42:release:v0.6.54` | 42 | RELEASE | 2026-12-16T17:04:58Z | sn42 released v0.6.54 |
 | `sn42:scoring_commit:2026-12-16T09:54:51Z` | 42 | SCORING_COMMIT | 2026-12-16T17:04:58Z | sn42 commit touches scoring: operator gate override: a verification that failed on the platform's … |
@@ -244,9 +218,13 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:release:External Nitro host kit 0.0.19.4 (b604c8` | 76 | RELEASE | 2026-12-22T20:49:27Z | sn76 released External Nitro host kit 0.0.19.4 (b604c8740b00) |
 | `sn76:scoring_commit:2026-12-22T18:02:07Z` | 76 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn76 commit touches scoring: Add Nitro idle autoscaler.py alongside 0.0.19.4 protected miner manife |
 | `sn137:scoring_commit:2026-12-22T15:34:25Z` | 137 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn137 commit touches scoring: feat(scoring): score acceptance divided by a step cost table, open th… |
-| `sn28:readme_task_diff:43fdb9ea95a854d4` | 28 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn28 README task/scoring sections changed |
-| `sn116:readme_task_diff:fb097ddfbbf5035c` | 116 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn116 README task/scoring sections changed |
-| `sn137:readme_task_diff:112e14e306bbb517` | 137 | README_TASK_DIFF | 2026-12-16T06:03:29Z | sn137 README task/scoring sections changed |
+| `sn34:scoring_commit:2026-12-22T21:25:21Z` | 34 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards |
+| `sn42:release:v0.6.65` | 42 | RELEASE | 2026-12-23T01:17:17Z | sn42 released v0.6.65 |
+| `sn42:scoring_commit:2026-12-23T00:03:48Z` | 42 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo… |
+| `sn71:scoring_commit:2026-12-22T23:33:47Z` | 71 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22 |
+| `sn120:scoring_commit:2026-12-22T21:22:13Z` | 120 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch … |
+| `sn132:scoring_commit:2026-12-23T00:45:37Z` | 132 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese… |
+| `sn142:scoring_commit:2026-12-22T22:36:51Z` | 142 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,… |
 | `sn42:readme_task_diff:de61778d247149fa` | 42 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn42 README task/scoring sections changed |
 | `sn137:readme_task_diff:6fb1414a5647fd93` | 137 | README_TASK_DIFF | 2026-12-16T17:04:58Z | sn137 README task/scoring sections changed |
 | `sn54:readme_task_diff:f10d70a0c3d0a97b` | 54 | README_TASK_DIFF | 2026-12-17T03:26:54Z | sn54 README task/scoring sections changed |

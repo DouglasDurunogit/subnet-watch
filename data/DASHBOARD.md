@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-24T15:08:26Z · block 9793371 · run_status **ok**_
+_snapshot 2026-12-24T20:46:07Z · block 9795059 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 48 of 143
+# 49 of 143
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,8 +17,8 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 143 | everything on chain |
 | Pays miners at all | 115 | `miner_burn` < 0.99 |
 | Ranked | 115 | passed every gate |
-| **Positive margin** | **48** | income beats machine cost |
-| New events this window | 6 | see ALARMS.md |
+| **Positive margin** | **49** | income beats machine cost |
+| New events this window | 5 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,11 +29,11 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 88 | `████████████████████████████` |
-| 0–0.2 | 6 | `██` |
+| 0 (none) | 87 | `████████████████████████████` |
+| 0–0.2 | 8 | `███` |
 | 0.2–0.4 | 3 | `█` |
 | 0.4–0.6 | 5 | `██` |
-| 0.6–0.8 | 4 | `█` |
+| 0.6–0.8 | 3 | `█` |
 | 0.8–0.99 | 9 | `███` |
 | ≥0.99 dead | 28 | `█████████` |
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn35 TTedu | 85.2 | 584 | 2,632 | cpu-small | 11 | 27% |
-| 2 | sn42 CADmind | 78.7 | 113 | 171 | cpu-small | 8 | 18% |
-| 3 | sn116 Carbon | 68.2 | 428 | 1,371 | rtx4090* | 9 | 23% |
-| 4 | sn120 Affine | 68.2 | 428 | 2,706 | rtx4090* | 10 | 31% |
-| 5 | sn3 Teutonic | 65.7 | 204 | 1,670 | rtx4090* | 13 | 45% |
-| 6 | sn91 cascade | 65.1 | 173 | 475 | rtx4090* | 5 | 40% |
-| 7 | sn107 Minos | 63.2 | 90.38 | 7,732 | cpu-small | 20 | 80% |
-| 8 | sn67 Harnyx | 62.6 | 1.16 | 106 | cpu-small | 148 | 10% |
-| 9 | sn53 engy | 61.7 | 2,148 | 8,191 | rtx4090 | 6 | 50% |
-| 10 | sn56 Gradients | 61.5 | 396 | 2,791 | a100-80 | 10 | 38% |
-| 11 | sn2 DaniLabs | 60.6 | 44.16 | 74.34 | rtx4090* | 6 | 81% |
-| 12 | sn39 Kokoah | 56.6 | 480 | 999 | rtx4090* | 10 | 22% |
-| 13 | sn82 Noah | 56.2 | 53.99 | 191 | rtx4090* | 79 | 4% |
-| 14 | sn1 Apex | 55.8 | 371 | 458 | rtx4090* | 4 | 57% |
-| 15 | sn23 Trishool | 54.8 | 1,510 | 1,510 = | cpu-small | 1 | 100% |
-| 16 | sn102 ConnitoAI | 54.5 | 251 | 265 | rtx4090* | 4 | 26% |
-| 17 | sn11 TrajectoryRL | 53.3 | 177 | 490 | rtx4090* | 26 | 10% |
-| 18 | sn97 Ingot | 53.2 | 173 | 1,595 | rtx4090* | 9 | 34% |
-| 19 | sn114 bitts.io | 52.7 | 76.56 | 4,669 | cpu-small | 10 | 54% |
-| 20 | sn28 SayGM | 52.4 | 6.09 | 714 | rtx4090* | 90 | 8% |
+| 1 | sn35 TTedu | 85 | 565 | 2,548 | cpu-small | 11 | 27% |
+| 2 | sn42 CADmind | 78.7 | 112 | 164 | cpu-small | 8 | 18% |
+| 3 | sn120 Affine | 69.2 | 589 | 1,810 | rtx4090* | 10 | 22% |
+| 4 | sn116 Carbon | 68.1 | 416 | 1,351 | rtx4090* | 9 | 23% |
+| 5 | sn3 Teutonic | 65.5 | 191 | 1,568 | rtx4090* | 14 | 43% |
+| 6 | sn91 cascade | 65 | 168 | 463 | rtx4090* | 5 | 40% |
+| 7 | sn107 Minos | 63.1 | 87.01 | 7,447 | cpu-small | 20 | 80% |
+| 8 | sn67 Harnyx | 62.9 | 1.11 | 104 | cpu-small | 146 | 10% |
+| 9 | sn53 engy | 61.5 | 2,062 | 7,862 | rtx4090 | 6 | 50% |
+| 10 | sn56 Gradients | 61.4 | 382 | 1,618 | a100-80 | 10 | 38% |
+| 11 | sn2 DaniLabs | 60.3 | 40.34 | 135 | rtx4090* | 5 | 81% |
+| 12 | sn39 Kokoah | 56.5 | 464 | 966 | rtx4090* | 10 | 22% |
+| 13 | sn1 Apex | 55.6 | 350 | 470 | rtx4090* | 4 | 56% |
+| 14 | sn23 Trishool | 54.7 | 1,472 | 1,472 = | cpu-small | 1 | 100% |
+| 15 | sn102 ConnitoAI | 54.5 | 252 | 252 = | rtx4090* | 4 | 25% |
+| 16 | sn141 TensorArx | 54.4 | 6,029 | 8,320 | rtx4090* | 2 | 69% |
+| 17 | sn11 TrajectoryRL | 53.3 | 178 | 466 | rtx4090* | 26 | 10% |
+| 18 | sn97 Ingot | 53 | 161 | 1,513 | rtx4090* | 10 | 34% |
+| 19 | sn82 Noah | 52.7 | 52.74 | 185 | rtx4090* | 78 | 4% |
+| 20 | sn114 bitts.io | 52.5 | 72.24 | 4,408 | cpu-small | 10 | 54% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 27 |
-| concentrated (30–60%) | 24 |
+| wide (<30%) | 30 |
+| concentrated (30–60%) | 22 |
 | dominated (60–90%) | 21 |
-| captured (>90%) | 39 |
+| captured (>90%) | 38 |
 
 ## Hardware evidence quality
 
@@ -106,6 +106,11 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-24T20:46 | sn2 | SCORING_COMMIT | sn2 commit touches scoring: Score verified video at 500 work units per |
+| 2026-12-24T20:46 | sn28 | RELEASE | sn28 released v0.6.22-dev |
+| 2026-12-24T20:46 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: Merge pull request #811 from reliquadotai |
+| 2026-12-24T20:46 | sn89 | README_TASK_DIFF | sn89 README task/scoring sections changed |
+| 2026-12-24T20:46 | sn91 | SCORING_COMMIT | sn91 commit touches scoring: laned: guard-score held candidates on the |
 | 2026-12-24T15:08 | sn25 | RELEASE | sn25 released v2026.12.24-1133129840 |
 | 2026-12-24T15:08 | sn37 | README_TASK_DIFF | sn37 README task/scoring sections changed |
 | 2026-12-24T15:08 | sn51 | RELEASE | sn51 released executor-v1.229 |
@@ -116,11 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-24T07:41 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: Revert "DAH-8642 - Name a pod the validat |
 | 2026-12-24T07:41 | sn70 | SCORING_COMMIT | sn70 commit touches scoring: Merge pull request #273 from fugal-ai/doc |
 | 2026-12-24T07:41 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2201 from leadpoet/co |
-| 2026-12-24T07:41 | sn91 | SCORING_COMMIT | sn91 commit touches scoring: feat(miner): say why each lane B architec |
-| 2026-12-24T07:41 | sn143 | NEW_SUBNET | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
-| 2026-12-24T01:23 | sn30 | RELEASE | sn30 released v0.1.5 — Treasury emission routing, protocol 2046 |
-| 2026-12-24T01:23 | sn30 | SCORING_COMMIT | sn30 commit touches scoring: docs(mainnet): stop the old validator wit |
-| 2026-12-24T01:23 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Merge pull request #2196 from leadpoet/co |
 
 ---
 

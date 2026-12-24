@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-24T15:08:26Z, block 9793371
+# ALARMS - generated 2026-12-24T20:46:07Z, block 9795059
 
-window: first_seen in [2026-12-24T13:53:53Z, 2026-12-24T15:08:53Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-24T19:31:34Z, 2026-12-24T20:46:34Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,26 +9,23 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.24-1133129840` | 25 | RELEASE | P1 | 2026-12-24T15:08:53Z | sn25 released v2026.12.24-1133129840 |
-| `sn51:release:executor-v1.229` | 51 | RELEASE | P1 | 2026-12-24T15:08:53Z | sn51 released executor-v1.229 |
-| `sn51:scoring_commit:2026-12-24T13:32:22Z` | 51 | SCORING_COMMIT | P1 | 2026-12-24T15:08:53Z | sn51 commit touches scoring: DAH-8578 - Validator: a hung Docker cannot hold the port check, and G… |
-| `sn120:scoring_commit:2026-12-24T13:04:35Z` | 120 | SCORING_COMMIT | P1 | 2026-12-24T15:08:53Z | sn120 commit touches scoring: Add official SN120 FLOP checker matching the validator's admission che |
-| `sn142:scoring_commit:2026-12-24T15:00:02Z` | 142 | SCORING_COMMIT | P1 | 2026-12-24T15:08:53Z | sn142 commit touches scoring: fix(scoring,datahive): harden anchor pool, auditor eligibility, decay… |
-| `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | P2 | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
+| `sn2:scoring_commit:2026-12-24T16:20:52Z` | 2 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn2 commit touches scoring: Score verified video at 500 work units per second across models |
+| `sn28:release:v0.6.22-dev` | 28 | RELEASE | P1 | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
+| `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
+| `sn91:scoring_commit:2026-12-24T18:32:27Z` | 91 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115) |
+| `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | P2 | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.24-1133129840`** - sn25 released v2026.12.24-1133129840
-  - published 2026-12-24T12:02:43Z (was v2026.12.22-1131888770)
-- **`sn51:release:executor-v1.229`** - sn51 released executor-v1.229
-  - published 2026-12-24T14:01:57Z (was executor-v1.228)
-- **`sn51:scoring_commit:2026-12-24T13:32:22Z`** - sn51 commit touches scoring: DAH-8578 - Validator: a hung Docker cannot hold the port check, and G…
+- **`sn2:scoring_commit:2026-12-24T16:20:52Z`** - sn2 commit touches scoring: Score verified video at 500 work units per second across models
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-24T13:04:35Z`** - sn120 commit touches scoring: Add official SN120 FLOP checker matching the validator's admission che
+- **`sn28:release:v0.6.22-dev`** - sn28 released v0.6.22-dev
+  - published 2026-12-24T20:29:06Z (was v0.6.21)
+- **`sn81:scoring_commit:2026-12-24T16:45:32Z`** - sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn142:scoring_commit:2026-12-24T15:00:02Z`** - sn142 commit touches scoring: fix(scoring,datahive): harden anchor pool, auditor eligibility, decay…
+- **`sn91:scoring_commit:2026-12-24T18:32:27Z`** - sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:25f17938460ebc0a`** - sn37 README task/scoring sections changed
+- **`sn89:readme_task_diff:3c31d875807418c6`** - sn89 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -51,18 +48,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
-| `sn25:release:v2026.12.17-1127213230` | 25 | RELEASE | 2026-12-17T16:50:12Z | sn25 released v2026.12.17-1127213230 |
-| `sn28:release:v0.6.15-dev` | 28 | RELEASE | 2026-12-17T16:50:12Z | sn28 released v0.6.15-dev |
-| `sn28:scoring_commit:2026-12-17T12:31:13Z` | 28 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn28 commit touches scoring: Add AMD SEV-SNP verification of KubeTEE Attestation V2 endpoints (#506 |
-| `sn42:release:v0.6.61` | 42 | RELEASE | 2026-12-17T16:50:12Z | sn42 released v0.6.61 |
-| `sn51:release:executor-v1.219` | 51 | RELEASE | 2026-12-17T16:50:12Z | sn51 released executor-v1.219 |
-| `sn51:scoring_commit:2026-12-17T13:27:00Z` | 51 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn51 commit touches scoring: DAH-8287 - [P4] Validator: fail a create at once when the host Docker… |
-| `sn67:scoring_commit:2026-12-17T08:40:06Z` | 67 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post3 |
-| `sn71:scoring_commit:2026-12-17T16:09:42Z` | 71 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn71 commit touches scoring: Register 90 isolated sales workflow evaluation blocks for native SN71… |
-| `sn75:release:testnet/v5/step7-92035` | 75 | RELEASE | 2026-12-17T16:50:12Z | sn75 released testnet/v5/step7-92035 |
-| `sn76:release:External Nitro Host Kit 0.0.19.2 (78e4ea` | 76 | RELEASE | 2026-12-17T16:50:12Z | sn76 released External Nitro Host Kit 0.0.19.2 (78e4ea5d2308, E2BIG stdin-handoff) |
-| `sn81:scoring_commit:2026-12-17T13:03:48Z` | 81 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn81 commit touches scoring: feat(models): one model registry for every task (#771) |
-| `sn132:scoring_commit:2026-12-17T16:41:22Z` | 132 | SCORING_COMMIT | 2026-12-17T16:50:12Z | sn132 commit touches scoring: Pause existing challenges while readmitted miners await the first gat… |
 | `sn2:scoring_commit:2026-12-17T19:36:20Z` | 2 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs |
 | `sn37:scoring_commit:2026-12-17T17:28:37Z` | 37 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56) |
 | `sn71:scoring_commit:2026-12-17T19:24:51Z` | 71 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati… |
@@ -209,7 +194,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:scoring_commit:2026-12-24T04:15:32Z` | 70 | SCORING_COMMIT | 2026-12-24T07:41:51Z | sn70 commit touches scoring: Merge pull request #273 from fugal-ai/docs/miner-promo-bonus |
 | `sn71:scoring_commit:2026-12-24T02:00:24Z` | 71 | SCORING_COMMIT | 2026-12-24T07:41:51Z | sn71 commit touches scoring: Merge pull request #2201 from leadpoet/codex/verified-supply24 |
 | `sn91:scoring_commit:2026-12-24T06:05:16Z` | 91 | SCORING_COMMIT | 2026-12-24T07:41:51Z | sn91 commit touches scoring: feat(miner): say why each lane B architecture entry passed or failed … |
-| `sn28:readme_task_diff:f397cdd49f0c8263` | 28 | README_TASK_DIFF | 2026-12-17T16:50:12Z | sn28 README task/scoring sections changed |
+| `sn25:release:v2026.12.24-1133129840` | 25 | RELEASE | 2026-12-24T15:08:53Z | sn25 released v2026.12.24-1133129840 |
+| `sn51:release:executor-v1.229` | 51 | RELEASE | 2026-12-24T15:08:53Z | sn51 released executor-v1.229 |
+| `sn51:scoring_commit:2026-12-24T13:32:22Z` | 51 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn51 commit touches scoring: DAH-8578 - Validator: a hung Docker cannot hold the port check, and G… |
+| `sn120:scoring_commit:2026-12-24T13:04:35Z` | 120 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn120 commit touches scoring: Add official SN120 FLOP checker matching the validator's admission che |
+| `sn142:scoring_commit:2026-12-24T15:00:02Z` | 142 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn142 commit touches scoring: fix(scoring,datahive): harden anchor pool, auditor eligibility, decay… |
 | `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
 | `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
 | `sn37:readme_task_diff:215d6ac7af33afe1` | 37 | README_TASK_DIFF | 2026-12-18T00:53:06Z | sn37 README task/scoring sections changed |
@@ -230,6 +219,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
 | `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
+| `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

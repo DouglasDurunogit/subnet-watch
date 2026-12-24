@@ -1,25 +1,25 @@
 # sn2 - DaniLabs (β)
 
-snapshot_utc: 2026-12-24T15:08:26Z  |  block: 9793371  |  row_status: ok
+snapshot_utc: 2026-12-24T20:46:07Z  |  block: 9795059  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **0.8076194918248802**
-- registration cost: 0.0005 TAO (0.08563 USD), open=True
-- tempo: 360.0  |  max_uids: 256  |  active: 9  |  free: 0
-- subnet age: 980.5 days  |  registered at block 2734060
+- miner_burn: **0.8074448353145272**
+- registration cost: 0.0005 TAO (0.08339 USD), open=True
+- tempo: 360.0  |  max_uids: 256  |  active: 8  |  free: 0
+- subnet age: 980.7 days  |  registered at block 2734060
 - weights_version: 11003  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 82.55808272041317** (uid 193) <- the only figure quotable as achievable
-- median_miner_usd_day: 52.56371485516846
-- top_miner_usd_day: 1198.1221947198542 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 142.7285196306141** (uid 193) <- the only figure quotable as achievable
+- median_miner_usd_day: 48.56030522782857
+- top_miner_usd_day: 1165.8659487888153 (uid 14, owner=True, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 6  |  gini: 0.6577624839134657  |  top1_share: 0.8076635485495414  |  top10_share: 1.0
-- owner_incentive_share: 0.8076635485495415 (independent check on miner_burn; disagreement 0.0)
+- earners: 5  |  gini: 0.6502227919184522  |  top1_share: 0.8074681071842763  |  top10_share: 1.0
+- owner_incentive_share: 0.8074681071842764 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
 
@@ -28,22 +28,22 @@ snapshot_utc: 2026-12-24T15:08:26Z  |  block: 9793371  |  row_status: ok
 - status: **ok** 
 - README: 1353 bytes, sha 4fc87d878313bf76
 - latest release: (none) 
-- last commit: 2026-12-17T19:36:31Z
-- scoring-related commit: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs 2026-12-17T19:36:20Z
+- last commit: 2026-12-24T17:52:55Z
+- scoring-related commit: Score verified video at 500 work units per second across models 2026-12-24T16:20:52Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 44.1634 USD/day  |  payback on registration: 0.0 days
+- net margin: 40.3411 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 60.6 (rank 11), confidence 0.85 - hardware requirement unknown
-- components: income 15.05 / freshness 35.0 / resource 11.25 / registration 10.0
-- freshness basis: SCORING_COMMIT 6.7d ago
+- score: 60.3 (rank 11), confidence 0.85 - hardware requirement unknown
+- components: income 14.7 / freshness 35.0 / resource 11.25 / registration 10.0
+- freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description
 

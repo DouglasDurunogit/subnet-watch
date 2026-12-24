@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-24T01:22:46Z, block 9789243
+# ALARMS - generated 2026-12-24T07:41:22Z, block 9791136
 
-window: first_seen in [2026-12-24T00:08:17Z, 2026-12-24T01:23:17Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-24T06:26:51Z, 2026-12-24T07:41:51Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,34 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn30:release:v0.1.5 — Treasury emission routing, prot` | 30 | RELEASE | P1 | 2026-12-24T01:23:17Z | sn30 released v0.1.5 — Treasury emission routing, protocol 2046 |
-| `sn30:scoring_commit:2026-11-16T16:19:54Z` | 30 | SCORING_COMMIT | P1 | 2026-12-24T01:23:17Z | sn30 commit touches scoring: docs(mainnet): stop the old validator with no open vote at a key cuto… |
-| `sn71:scoring_commit:2026-12-23T21:15:57Z` | 71 | SCORING_COMMIT | P1 | 2026-12-24T01:23:17Z | sn71 commit touches scoring: Merge pull request #2196 from leadpoet/codex/close-after-verified-bill |
-| `sn120:scoring_commit:2026-12-23T22:24:33Z` | 120 | SCORING_COMMIT | P1 | 2026-12-24T01:23:17Z | sn120 commit touches scoring: Show cumulative miner earnings in TAO and USD using current Affine qu… |
-| `sn132:scoring_commit:2026-12-23T21:49:16Z` | 132 | SCORING_COMMIT | P1 | 2026-12-24T01:23:17Z | sn132 commit touches scoring: Let verified operators opt individual hotkeys into Open-only paid ros… |
-| `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | P2 | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
+| `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | P0 | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
+| `sn51:release:executor-v1.228` | 51 | RELEASE | P1 | 2026-12-24T07:41:51Z | sn51 released executor-v1.228 |
+| `sn51:scoring_commit:2026-12-24T07:33:18Z` | 51 | SCORING_COMMIT | P1 | 2026-12-24T07:41:51Z | sn51 commit touches scoring: Revert "DAH-8642 - Name a pod the validator holds stopped" (#2882) (#… |
+| `sn70:scoring_commit:2026-12-24T04:15:32Z` | 70 | SCORING_COMMIT | P1 | 2026-12-24T07:41:51Z | sn70 commit touches scoring: Merge pull request #273 from fugal-ai/docs/miner-promo-bonus |
+| `sn71:scoring_commit:2026-12-24T02:00:24Z` | 71 | SCORING_COMMIT | P1 | 2026-12-24T07:41:51Z | sn71 commit touches scoring: Merge pull request #2201 from leadpoet/codex/verified-supply24 |
+| `sn91:scoring_commit:2026-12-24T06:05:16Z` | 91 | SCORING_COMMIT | P1 | 2026-12-24T07:41:51Z | sn91 commit touches scoring: feat(miner): say why each lane B architecture entry passed or failed … |
 
 ### detail
 
-- **`sn30:release:v0.1.5 — Treasury emission routing, prot`** - sn30 released v0.1.5 — Treasury emission routing, protocol 2046
-  - published 2026-12-24T01:01:17Z (was v0.1.4 — Archive resilience and horizon-maturity blend, protocol 2045)
-- **`sn30:scoring_commit:2026-11-16T16:19:54Z`** - sn30 commit touches scoring: docs(mainnet): stop the old validator with no open vote at a key cuto…
+- **`sn143:new_subnet:b9791136`** - NEW SUBNET sn143 "glagolitic_initial_izhe" first seen
+  - burn=0.0 reg=0.683020046 TAO repo=NONE
+- **`sn51:release:executor-v1.228`** - sn51 released executor-v1.228
+  - published 2026-12-24T07:00:31Z (was miner-v1.013)
+- **`sn51:scoring_commit:2026-12-24T07:33:18Z`** - sn51 commit touches scoring: Revert "DAH-8642 - Name a pod the validator holds stopped" (#2882) (#…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-23T21:15:57Z`** - sn71 commit touches scoring: Merge pull request #2196 from leadpoet/codex/close-after-verified-bill
+- **`sn70:scoring_commit:2026-12-24T04:15:32Z`** - sn70 commit touches scoring: Merge pull request #273 from fugal-ai/docs/miner-promo-bonus
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-23T22:24:33Z`** - sn120 commit touches scoring: Show cumulative miner earnings in TAO and USD using current Affine qu…
+- **`sn71:scoring_commit:2026-12-24T02:00:24Z`** - sn71 commit touches scoring: Merge pull request #2201 from leadpoet/codex/verified-supply24
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-23T21:49:16Z`** - sn132 commit touches scoring: Let verified operators opt individual hotkeys into Open-only paid ros…
+- **`sn91:scoring_commit:2026-12-24T06:05:16Z`** - sn91 commit touches scoring: feat(miner): say why each lane B architecture entry passed or failed …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:readme_task_diff:9dadde2ef5dbb209`** - sn120 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn71:burn_drop:0.611` | 71 | BURN_DROP | 2026-12-17T03:26:54Z | sn71 burn fell 1.000 -> 0.611 - miners can earn again |
-| `sn76:burn_drop:0.971` | 76 | BURN_DROP | 2026-12-17T03:26:54Z | sn76 burn fell 0.996 -> 0.971 - miners can earn again |
 | `sn33:burn_drop:0.000` | 33 | BURN_DROP | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn76:burn_drop:0.640` | 76 | BURN_DROP | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
 | `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
@@ -52,11 +50,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.967` | 71 | BURN_DROP | 2026-12-22T14:56:30Z | sn71 burn fell 0.998 -> 0.967 - miners can earn again |
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
-| `sn54:scoring_commit:2026-12-17T01:50:06Z` | 54 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn54 commit touches scoring: BioWallet Miner Setup |
-| `sn67:scoring_commit:2026-12-17T00:41:09Z` | 67 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261217.post0 |
-| `sn71:scoring_commit:2026-12-17T03:00:18Z` | 71 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn71 commit touches scoring: Bind eight evaluation-only workflow rosters to the reviewed SN71 windo |
-| `sn111:scoring_commit:2026-12-17T02:57:10Z` | 111 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn111 commit touches scoring: Fix Qwen validator schema transport |
-| `sn132:scoring_commit:2026-12-17T00:09:59Z` | 132 | SCORING_COMMIT | 2026-12-17T03:26:54Z | sn132 commit touches scoring: Verify signed DeepSeek assignments independently of benchmark readines |
 | `sn2:scoring_commit:2026-12-17T06:19:53Z` | 2 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn2 commit touches scoring: Credit all verified video duration across model switches |
 | `sn25:release:v2026.12.16-1126789500` | 25 | RELEASE | 2026-12-17T10:25:29Z | sn25 released v2026.12.16-1126789500 |
 | `sn25:scoring_commit:2026-12-17T06:45:03Z` | 25 | SCORING_COMMIT | 2026-12-17T10:25:29Z | sn25 commit touches scoring: protocol, demand: a small-order ed25519 key never verifies where the … |
@@ -219,7 +212,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:scoring_commit:2026-12-23T19:55:51Z` | 116 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn116 commit touches scoring: Dashboard: no equal-share percentages (the feed has no per-challenge … |
 | `sn120:scoring_commit:2026-12-23T17:23:46Z` | 120 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn120 commit touches scoring: Make small miner score differences visible with recent views, symmetr… |
 | `sn135:scoring_commit:2026-12-23T16:26:02Z` | 135 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn135 commit touches scoring: Audit guide, ledger verify script and B300 node guide |
-| `sn54:readme_task_diff:f10d70a0c3d0a97b` | 54 | README_TASK_DIFF | 2026-12-17T03:26:54Z | sn54 README task/scoring sections changed |
+| `sn30:release:v0.1.5 — Treasury emission routing, prot` | 30 | RELEASE | 2026-12-24T01:23:17Z | sn30 released v0.1.5 — Treasury emission routing, protocol 2046 |
+| `sn30:scoring_commit:2026-11-16T16:19:54Z` | 30 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn30 commit touches scoring: docs(mainnet): stop the old validator with no open vote at a key cuto… |
+| `sn71:scoring_commit:2026-12-23T21:15:57Z` | 71 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn71 commit touches scoring: Merge pull request #2196 from leadpoet/codex/close-after-verified-bill |
+| `sn120:scoring_commit:2026-12-23T22:24:33Z` | 120 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn120 commit touches scoring: Show cumulative miner earnings in TAO and USD using current Affine qu… |
+| `sn132:scoring_commit:2026-12-23T21:49:16Z` | 132 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn132 commit touches scoring: Let verified operators opt individual hotkeys into Open-only paid ros… |
 | `sn39:readme_task_diff:45750083ed811b5c` | 39 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn39 README task/scoring sections changed |
 | `sn42:readme_task_diff:92ea976b129853b1` | 42 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn42 README task/scoring sections changed |
 | `sn67:readme_task_diff:168ae8d94fe8ae33` | 67 | README_TASK_DIFF | 2026-12-17T10:25:29Z | sn67 README task/scoring sections changed |
@@ -245,6 +242,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
 | `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
+| `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

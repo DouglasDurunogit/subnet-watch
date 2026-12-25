@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-25T15:14:52Z, block 9800603
+# ALARMS - generated 2026-12-25T20:44:44Z, block 9802252
 
-window: first_seen in [2026-12-25T14:00:16Z, 2026-12-25T15:15:16Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-25T19:30:08Z, 2026-12-25T20:45:08Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,35 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn71:burn_drop:0.936` | 71 | BURN_DROP | P0 | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
-| `sn51:release:executor-v1.231` | 51 | RELEASE | P1 | 2026-12-25T15:15:16Z | sn51 released executor-v1.231 |
-| `sn51:scoring_commit:2026-12-25T13:24:00Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976) |
-| `sn71:scoring_commit:2026-12-25T14:17:43Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov… |
-| `sn78:scoring_commit:2026-12-25T08:16:13Z` | 78 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, … |
-| `sn81:scoring_commit:2026-12-25T14:12:57Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel… |
-| `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | P2 | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
+| `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | P0 | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
+| `sn51:release:executor-v1.232` | 51 | RELEASE | P1 | 2026-12-25T20:45:08Z | sn51 released executor-v1.232 |
+| `sn71:scoring_commit:2026-12-25T16:58:12Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot |
+| `sn81:scoring_commit:2026-12-25T19:42:06Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor |
+| `sn132:scoring_commit:2026-12-25T18:56:12Z` | 132 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala… |
+| `sn137:scoring_commit:2026-12-25T16:22:54Z` | 137 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not … |
+| `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | P2 | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 
 ### detail
 
-- **`sn71:burn_drop:0.936`** - sn71 burn fell 1.000 -> 0.936 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn51:release:executor-v1.231`** - sn51 released executor-v1.231
-  - published 2026-12-25T09:58:34Z (was executor-v1.230)
-- **`sn51:scoring_commit:2026-12-25T13:24:00Z`** - sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976)
+- **`sn144:new_subnet:b9802252`** - NEW SUBNET sn144 "glagolitic_i" first seen
+  - burn=0.0 reg=0.372419201 TAO repo=NONE
+- **`sn51:release:executor-v1.232`** - sn51 released executor-v1.232
+  - published 2026-12-25T16:33:13Z (was executor-v1.231)
+- **`sn71:scoring_commit:2026-12-25T16:58:12Z`** - sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-25T14:17:43Z`** - sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov…
+- **`sn81:scoring_commit:2026-12-25T19:42:06Z`** - sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn78:scoring_commit:2026-12-25T08:16:13Z`** - sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, …
+- **`sn132:scoring_commit:2026-12-25T18:56:12Z`** - sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-25T14:12:57Z`** - sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel…
+- **`sn137:scoring_commit:2026-12-25T16:22:54Z`** - sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn36:readme_task_diff:e130d6755a3a3a9e`** - sn36 README task/scoring sections changed
+- **`sn76:readme_task_diff:f9f2ed4d4a184b4f`** - sn76 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
 | `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
 | `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | `sn74:burn_drop:0.000` | 74 | BURN_DROP | 2026-12-20T19:16:20Z | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -50,15 +49,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
-| `sn3:scoring_commit:2026-12-18T14:49:11Z` | 3 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn3 commit touches scoring: Add 2K Math-Verify scores and use them for benchmark ranking |
-| `sn28:release:v0.6.17` | 28 | RELEASE | 2026-12-18T18:20:28Z | sn28 released v0.6.17 |
-| `sn28:scoring_commit:2026-12-18T14:14:06Z` | 28 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn28 commit touches scoring: Add four Chutes TEE models to the verified target list (#520) |
-| `sn42:release:v0.6.62` | 42 | RELEASE | 2026-12-18T18:20:28Z | sn42 released v0.6.62 |
-| `sn42:scoring_commit:2026-12-18T16:30:48Z` | 42 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn42 commit touches scoring: release 0.6.62: the reference miner can fail over between model provi… |
-| `sn51:release:lium-protocol-v2.24.0` | 51 | RELEASE | 2026-12-18T18:20:28Z | sn51 released lium-protocol-v2.24.0 |
-| `sn51:scoring_commit:2026-12-18T15:05:09Z` | 51 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn51 commit touches scoring: DAH-8279 - [P4] Validator reports a pulled image's layers and size so… |
-| `sn71:scoring_commit:2026-12-18T16:12:46Z` | 71 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn71 commit touches scoring: Merge pull request #2094 from leadpoet/claude/p8-grader-audit-rescore |
-| `sn137:scoring_commit:2026-12-18T17:02:14Z` | 137 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn137 commit touches scoring: feat(validator): rent from one GPU provider, chosen by GPU_PROVIDER |
+| `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn28:release:v0.6.18` | 28 | RELEASE | 2026-12-18T22:16:50Z | sn28 released v0.6.18 |
 | `sn137:scoring_commit:2026-12-18T18:28:09Z` | 137 | SCORING_COMMIT | 2026-12-18T22:16:50Z | sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt |
 | `sn25:release:v2026.12.18-1128403250` | 25 | RELEASE | 2026-12-19T01:29:40Z | sn25 released v2026.12.18-1128403250 |
@@ -201,10 +192,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-25T06:21:43Z` | 71 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina… |
 | `sn81:scoring_commit:2026-12-25T01:40:46Z` | 81 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward |
 | `sn132:scoring_commit:2026-12-25T05:14:51Z` | 132 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ… |
-| `sn37:readme_task_diff:4eb97f0acb13d967` | 37 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn37 README task/scoring sections changed |
-| `sn42:readme_task_diff:d9691c1779cf1821` | 42 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn42 README task/scoring sections changed |
-| `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |
-| `sn137:readme_task_diff:1b04f81bbaac63be` | 137 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn137 README task/scoring sections changed |
+| `sn51:release:executor-v1.231` | 51 | RELEASE | 2026-12-25T15:15:16Z | sn51 released executor-v1.231 |
+| `sn51:scoring_commit:2026-12-25T13:24:00Z` | 51 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976) |
+| `sn71:scoring_commit:2026-12-25T14:17:43Z` | 71 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov… |
+| `sn78:scoring_commit:2026-12-25T08:16:13Z` | 78 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, … |
+| `sn81:scoring_commit:2026-12-25T14:12:57Z` | 81 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel… |
 | `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
 | `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
@@ -221,6 +213,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 | `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
+| `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

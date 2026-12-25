@@ -1,5 +1,5 @@
 {
-  "block": 9800603,
+  "block": 9802252,
   "config": {
     "_coupling": "If you change the ChatGPT Task schedule, change watch_interval_minutes in the SAME commit - the alarm window is computed from it.",
     "_schedule_note": "GitHub's scheduler is best-effort and drops runs under load. Measured 2026-07-28: a '7 * * * *' cron fired twice in five hours, at :43 and :58. The workflow therefore attempts every 20 min, and the staleness alarm is 180 min so that STALE FEED means a real outage rather than a skipped slot. An alarm that fires on normal behaviour gets ignored, which is the one thing this alarm cannot afford.",
@@ -9,7 +9,7 @@
   },
   "duration_seconds": 23.9,
   "events_new": 7,
-  "events_still_open": 183,
+  "events_still_open": 176,
   "failed_netuids": [],
   "files": {
     "alarms": "data/ALARMS.md",
@@ -24,12 +24,12 @@
   "gated": {
     "BLOCKED:burn": 26
   },
-  "generated_utc": "2026-12-25T15:14:52Z",
-  "ranked": 117,
+  "generated_utc": "2026-12-25T20:44:44Z",
+  "ranked": 118,
   "run_status": "ok",
   "subnets_failed": 0,
-  "subnets_total": 143,
-  "tao_usd": 167.53,
-  "window_end": "2026-12-25T15:15:16Z",
-  "window_start": "2026-12-25T14:00:16Z"
+  "subnets_total": 144,
+  "tao_usd": 169.33,
+  "window_end": "2026-12-25T20:45:08Z",
+  "window_start": "2026-12-25T19:30:08Z"
 }

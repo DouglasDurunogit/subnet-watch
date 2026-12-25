@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-25T07:37:10Z, block 9798315
+# ALARMS - generated 2026-12-25T15:14:52Z, block 9800603
 
-window: first_seen in [2026-12-25T06:22:34Z, 2026-12-25T07:37:34Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-25T14:00:16Z, 2026-12-25T15:15:16Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,34 +9,35 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn28:release:v0.6.23` | 28 | RELEASE | P1 | 2026-12-25T07:37:34Z | sn28 released v0.6.23 |
-| `sn51:release:executor-v1.230` | 51 | RELEASE | P1 | 2026-12-25T07:37:34Z | sn51 released executor-v1.230 |
-| `sn51:scoring_commit:2026-12-25T06:17:22Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef… |
-| `sn71:scoring_commit:2026-12-25T06:21:43Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina… |
-| `sn81:scoring_commit:2026-12-25T01:40:46Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward |
-| `sn132:scoring_commit:2026-12-25T05:14:51Z` | 132 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ… |
+| `sn71:burn_drop:0.936` | 71 | BURN_DROP | P0 | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
+| `sn51:release:executor-v1.231` | 51 | RELEASE | P1 | 2026-12-25T15:15:16Z | sn51 released executor-v1.231 |
+| `sn51:scoring_commit:2026-12-25T13:24:00Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976) |
+| `sn71:scoring_commit:2026-12-25T14:17:43Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov… |
+| `sn78:scoring_commit:2026-12-25T08:16:13Z` | 78 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, … |
+| `sn81:scoring_commit:2026-12-25T14:12:57Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T15:15:16Z | sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel… |
+| `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | P2 | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
 
 ### detail
 
-- **`sn28:release:v0.6.23`** - sn28 released v0.6.23
-  - published 2026-12-25T03:05:26Z (was v0.6.23-dev)
-- **`sn51:release:executor-v1.230`** - sn51 released executor-v1.230
-  - published 2026-12-25T07:35:43Z (was executor-v1.229)
-- **`sn51:scoring_commit:2026-12-25T06:17:22Z`** - sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef…
+- **`sn71:burn_drop:0.936`** - sn71 burn fell 1.000 -> 0.936 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn51:release:executor-v1.231`** - sn51 released executor-v1.231
+  - published 2026-12-25T09:58:34Z (was executor-v1.230)
+- **`sn51:scoring_commit:2026-12-25T13:24:00Z`** - sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-25T06:21:43Z`** - sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina…
+- **`sn71:scoring_commit:2026-12-25T14:17:43Z`** - sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-25T01:40:46Z`** - sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward
+- **`sn78:scoring_commit:2026-12-25T08:16:13Z`** - sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-25T05:14:51Z`** - sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ…
+- **`sn81:scoring_commit:2026-12-25T14:12:57Z`** - sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn36:readme_task_diff:e130d6755a3a3a9e`** - sn36 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn72:burn_drop:0.640` | 72 | BURN_DROP | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
-| `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
 | `sn141:new_subnet:b9759011` | 141 | NEW_SUBNET | 2026-12-19T20:36:57Z | NEW SUBNET sn141 "TensorArx" first seen |
 | `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
@@ -49,11 +50,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
-| `sn28:scoring_commit:2026-12-18T10:31:50Z` | 28 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification … |
-| `sn51:scoring_commit:2026-12-18T13:12:30Z` | 51 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832) |
-| `sn67:scoring_commit:2026-12-18T09:32:58Z` | 67 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6 |
-| `sn71:scoring_commit:2026-12-18T12:26:15Z` | 71 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn71 commit touches scoring: Record the verified finalized-event reader from committed source |
-| `sn137:scoring_commit:2026-12-18T11:50:12Z` | 137 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn137 commit touches scoring: feat(evaluation): draw conversations, questions and agent traces, and… |
 | `sn3:scoring_commit:2026-12-18T14:49:11Z` | 3 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn3 commit touches scoring: Add 2K Math-Verify scores and use them for benchmark ranking |
 | `sn28:release:v0.6.17` | 28 | RELEASE | 2026-12-18T18:20:28Z | sn28 released v0.6.17 |
 | `sn28:scoring_commit:2026-12-18T14:14:06Z` | 28 | SCORING_COMMIT | 2026-12-18T18:20:28Z | sn28 commit touches scoring: Add four Chutes TEE models to the verified target list (#520) |
@@ -199,6 +195,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-25T00:14:21Z` | 71 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac… |
 | `sn116:scoring_commit:2026-12-24T22:33:13Z` | 116 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i… |
 | `sn127:release:Release bae4e3a` | 127 | RELEASE | 2026-12-25T00:55:08Z | sn127 released Release bae4e3a |
+| `sn28:release:v0.6.23` | 28 | RELEASE | 2026-12-25T07:37:34Z | sn28 released v0.6.23 |
+| `sn51:release:executor-v1.230` | 51 | RELEASE | 2026-12-25T07:37:34Z | sn51 released executor-v1.230 |
+| `sn51:scoring_commit:2026-12-25T06:17:22Z` | 51 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef… |
+| `sn71:scoring_commit:2026-12-25T06:21:43Z` | 71 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina… |
+| `sn81:scoring_commit:2026-12-25T01:40:46Z` | 81 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward |
+| `sn132:scoring_commit:2026-12-25T05:14:51Z` | 132 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ… |
 | `sn37:readme_task_diff:4eb97f0acb13d967` | 37 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:d9691c1779cf1821` | 42 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn42 README task/scoring sections changed |
 | `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |

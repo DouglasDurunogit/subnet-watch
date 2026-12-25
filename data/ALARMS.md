@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-24T20:46:07Z, block 9795059
+# ALARMS - generated 2026-12-25T00:54:42Z, block 9796302
 
-window: first_seen in [2026-12-24T19:31:34Z, 2026-12-24T20:46:34Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-24T23:40:08Z, 2026-12-25T00:55:08Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,31 +9,35 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn2:scoring_commit:2026-12-24T16:20:52Z` | 2 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn2 commit touches scoring: Score verified video at 500 work units per second across models |
-| `sn28:release:v0.6.22-dev` | 28 | RELEASE | P1 | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
-| `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
-| `sn91:scoring_commit:2026-12-24T18:32:27Z` | 91 | SCORING_COMMIT | P1 | 2026-12-24T20:46:34Z | sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115) |
-| `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | P2 | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
+| `sn76:burn_drop:0.665` | 76 | BURN_DROP | P0 | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
+| `sn28:release:v0.6.23-dev` | 28 | RELEASE | P1 | 2026-12-25T00:55:08Z | sn28 released v0.6.23-dev |
+| `sn51:scoring_commit:2026-12-24T23:52:27Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes … |
+| `sn71:scoring_commit:2026-12-25T00:14:21Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac… |
+| `sn116:scoring_commit:2026-12-24T22:33:13Z` | 116 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i… |
+| `sn127:release:Release bae4e3a` | 127 | RELEASE | P1 | 2026-12-25T00:55:08Z | sn127 released Release bae4e3a |
+| `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | P2 | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
 
 ### detail
 
-- **`sn2:scoring_commit:2026-12-24T16:20:52Z`** - sn2 commit touches scoring: Score verified video at 500 work units per second across models
+- **`sn76:burn_drop:0.665`** - sn76 burn fell 0.995 -> 0.665 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn28:release:v0.6.23-dev`** - sn28 released v0.6.23-dev
+  - published 2026-12-25T00:42:21Z (was v0.6.22-dev)
+- **`sn51:scoring_commit:2026-12-24T23:52:27Z`** - sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn28:release:v0.6.22-dev`** - sn28 released v0.6.22-dev
-  - published 2026-12-24T20:29:06Z (was v0.6.21)
-- **`sn81:scoring_commit:2026-12-24T16:45:32Z`** - sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer
+- **`sn71:scoring_commit:2026-12-25T00:14:21Z`** - sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-24T18:32:27Z`** - sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115)
+- **`sn116:scoring_commit:2026-12-24T22:33:13Z`** - sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn89:readme_task_diff:3c31d875807418c6`** - sn89 README task/scoring sections changed
+- **`sn127:release:Release bae4e3a`** - sn127 released Release bae4e3a
+  - published 2026-12-24T22:28:23Z (was Release bacb835)
+- **`sn116:readme_task_diff:2ebbe39bd1ffb40c`** - sn116 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn33:burn_drop:0.000` | 33 | BURN_DROP | 2026-12-17T21:10:11Z | sn33 burn fell 1.000 -> 0.000 - miners can earn again |
-| `sn76:burn_drop:0.640` | 76 | BURN_DROP | 2026-12-17T21:10:11Z | sn76 burn fell 0.992 -> 0.640 - miners can earn again |
 | `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
 | `sn72:burn_drop:0.640` | 72 | BURN_DROP | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
 | `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
@@ -48,13 +52,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
-| `sn2:scoring_commit:2026-12-17T19:36:20Z` | 2 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn2 commit touches scoring: Merge pull request #12 from DaniLabsAI/fix/verify-pruned-epochs |
-| `sn37:scoring_commit:2026-12-17T17:28:37Z` | 37 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn37 commit touches scoring: Raise the miner's catalog bounds to 4,096 admissions in 4 MiB (#56) |
-| `sn71:scoring_commit:2026-12-17T19:24:51Z` | 71 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn71 commit touches scoring: Register 20 bounded workflow repair batches on existing SN71 evaluati… |
-| `sn82:scoring_commit:2026-12-17T19:18:19Z` | 82 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn82 commit touches scoring: Keep forecast polling independent of scoring and maintenance |
-| `sn120:scoring_commit:2026-12-17T19:44:41Z` | 120 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn120 commit touches scoring: cleanup: remove legacy pre-v2 eval, bench, priors, miner and dashboar… |
-| `sn137:scoring_commit:2026-12-17T21:01:31Z` | 137 | SCORING_COMMIT | 2026-12-17T21:10:11Z | sn137 commit touches scoring: feat(validator): keep a failed job's logs in private storage |
-| `sn94:scoring_commit:2026-12-17T23:28:03Z` | 94 | SCORING_COMMIT | 2026-12-18T00:53:06Z | sn94 commit touches scoring: fix(security): harden stdlib Draft 2020-12 schema validation, abort_w… |
 | `sn28:release:v0.6.16` | 28 | RELEASE | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
 | `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
 | `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
@@ -199,9 +196,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn51:scoring_commit:2026-12-24T13:32:22Z` | 51 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn51 commit touches scoring: DAH-8578 - Validator: a hung Docker cannot hold the port check, and G… |
 | `sn120:scoring_commit:2026-12-24T13:04:35Z` | 120 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn120 commit touches scoring: Add official SN120 FLOP checker matching the validator's admission che |
 | `sn142:scoring_commit:2026-12-24T15:00:02Z` | 142 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn142 commit touches scoring: fix(scoring,datahive): harden anchor pool, auditor eligibility, decay… |
-| `sn82:readme_task_diff:4ec7f57de54c8777` | 82 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn82 README task/scoring sections changed |
-| `sn137:readme_task_diff:7264bd21d94b9d3f` | 137 | README_TASK_DIFF | 2026-12-17T21:10:11Z | sn137 README task/scoring sections changed |
-| `sn37:readme_task_diff:215d6ac7af33afe1` | 37 | README_TASK_DIFF | 2026-12-18T00:53:06Z | sn37 README task/scoring sections changed |
+| `sn2:scoring_commit:2026-12-24T16:20:52Z` | 2 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn2 commit touches scoring: Score verified video at 500 work units per second across models |
+| `sn28:release:v0.6.22-dev` | 28 | RELEASE | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
+| `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
+| `sn91:scoring_commit:2026-12-24T18:32:27Z` | 91 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115) |
 | `sn37:readme_task_diff:4eb97f0acb13d967` | 37 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:d9691c1779cf1821` | 42 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn42 README task/scoring sections changed |
 | `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |
@@ -220,6 +218,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
 | `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
+| `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

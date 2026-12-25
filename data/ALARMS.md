@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-25T00:54:42Z, block 9796302
+# ALARMS - generated 2026-12-25T07:37:10Z, block 9798315
 
-window: first_seen in [2026-12-24T23:40:08Z, 2026-12-25T00:55:08Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-25T06:22:34Z, 2026-12-25T07:37:34Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,36 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn76:burn_drop:0.665` | 76 | BURN_DROP | P0 | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
-| `sn28:release:v0.6.23-dev` | 28 | RELEASE | P1 | 2026-12-25T00:55:08Z | sn28 released v0.6.23-dev |
-| `sn51:scoring_commit:2026-12-24T23:52:27Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes … |
-| `sn71:scoring_commit:2026-12-25T00:14:21Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac… |
-| `sn116:scoring_commit:2026-12-24T22:33:13Z` | 116 | SCORING_COMMIT | P1 | 2026-12-25T00:55:08Z | sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i… |
-| `sn127:release:Release bae4e3a` | 127 | RELEASE | P1 | 2026-12-25T00:55:08Z | sn127 released Release bae4e3a |
-| `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | P2 | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
+| `sn28:release:v0.6.23` | 28 | RELEASE | P1 | 2026-12-25T07:37:34Z | sn28 released v0.6.23 |
+| `sn51:release:executor-v1.230` | 51 | RELEASE | P1 | 2026-12-25T07:37:34Z | sn51 released executor-v1.230 |
+| `sn51:scoring_commit:2026-12-25T06:17:22Z` | 51 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef… |
+| `sn71:scoring_commit:2026-12-25T06:21:43Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina… |
+| `sn81:scoring_commit:2026-12-25T01:40:46Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward |
+| `sn132:scoring_commit:2026-12-25T05:14:51Z` | 132 | SCORING_COMMIT | P1 | 2026-12-25T07:37:34Z | sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ… |
 
 ### detail
 
-- **`sn76:burn_drop:0.665`** - sn76 burn fell 0.995 -> 0.665 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn28:release:v0.6.23-dev`** - sn28 released v0.6.23-dev
-  - published 2026-12-25T00:42:21Z (was v0.6.22-dev)
-- **`sn51:scoring_commit:2026-12-24T23:52:27Z`** - sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes …
+- **`sn28:release:v0.6.23`** - sn28 released v0.6.23
+  - published 2026-12-25T03:05:26Z (was v0.6.23-dev)
+- **`sn51:release:executor-v1.230`** - sn51 released executor-v1.230
+  - published 2026-12-25T07:35:43Z (was executor-v1.229)
+- **`sn51:scoring_commit:2026-12-25T06:17:22Z`** - sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-25T00:14:21Z`** - sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac…
+- **`sn71:scoring_commit:2026-12-25T06:21:43Z`** - sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-24T22:33:13Z`** - sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i…
+- **`sn81:scoring_commit:2026-12-25T01:40:46Z`** - sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn127:release:Release bae4e3a`** - sn127 released Release bae4e3a
-  - published 2026-12-24T22:28:23Z (was Release bacb835)
-- **`sn116:readme_task_diff:2ebbe39bd1ffb40c`** - sn116 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn132:scoring_commit:2026-12-25T05:14:51Z`** - sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn140:new_subnet:b9747573` | 140 | NEW_SUBNET | 2026-12-18T06:29:18Z | NEW SUBNET sn140 "glagolitic_zhivete" first seen |
 | `sn72:burn_drop:0.640` | 72 | BURN_DROP | 2026-12-18T13:27:15Z | sn72 burn fell 1.000 -> 0.640 - miners can earn again |
 | `sn139:burn_drop:0.000` | 139 | BURN_DROP | 2026-12-18T13:27:15Z | sn139 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn121:burn_drop:0.502` | 121 | BURN_DROP | 2026-12-18T18:20:28Z | sn121 burn fell 1.000 -> 0.502 - miners can earn again |
@@ -52,9 +48,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
 | `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
-| `sn28:release:v0.6.16` | 28 | RELEASE | 2026-12-18T06:29:18Z | sn28 released v0.6.16 |
-| `sn67:scoring_commit:2026-12-18T05:31:26Z` | 67 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post1 |
-| `sn71:scoring_commit:2026-12-18T04:41:45Z` | 71 | SCORING_COMMIT | 2026-12-18T06:29:18Z | sn71 commit touches scoring: Register separate Mini output and reasoning evaluations and verify th… |
+| `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn28:scoring_commit:2026-12-18T10:31:50Z` | 28 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn28 commit touches scoring: Accept registry-leased NEAR compose versions during key verification … |
 | `sn51:scoring_commit:2026-12-18T13:12:30Z` | 51 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn51 commit touches scoring: DAH-8406, send and verify a single manual telemetry report (#2832) |
 | `sn67:scoring_commit:2026-12-18T09:32:58Z` | 67 | SCORING_COMMIT | 2026-12-18T13:27:15Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261218.post6 |
@@ -200,6 +194,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn28:release:v0.6.22-dev` | 28 | RELEASE | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
 | `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
 | `sn91:scoring_commit:2026-12-24T18:32:27Z` | 91 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115) |
+| `sn28:release:v0.6.23-dev` | 28 | RELEASE | 2026-12-25T00:55:08Z | sn28 released v0.6.23-dev |
+| `sn51:scoring_commit:2026-12-24T23:52:27Z` | 51 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes … |
+| `sn71:scoring_commit:2026-12-25T00:14:21Z` | 71 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac… |
+| `sn116:scoring_commit:2026-12-24T22:33:13Z` | 116 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i… |
+| `sn127:release:Release bae4e3a` | 127 | RELEASE | 2026-12-25T00:55:08Z | sn127 released Release bae4e3a |
 | `sn37:readme_task_diff:4eb97f0acb13d967` | 37 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn37 README task/scoring sections changed |
 | `sn42:readme_task_diff:d9691c1779cf1821` | 42 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn42 README task/scoring sections changed |
 | `sn121:readme_task_diff:4e3fd9abeaffebe3` | 121 | README_TASK_DIFF | 2026-12-18T18:20:28Z | sn121 README task/scoring sections changed |
@@ -219,6 +218,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
+| `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

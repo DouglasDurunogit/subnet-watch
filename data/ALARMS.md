@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-26T06:45:47Z, block 9805258
+# ALARMS - generated 2026-12-26T13:48:59Z, block 9807374
 
-window: first_seen in [2026-12-26T05:31:10Z, 2026-12-26T06:46:10Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-26T12:34:33Z, 2026-12-26T13:49:33Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,23 +9,26 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn71:scoring_commit:2026-12-26T05:56:30Z` | 71 | SCORING_COMMIT | P1 | 2026-12-26T06:46:10Z | sn71 commit touches scoring: Verify 120 pilot receipts and bind the first 30 EO main probes |
-| `sn78:scoring_commit:2026-12-26T03:23:30Z` | 78 | SCORING_COMMIT | P1 | 2026-12-26T06:46:10Z | sn78 commit touches scoring: Validator guide: add the random probe setting for sentinel-chat |
-| `sn81:scoring_commit:2026-12-26T02:39:37Z` | 81 | SCORING_COMMIT | P1 | 2026-12-26T06:46:10Z | sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a… |
-| `sn91:scoring_commit:2026-12-26T04:37:41Z` | 91 | SCORING_COMMIT | P1 | 2026-12-26T06:46:10Z | sn91 commit touches scoring: feat(lane B): publish crowned lane B kings on Hippius + miner `lane-b… |
-| `sn132:scoring_commit:2026-12-26T01:16:11Z` | 132 | SCORING_COMMIT | P1 | 2026-12-26T06:46:10Z | sn132 commit touches scoring: Limit incoming seat protection to vested, live miners using only roll… |
+| `sn71:burn_drop:0.937` | 71 | BURN_DROP | P0 | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
+| `sn22:scoring_commit:2026-12-26T13:37:04Z` | 22 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a… |
+| `sn25:release:v2026.12.25-1134702700` | 25 | RELEASE | P1 | 2026-12-26T13:49:33Z | sn25 released v2026.12.25-1134702700 |
+| `sn42:release:v0.6.68` | 42 | RELEASE | P1 | 2026-12-26T13:49:33Z | sn42 released v0.6.68 |
+| `sn71:scoring_commit:2026-12-26T13:02:52Z` | 71 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn71 commit touches scoring: 908 | Verify 312 signed originals before opening remaining PC windows |
+| `sn91:scoring_commit:2026-12-26T11:31:55Z` | 91 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn91 commit touches scoring: laneb: refuse entries derived from another miner's private entry (lin… |
 
 ### detail
 
-- **`sn71:scoring_commit:2026-12-26T05:56:30Z`** - sn71 commit touches scoring: Verify 120 pilot receipts and bind the first 30 EO main probes
+- **`sn71:burn_drop:0.937`** - sn71 burn fell 1.000 -> 0.937 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn22:scoring_commit:2026-12-26T13:37:04Z`** - sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn78:scoring_commit:2026-12-26T03:23:30Z`** - sn78 commit touches scoring: Validator guide: add the random probe setting for sentinel-chat
+- **`sn25:release:v2026.12.25-1134702700`** - sn25 released v2026.12.25-1134702700
+  - published 2026-12-26T07:43:13Z (was v2026.12.25-1134364690)
+- **`sn42:release:v0.6.68`** - sn42 released v0.6.68
+  - published 2026-12-26T11:10:27Z (was v0.6.67)
+- **`sn71:scoring_commit:2026-12-26T13:02:52Z`** - sn71 commit touches scoring: 908 | Verify 312 signed originals before opening remaining PC windows
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-26T02:39:37Z`** - sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-26T04:37:41Z`** - sn91 commit touches scoring: feat(lane B): publish crowned lane B kings on Hippius + miner `lane-b…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-26T01:16:11Z`** - sn132 commit touches scoring: Limit incoming seat protection to vested, live miners using only roll…
+- **`sn91:scoring_commit:2026-12-26T11:31:55Z`** - sn91 commit touches scoring: laneb: refuse entries derived from another miner's private entry (lin…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -45,12 +48,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
-| `sn25:release:v2026.12.18-1128571400` | 25 | RELEASE | 2026-12-19T07:01:21Z | sn25 released v2026.12.18-1128571400 |
-| `sn25:scoring_commit:2026-12-19T05:42:51Z` | 25 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn25 commit touches scoring: Merge fix/sn-wallet-challenge-bound-1218: the miner's legacy network … |
-| `sn71:scoring_commit:2026-12-19T05:51:43Z` | 71 | SCORING_COMMIT | 2026-12-19T07:01:21Z | sn71 commit touches scoring: Merge pull request #2102 from leadpoet/codex/intellect-4-evaluation-13 |
-| `sn61:release:4.12.3` | 61 | RELEASE | 2026-12-19T13:08:11Z | sn61 released 4.12.3 |
-| `sn61:scoring_commit:2026-12-19T12:38:16Z` | 61 | SCORING_COMMIT | 2026-12-19T13:08:11Z | sn61 commit touches scoring: Merge remote-tracking branch 'origin/dev' into challenge/agd-1 |
-| `sn132:scoring_commit:2026-12-19T08:11:38Z` | 132 | SCORING_COMMIT | 2026-12-19T13:08:11Z | sn132 commit touches scoring: Hub: accept DeepSeek 1214 miners reporting up to 1M context |
 | `sn25:release:v2026.12.19-1128867900` | 25 | RELEASE | 2026-12-19T17:46:27Z | sn25 released v2026.12.19-1128867900 |
 | `sn71:scoring_commit:2026-12-19T14:59:07Z` | 71 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk |
 | `sn81:scoring_commit:2026-12-19T16:37:33Z` | 81 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi… |
@@ -197,7 +194,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn51:release:executor-v1.234` | 51 | RELEASE | 2026-12-26T00:40:33Z | sn51 released executor-v1.234 |
 | `sn51:scoring_commit:2026-12-25T23:47:04Z` | 51 | SCORING_COMMIT | 2026-12-26T00:40:33Z | sn51 commit touches scoring: NO-TICKET - [P4] Miner README: update step for your own compose file … |
 | `sn81:scoring_commit:2026-12-25T22:04:42Z` | 81 | SCORING_COMMIT | 2026-12-26T00:40:33Z | sn81 commit touches scoring: Merge pull request #837 from reliquadotai/fix/first-job-for-a-new-mine |
-| `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
+| `sn71:scoring_commit:2026-12-26T05:56:30Z` | 71 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn71 commit touches scoring: Verify 120 pilot receipts and bind the first 30 EO main probes |
+| `sn78:scoring_commit:2026-12-26T03:23:30Z` | 78 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn78 commit touches scoring: Validator guide: add the random probe setting for sentinel-chat |
+| `sn81:scoring_commit:2026-12-26T02:39:37Z` | 81 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a… |
+| `sn91:scoring_commit:2026-12-26T04:37:41Z` | 91 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn91 commit touches scoring: feat(lane B): publish crowned lane B kings on Hippius + miner `lane-b… |
+| `sn132:scoring_commit:2026-12-26T01:16:11Z` | 132 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn132 commit touches scoring: Limit incoming seat protection to vested, live miners using only roll… |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-25T20:44:44Z, block 9802252
+# ALARMS - generated 2026-12-26T00:40:10Z, block 9803430
 
-window: first_seen in [2026-12-25T19:30:08Z, 2026-12-25T20:45:08Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-25T23:25:33Z, 2026-12-26T00:40:33Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | P0 | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
-| `sn51:release:executor-v1.232` | 51 | RELEASE | P1 | 2026-12-25T20:45:08Z | sn51 released executor-v1.232 |
-| `sn71:scoring_commit:2026-12-25T16:58:12Z` | 71 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot |
-| `sn81:scoring_commit:2026-12-25T19:42:06Z` | 81 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor |
-| `sn132:scoring_commit:2026-12-25T18:56:12Z` | 132 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala… |
-| `sn137:scoring_commit:2026-12-25T16:22:54Z` | 137 | SCORING_COMMIT | P1 | 2026-12-25T20:45:08Z | sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not … |
-| `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | P2 | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
+| `sn25:release:v2026.12.25-1134364690` | 25 | RELEASE | P1 | 2026-12-26T00:40:33Z | sn25 released v2026.12.25-1134364690 |
+| `sn51:release:executor-v1.234` | 51 | RELEASE | P1 | 2026-12-26T00:40:33Z | sn51 released executor-v1.234 |
+| `sn51:scoring_commit:2026-12-25T23:47:04Z` | 51 | SCORING_COMMIT | P1 | 2026-12-26T00:40:33Z | sn51 commit touches scoring: NO-TICKET - [P4] Miner README: update step for your own compose file … |
+| `sn81:scoring_commit:2026-12-25T22:04:42Z` | 81 | SCORING_COMMIT | P1 | 2026-12-26T00:40:33Z | sn81 commit touches scoring: Merge pull request #837 from reliquadotai/fix/first-job-for-a-new-mine |
 
 ### detail
 
-- **`sn144:new_subnet:b9802252`** - NEW SUBNET sn144 "glagolitic_i" first seen
-  - burn=0.0 reg=0.372419201 TAO repo=NONE
-- **`sn51:release:executor-v1.232`** - sn51 released executor-v1.232
-  - published 2026-12-25T16:33:13Z (was executor-v1.231)
-- **`sn71:scoring_commit:2026-12-25T16:58:12Z`** - sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot
+- **`sn25:release:v2026.12.25-1134364690`** - sn25 released v2026.12.25-1134364690
+  - published 2026-12-25T22:20:12Z (was v2026.12.24-1133129840)
+- **`sn51:release:executor-v1.234`** - sn51 released executor-v1.234
+  - published 2026-12-26T00:10:16Z (was executor-v1.232)
+- **`sn51:scoring_commit:2026-12-25T23:47:04Z`** - sn51 commit touches scoring: NO-TICKET - [P4] Miner README: update step for your own compose file …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-25T19:42:06Z`** - sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor
+- **`sn81:scoring_commit:2026-12-25T22:04:42Z`** - sn81 commit touches scoring: Merge pull request #837 from reliquadotai/fix/first-job-for-a-new-mine
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-25T18:56:12Z`** - sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn137:scoring_commit:2026-12-25T16:22:54Z`** - sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not …
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:readme_task_diff:f9f2ed4d4a184b4f`** - sn76 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -50,8 +41,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
-| `sn28:release:v0.6.18` | 28 | RELEASE | 2026-12-18T22:16:50Z | sn28 released v0.6.18 |
-| `sn137:scoring_commit:2026-12-18T18:28:09Z` | 137 | SCORING_COMMIT | 2026-12-18T22:16:50Z | sn137 commit touches scoring: feat(evaluation): cap each source file at its share of a pool's prompt |
+| `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn25:release:v2026.12.18-1128403250` | 25 | RELEASE | 2026-12-19T01:29:40Z | sn25 released v2026.12.18-1128403250 |
 | `sn132:scoring_commit:2026-12-19T01:26:17Z` | 132 | SCORING_COMMIT | 2026-12-19T01:29:40Z | sn132 commit touches scoring: Validate customer parameters before dispatch and corroborate input re… |
 | `sn25:release:v2026.12.18-1128571400` | 25 | RELEASE | 2026-12-19T07:01:21Z | sn25 released v2026.12.18-1128571400 |
@@ -197,6 +187,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-25T14:17:43Z` | 71 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov… |
 | `sn78:scoring_commit:2026-12-25T08:16:13Z` | 78 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn78 commit touches scoring: Approved lists: add sentinel-chat-v8 (chat and miner on one machine, … |
 | `sn81:scoring_commit:2026-12-25T14:12:57Z` | 81 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn81 commit touches scoring: test(market): the first miners' work is counted beside the window wel… |
+| `sn51:release:executor-v1.232` | 51 | RELEASE | 2026-12-25T20:45:08Z | sn51 released executor-v1.232 |
+| `sn71:scoring_commit:2026-12-25T16:58:12Z` | 71 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot |
+| `sn81:scoring_commit:2026-12-25T19:42:06Z` | 81 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor |
+| `sn132:scoring_commit:2026-12-25T18:56:12Z` | 132 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala… |
+| `sn137:scoring_commit:2026-12-25T16:22:54Z` | 137 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not … |
 | `sn37:readme_task_diff:3c87eb8eeace59dd` | 37 | README_TASK_DIFF | 2026-12-19T01:29:40Z | sn37 README task/scoring sections changed |
 | `sn90:readme_task_diff:ff661e9d7930c0ac` | 90 | README_TASK_DIFF | 2026-12-19T13:08:11Z | sn90 README task/scoring sections changed |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
@@ -214,6 +209,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 | `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
 | `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
+| `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

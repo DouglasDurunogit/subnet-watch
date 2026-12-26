@@ -1,24 +1,24 @@
 # sn9 - iota (ι)
 
-snapshot_utc: 2026-12-26T13:48:59Z  |  block: 9807374  |  row_status: ok
+snapshot_utc: 2026-12-26T18:47:35Z  |  block: 9808867  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.08902 USD), open=True
+- registration cost: 0.0005 TAO (0.09079000000000001 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 14  |  free: 0
-- subnet age: 1155.2 days  |  registered at block 1489797
+- subnet age: 1155.4 days  |  registered at block 1489797
 - weights_version: 4062  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 804.7979442196439** (uid 171) <- the only figure quotable as achievable
-- median_miner_usd_day: 6269.80842564077
-- top_miner_usd_day: 11734.818907061896 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 779.9221558974604** (uid 171) <- the only figure quotable as achievable
+- median_miner_usd_day: 6077.457617667558
+- top_miner_usd_day: 11374.993079437658 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 2  |  gini: 0.4358195745719782  |  top1_share: 0.935819574571978  |  top10_share: 1.0
+- earners: 2  |  gini: 0.43583483382671595  |  top1_share: 0.935834833826716  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -26,7 +26,7 @@ snapshot_utc: 2026-12-26T13:48:59Z  |  block: 9807374  |  row_status: ok
 - on-chain URL: `https://github.com/macrocosm-os/iota`
 - resolved URL: `https://github.com/macrocosm-os/iota`
 - status: **ok** 
-- README: 0 bytes, sha (none)
+- README: 3272 bytes, sha 345999280406c0a7
 - latest release: v4.14.3 2026-12-10T15:30:04Z
 - last commit: 2026-11-01T09:01:15Z
 - scoring-related commit: (none) 
@@ -36,15 +36,97 @@ snapshot_utc: 2026-12-26T13:48:59Z  |  block: 9807374  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 796.5788 USD/day  |  payback on registration: 0.0 days
+- net margin: 771.703 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 41.2 (rank 31), confidence 0.6 - hardware requirement unknown; no README readable; income rests on 1 competitive miner (n<=2: not a distribution)
-- components: income 26.39 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 41.1 (rank 41), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
+- components: income 26.27 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: RELEASE 16d ago
 
 ## On-chain description
 
 > Bringing liquid training to the world
+
+## README excerpt (evidence for the brief)
+
+```markdown
+<div align="center">
+
+# IOTA
+
+</div>
+
+**I**ncentivized **O**rchestrated **T**raining **A**rchitecture (IOTA) is a framework for pretraining large language models across a network of heterogeneous, unreliable, permissionless and token incentivized machines. IOTA employs a data- and pipeline-parallel architecture to accelerate training and reduce hardware requirements for participants.
+
+<div align="center">
+
+<a href="https://iota.macrocosmos.ai">
+  <img src="./docs/assets/iota-page.png" alt="iota" width="600"/>
+</a>
+
+</div>
+
+## **Overview**
+
+- The orchestrator distributes model layers across heterogeneous miners and streams activations between them.
+- All network communication is mediated via the orchestrator, and a shared S3 bucket is used to store activations and layer weights.
+- Miners compete to process as many activations as possible in the training stage.
+- Miners periodically upload their local weights and merge their activations using a variant of Butterfly All-Reduce.
+- Validators spot-check miners to ensure that work was performed as required.
+
+For a more comprehensive overview, please refer to our technical paper [here](https://www.macrocosmos.ai/research/iota_primer.pdf). You can also find the report on [ArXiv](https://arxiv.org/abs/2507.17766)
+
+<div align="center">
+    <a href="https://www.macrocosmos.ai/research/iota_primer.pdf">
+    <img src="./docs/assets/iota-paper-page.png" alt="iota" width="600"/>
+    </a>
+</div>
+
+## Current Run Information
+
+- **1.5B parameter** Llama-inspired architecture with uninterrupted residual flow (see paper for details)
+- **3 layers**, breaking the model into 3 distinct training sections (1 head, 1 tail, 1 body)
+
+## Future Run Information
+
+1. Scaling the system to 15B, 50B, and 100B models
+2. More advanced compression techniques to speed up training
+
+## Comprehensive Dashboard
+
+Visualizing the state of the network, the number of miners, layers, and general metrics is paramount to understanding the training process. We provide a comprehensive dashboard [here](https://iota.macrocosmos.ai/dashboard/mainnet).
+
+<div align="center">
+    <a href="https://iota.macrocosmos.ai/dashboard/mainnet">
+    <img src="./docs/assets/iota-dashboard.png" alt="iota" width="600"/>
+    </a>
+</div>
+
+## Installation
+
+1. First install uv (<https://docs.astral.sh/uv/>)
+2. Run `bash setup.sh` and choose Miner or Validator
+3. Configure your `.env` file
+
+## Additional Miner Documentation
+
+Running the miner is as easy as `bash ./start_miner.sh`. For more information, reference [the official miner docs](https://docs.macrocosmos.ai/subnets/subnet-9-pre-training/subnet-9-iota-mining-setup-guide).
+
+Use PM2 to run the miner in the background: `pm2 start pm2/miner.config.js`
+
+## Additional Validation Documentation
+
+Running the validator `./start_validator.sh`. For more information, reference [the official validator docs](https://docs.macrocosmos.ai/subnets/subnet-9-pre-training/subnet-9-validating)
+
+Use PM2 to run the validator in the background: `pm2 start pm2/validator.config.js`
+
+## Compute Requirements
+
+The runs are currently in bfloat16, resulting in a total footprint of ~2GB for a 1B parameter model. As such, we recommend:
+
+1. Cuda GPU with >= 16GB VRAM (RTX 4090, for example).
+2. Ubuntu 22.04 (Jammy)
+
+```

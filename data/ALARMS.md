@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-26T13:48:59Z, block 9807374
+# ALARMS - generated 2026-12-26T18:47:35Z, block 9808867
 
-window: first_seen in [2026-12-26T12:34:33Z, 2026-12-26T13:49:33Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-26T17:33:03Z, 2026-12-26T18:48:03Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,27 +9,27 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn71:burn_drop:0.937` | 71 | BURN_DROP | P0 | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
-| `sn22:scoring_commit:2026-12-26T13:37:04Z` | 22 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a… |
-| `sn25:release:v2026.12.25-1134702700` | 25 | RELEASE | P1 | 2026-12-26T13:49:33Z | sn25 released v2026.12.25-1134702700 |
-| `sn42:release:v0.6.68` | 42 | RELEASE | P1 | 2026-12-26T13:49:33Z | sn42 released v0.6.68 |
-| `sn71:scoring_commit:2026-12-26T13:02:52Z` | 71 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn71 commit touches scoring: 908 | Verify 312 signed originals before opening remaining PC windows |
-| `sn91:scoring_commit:2026-12-26T11:31:55Z` | 91 | SCORING_COMMIT | P1 | 2026-12-26T13:49:33Z | sn91 commit touches scoring: laneb: refuse entries derived from another miner's private entry (lin… |
+| `sn3:scoring_commit:2026-12-26T18:38:41Z` | 3 | SCORING_COMMIT | P1 | 2026-12-26T18:48:03Z | sn3 commit touches scoring: Add head reset (type=reset), reset_block filtering, miner auto-resync… |
+| `sn76:scoring_commit:2026-12-26T18:29:44Z` | 76 | SCORING_COMMIT | P1 | 2026-12-26T18:48:03Z | sn76 commit touches scoring: docs: align CONTRACT.md and FAQ.md reward rate to 1x (earned-bid-1x-v2 |
+| `sn78:scoring_commit:2026-12-26T16:38:34Z` | 78 | SCORING_COMMIT | P1 | 2026-12-26T18:48:03Z | sn78 commit touches scoring: Validator guide: add sentinel-chat-v9 to the random probe setting |
+| `sn81:scoring_commit:2026-12-26T11:30:23Z` | 81 | SCORING_COMMIT | P1 | 2026-12-26T18:48:03Z | sn81 commit touches scoring: feat(market): a miner holds what it delivers, a job counts for its re… |
+| `sn116:scoring_commit:2026-12-26T15:05:10Z` | 116 | SCORING_COMMIT | P1 | 2026-12-26T18:48:03Z | sn116 commit touches scoring: Dashboard: Updates page names the two new challenges; tests: size bud… |
+| `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | P2 | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 
 ### detail
 
-- **`sn71:burn_drop:0.937`** - sn71 burn fell 1.000 -> 0.937 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn22:scoring_commit:2026-12-26T13:37:04Z`** - sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a…
+- **`sn3:scoring_commit:2026-12-26T18:38:41Z`** - sn3 commit touches scoring: Add head reset (type=reset), reset_block filtering, miner auto-resync…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:release:v2026.12.25-1134702700`** - sn25 released v2026.12.25-1134702700
-  - published 2026-12-26T07:43:13Z (was v2026.12.25-1134364690)
-- **`sn42:release:v0.6.68`** - sn42 released v0.6.68
-  - published 2026-12-26T11:10:27Z (was v0.6.67)
-- **`sn71:scoring_commit:2026-12-26T13:02:52Z`** - sn71 commit touches scoring: 908 | Verify 312 signed originals before opening remaining PC windows
+- **`sn76:scoring_commit:2026-12-26T18:29:44Z`** - sn76 commit touches scoring: docs: align CONTRACT.md and FAQ.md reward rate to 1x (earned-bid-1x-v2
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-26T11:31:55Z`** - sn91 commit touches scoring: laneb: refuse entries derived from another miner's private entry (lin…
+- **`sn78:scoring_commit:2026-12-26T16:38:34Z`** - sn78 commit touches scoring: Validator guide: add sentinel-chat-v9 to the random probe setting
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn81:scoring_commit:2026-12-26T11:30:23Z`** - sn81 commit touches scoring: feat(market): a miner holds what it delivers, a job counts for its re…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:scoring_commit:2026-12-26T15:05:10Z`** - sn116 commit touches scoring: Dashboard: Updates page names the two new challenges; tests: size bud…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:readme_task_diff:3ad8bf210652e8ad`** - sn116 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -48,9 +48,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
-| `sn25:release:v2026.12.19-1128867900` | 25 | RELEASE | 2026-12-19T17:46:27Z | sn25 released v2026.12.19-1128867900 |
-| `sn71:scoring_commit:2026-12-19T14:59:07Z` | 71 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn71 commit touches scoring: Merge pull request #2104 from leadpoet/claude/public-miners-paid-walk |
-| `sn81:scoring_commit:2026-12-19T16:37:33Z` | 81 | SCORING_COMMIT | 2026-12-19T17:46:27Z | sn81 commit touches scoring: Qwen4-35B-A3B on its own software stack, audited on the miner's routi… |
+| `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn132:scoring_commit:2026-12-19T20:31:27Z` | 132 | SCORING_COMMIT | 2026-12-19T20:36:57Z | sn132 commit touches scoring: Show fully rolled out connector versions separately from the reward m… |
 | `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
 | `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
@@ -199,6 +197,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn81:scoring_commit:2026-12-26T02:39:37Z` | 81 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a… |
 | `sn91:scoring_commit:2026-12-26T04:37:41Z` | 91 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn91 commit touches scoring: feat(lane B): publish crowned lane B kings on Hippius + miner `lane-b… |
 | `sn132:scoring_commit:2026-12-26T01:16:11Z` | 132 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn132 commit touches scoring: Limit incoming seat protection to vested, live miners using only roll… |
+| `sn22:scoring_commit:2026-12-26T13:37:04Z` | 22 | SCORING_COMMIT | 2026-12-26T13:49:33Z | sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a… |
+| `sn25:release:v2026.12.25-1134702700` | 25 | RELEASE | 2026-12-26T13:49:33Z | sn25 released v2026.12.25-1134702700 |
+| `sn42:release:v0.6.68` | 42 | RELEASE | 2026-12-26T13:49:33Z | sn42 released v0.6.68 |
+| `sn71:scoring_commit:2026-12-26T13:02:52Z` | 71 | SCORING_COMMIT | 2026-12-26T13:49:33Z | sn71 commit touches scoring: 908 | Verify 312 signed originals before opening remaining PC windows |
+| `sn91:scoring_commit:2026-12-26T11:31:55Z` | 91 | SCORING_COMMIT | 2026-12-26T13:49:33Z | sn91 commit touches scoring: laneb: refuse entries derived from another miner's private entry (lin… |
 | `sn116:readme_task_diff:4b7f367a9276ec4a` | 116 | README_TASK_DIFF | 2026-12-19T20:36:57Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |

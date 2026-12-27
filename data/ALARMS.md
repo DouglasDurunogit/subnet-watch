@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-26T22:44:34Z, block 9810052
+# ALARMS - generated 2026-12-27T01:59:22Z, block 9811026
 
-window: first_seen in [2026-12-26T21:30:03Z, 2026-12-26T22:45:03Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-27T00:44:47Z, 2026-12-27T01:59:47Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,24 +9,24 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn3:scoring_commit:2026-12-26T22:16:25Z` | 3 | SCORING_COMMIT | P1 | 2026-12-26T22:45:03Z | sn3 commit touches scoring: SN3: raise scorer patch cache to 64 GiB so dense fragment undo patche… |
-| `sn71:scoring_commit:2026-12-26T18:06:26Z` | 71 | SCORING_COMMIT | P1 | 2026-12-26T22:45:03Z | sn71 commit touches scoring: Clarify the ranked evaluation grant rules for collection miners |
-| `sn91:scoring_commit:2026-12-26T20:39:10Z` | 91 | SCORING_COMMIT | P1 | 2026-12-26T22:45:03Z | sn91 commit touches scoring: lane B + lane D: encrypt private uploads to the validator's entry key… |
-| `sn116:scoring_commit:2026-12-26T19:57:42Z` | 116 | SCORING_COMMIT | P1 | 2026-12-26T22:45:03Z | sn116 commit touches scoring: Dashboard: closed challenges leave the System position bar; Known iss… |
-| `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | P2 | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
+| `sn3:scoring_commit:2026-12-27T01:43:31Z` | 3 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn3 commit touches scoring: SN3: bound scorer host-RAM undo patches to 32 GiB and stop building p… |
+| `sn61:release:4.12.5` | 61 | RELEASE | P1 | 2026-12-27T01:59:47Z | sn61 released 4.12.5 |
+| `sn61:scoring_commit:2026-12-26T23:45:21Z` | 61 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section |
+| `sn70:release:mech0-routerarena-v5.5` | 70 | RELEASE | P1 | 2026-12-27T01:59:47Z | sn70 released mech0-routerarena-v5.5 |
+| `sn71:scoring_commit:2026-12-27T01:10:59Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn71 commit touches scoring: Index frozen sales offers once per verified study |
 
 ### detail
 
-- **`sn3:scoring_commit:2026-12-26T22:16:25Z`** - sn3 commit touches scoring: SN3: raise scorer patch cache to 64 GiB so dense fragment undo patche…
+- **`sn3:scoring_commit:2026-12-27T01:43:31Z`** - sn3 commit touches scoring: SN3: bound scorer host-RAM undo patches to 32 GiB and stop building p…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-26T18:06:26Z`** - sn71 commit touches scoring: Clarify the ranked evaluation grant rules for collection miners
+- **`sn61:release:4.12.5`** - sn61 released 4.12.5
+  - published 2026-12-26T23:46:52Z (was 4.12.4)
+- **`sn61:scoring_commit:2026-12-26T23:45:21Z`** - sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-26T20:39:10Z`** - sn91 commit touches scoring: lane B + lane D: encrypt private uploads to the validator's entry key…
+- **`sn70:release:mech0-routerarena-v5.5`** - sn70 released mech0-routerarena-v5.5
+  - published 2026-12-26T22:54:01Z (was validator-v0.16.2)
+- **`sn71:scoring_commit:2026-12-27T01:10:59Z`** - sn71 commit touches scoring: Index frozen sales offers once per verified study
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-26T19:57:42Z`** - sn116 commit touches scoring: Dashboard: closed challenges leave the System position bar; Known iss…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:d137bb0fa6455224`** - sn116 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -45,9 +45,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
-| `sn12:release:validator-staging-2026-12-19-50548791863` | 12 | RELEASE | 2026-12-19T23:36:21Z | sn12 released validator-staging-2026-12-19-50548791863-640-1: fix: accept 2 MiB chain messages in validator turbobt (#900) |
-| `sn12:scoring_commit:2026-12-19T22:36:14Z` | 12 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn12 commit touches scoring: fix: accept 2 MiB chain messages in validator turbobt (#900) |
-| `sn132:scoring_commit:2026-12-19T22:29:49Z` | 132 | SCORING_COMMIT | 2026-12-19T23:36:21Z | sn132 commit touches scoring: Validate stop sequences and explain dispatch health, qualification an… |
 | `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
 | `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
 | `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
@@ -202,7 +199,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn78:scoring_commit:2026-12-26T16:38:34Z` | 78 | SCORING_COMMIT | 2026-12-26T18:48:03Z | sn78 commit touches scoring: Validator guide: add sentinel-chat-v9 to the random probe setting |
 | `sn81:scoring_commit:2026-12-26T11:30:23Z` | 81 | SCORING_COMMIT | 2026-12-26T18:48:03Z | sn81 commit touches scoring: feat(market): a miner holds what it delivers, a job counts for its re… |
 | `sn116:scoring_commit:2026-12-26T15:05:10Z` | 116 | SCORING_COMMIT | 2026-12-26T18:48:03Z | sn116 commit touches scoring: Dashboard: Updates page names the two new challenges; tests: size bud… |
-| `sn116:readme_task_diff:b041ebc0af93acf3` | 116 | README_TASK_DIFF | 2026-12-19T23:36:21Z | sn116 README task/scoring sections changed |
+| `sn3:scoring_commit:2026-12-26T22:16:25Z` | 3 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn3 commit touches scoring: SN3: raise scorer patch cache to 64 GiB so dense fragment undo patche… |
+| `sn71:scoring_commit:2026-12-26T18:06:26Z` | 71 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn71 commit touches scoring: Clarify the ranked evaluation grant rules for collection miners |
+| `sn91:scoring_commit:2026-12-26T20:39:10Z` | 91 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn91 commit touches scoring: lane B + lane D: encrypt private uploads to the validator's entry key… |
+| `sn116:scoring_commit:2026-12-26T19:57:42Z` | 116 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn116 commit touches scoring: Dashboard: closed challenges leave the System position bar; Known iss… |
 | `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
 | `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
@@ -218,6 +218,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
 | `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
+| `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

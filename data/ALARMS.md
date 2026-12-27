@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-27T01:59:22Z, block 9811026
+# ALARMS - generated 2026-12-27T08:42:30Z, block 9813041
 
-window: first_seen in [2026-12-27T00:44:47Z, 2026-12-27T01:59:47Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-27T07:28:00Z, 2026-12-27T08:43:00Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,29 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn3:scoring_commit:2026-12-27T01:43:31Z` | 3 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn3 commit touches scoring: SN3: bound scorer host-RAM undo patches to 32 GiB and stop building p… |
-| `sn61:release:4.12.5` | 61 | RELEASE | P1 | 2026-12-27T01:59:47Z | sn61 released 4.12.5 |
-| `sn61:scoring_commit:2026-12-26T23:45:21Z` | 61 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section |
-| `sn70:release:mech0-routerarena-v5.5` | 70 | RELEASE | P1 | 2026-12-27T01:59:47Z | sn70 released mech0-routerarena-v5.5 |
-| `sn71:scoring_commit:2026-12-27T01:10:59Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T01:59:47Z | sn71 commit touches scoring: Index frozen sales offers once per verified study |
+| `sn3:scoring_commit:2026-12-27T02:27:26Z` | 3 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn3 commit touches scoring: SN3: scorer slots only take unscored heads whose predecessor has a cr… |
+| `sn25:release:v2026.12.26-1135523790` | 25 | RELEASE | P1 | 2026-12-27T08:43:00Z | sn25 released v2026.12.26-1135523790 |
+| `sn71:scoring_commit:2026-12-27T07:41:58Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn71 commit touches scoring: Merge pull request #2368 from leadpoet/codex/sn71-miner-journey-6349 |
+| `sn132:scoring_commit:2026-12-27T04:19:13Z` | 132 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn132 commit touches scoring: Route ZDR overflow to approved same-model miners within shared seat l… |
+| `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | P2 | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
 
 ### detail
 
-- **`sn3:scoring_commit:2026-12-27T01:43:31Z`** - sn3 commit touches scoring: SN3: bound scorer host-RAM undo patches to 32 GiB and stop building p…
+- **`sn3:scoring_commit:2026-12-27T02:27:26Z`** - sn3 commit touches scoring: SN3: scorer slots only take unscored heads whose predecessor has a cr…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn61:release:4.12.5`** - sn61 released 4.12.5
-  - published 2026-12-26T23:46:52Z (was 4.12.4)
-- **`sn61:scoring_commit:2026-12-26T23:45:21Z`** - sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section
+- **`sn25:release:v2026.12.26-1135523790`** - sn25 released v2026.12.26-1135523790
+  - published 2026-12-27T06:32:04Z (was v2026.12.25-1134702700)
+- **`sn71:scoring_commit:2026-12-27T07:41:58Z`** - sn71 commit touches scoring: Merge pull request #2368 from leadpoet/codex/sn71-miner-journey-6349
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:mech0-routerarena-v5.5`** - sn70 released mech0-routerarena-v5.5
-  - published 2026-12-26T22:54:01Z (was validator-v0.16.2)
-- **`sn71:scoring_commit:2026-12-27T01:10:59Z`** - sn71 commit touches scoring: Index frozen sales offers once per verified study
+- **`sn132:scoring_commit:2026-12-27T04:19:13Z`** - sn132 commit touches scoring: Route ZDR overflow to approved same-model miners within shared seat l…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn71:readme_task_diff:1d3a3d145b81eeb4`** - sn71 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn108:burn_drop:0.519` | 108 | BURN_DROP | 2026-12-20T02:26:31Z | sn108 burn fell 1.000 -> 0.519 - miners can earn again |
 | `sn74:burn_drop:0.000` | 74 | BURN_DROP | 2026-12-20T19:16:20Z | sn74 burn fell 1.000 -> 0.000 - miners can earn again |
 | `sn142:new_subnet:b9772584` | 142 | NEW_SUBNET | 2026-12-21T17:51:27Z | NEW SUBNET sn142 "glagolitic_izhe" first seen |
 | `sn126:burn_drop:0.900` | 126 | BURN_DROP | 2026-12-22T06:57:52Z | sn126 burn fell 1.000 -> 0.900 - miners can earn again |
@@ -45,9 +44,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
-| `sn21:release:SN21 training data v9 (windows 2026-10-1` | 21 | RELEASE | 2026-12-20T08:39:37Z | sn21 released SN21 training data v9 (windows 2026-10-19 to 2026-11-01) |
-| `sn71:scoring_commit:2026-12-20T04:00:37Z` | 71 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn71 commit touches scoring: Merge pull request #2109 from leadpoet/claude/register-glimmer-tasks |
-| `sn129:scoring_commit:2026-12-20T03:44:10Z` | 129 | SCORING_COMMIT | 2026-12-20T08:39:37Z | sn129 commit touches scoring: Score pages by their components when the grading lists them, and add … |
 | `sn56:scoring_commit:2026-12-20T12:57:32Z` | 56 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn56 commit touches scoring: Roadmap: Affine model compression task (#1558) |
 | `sn71:scoring_commit:2026-12-20T11:11:31Z` | 71 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa… |
 | `sn116:scoring_commit:2026-12-20T11:14:50Z` | 116 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre… |
@@ -203,6 +199,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-26T18:06:26Z` | 71 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn71 commit touches scoring: Clarify the ranked evaluation grant rules for collection miners |
 | `sn91:scoring_commit:2026-12-26T20:39:10Z` | 91 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn91 commit touches scoring: lane B + lane D: encrypt private uploads to the validator's entry key… |
 | `sn116:scoring_commit:2026-12-26T19:57:42Z` | 116 | SCORING_COMMIT | 2026-12-26T22:45:03Z | sn116 commit touches scoring: Dashboard: closed challenges leave the System position bar; Known iss… |
+| `sn3:scoring_commit:2026-12-27T01:43:31Z` | 3 | SCORING_COMMIT | 2026-12-27T01:59:47Z | sn3 commit touches scoring: SN3: bound scorer host-RAM undo patches to 32 GiB and stop building p… |
+| `sn61:release:4.12.5` | 61 | RELEASE | 2026-12-27T01:59:47Z | sn61 released 4.12.5 |
+| `sn61:scoring_commit:2026-12-26T23:45:21Z` | 61 | SCORING_COMMIT | 2026-12-27T01:59:47Z | sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section |
+| `sn70:release:mech0-routerarena-v5.5` | 70 | RELEASE | 2026-12-27T01:59:47Z | sn70 released mech0-routerarena-v5.5 |
+| `sn71:scoring_commit:2026-12-27T01:10:59Z` | 71 | SCORING_COMMIT | 2026-12-27T01:59:47Z | sn71 commit touches scoring: Index frozen sales offers once per verified study |
 | `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
 | `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |

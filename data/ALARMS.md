@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-27T08:42:30Z, block 9813041
+# ALARMS - generated 2026-12-27T15:42:45Z, block 9815143
 
-window: first_seen in [2026-12-27T07:28:00Z, 2026-12-27T08:43:00Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-27T14:28:22Z, 2026-12-27T15:43:22Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,24 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn3:scoring_commit:2026-12-27T02:27:26Z` | 3 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn3 commit touches scoring: SN3: scorer slots only take unscored heads whose predecessor has a cr… |
-| `sn25:release:v2026.12.26-1135523790` | 25 | RELEASE | P1 | 2026-12-27T08:43:00Z | sn25 released v2026.12.26-1135523790 |
-| `sn71:scoring_commit:2026-12-27T07:41:58Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn71 commit touches scoring: Merge pull request #2368 from leadpoet/codex/sn71-miner-journey-6349 |
-| `sn132:scoring_commit:2026-12-27T04:19:13Z` | 132 | SCORING_COMMIT | P1 | 2026-12-27T08:43:00Z | sn132 commit touches scoring: Route ZDR overflow to approved same-model miners within shared seat l… |
-| `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | P2 | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
+| `sn42:release:v0.6.69` | 42 | RELEASE | P1 | 2026-12-27T15:43:22Z | sn42 released v0.6.69 |
+| `sn42:scoring_commit:2026-12-27T13:01:35Z` | 42 | SCORING_COMMIT | P1 | 2026-12-27T15:43:22Z | sn42 commit touches scoring: release 0.6.69: the validator's own spot check on a random share of s… |
+| `sn71:scoring_commit:2026-12-27T12:23:10Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T15:43:22Z | sn71 commit touches scoring: Require blinded Chat controls before grading miner improvements |
+| `sn91:scoring_commit:2026-12-27T11:59:51Z` | 91 | SCORING_COMMIT | P1 | 2026-12-27T15:43:22Z | sn91 commit touches scoring: ops(entry-key): pin the validator's entry public key in chain.toml (#… |
 
 ### detail
 
-- **`sn3:scoring_commit:2026-12-27T02:27:26Z`** - sn3 commit touches scoring: SN3: scorer slots only take unscored heads whose predecessor has a cr…
+- **`sn42:release:v0.6.69`** - sn42 released v0.6.69
+  - published 2026-12-27T13:03:56Z (was v0.6.68)
+- **`sn42:scoring_commit:2026-12-27T13:01:35Z`** - sn42 commit touches scoring: release 0.6.69: the validator's own spot check on a random share of s…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:release:v2026.12.26-1135523790`** - sn25 released v2026.12.26-1135523790
-  - published 2026-12-27T06:32:04Z (was v2026.12.25-1134702700)
-- **`sn71:scoring_commit:2026-12-27T07:41:58Z`** - sn71 commit touches scoring: Merge pull request #2368 from leadpoet/codex/sn71-miner-journey-6349
+- **`sn71:scoring_commit:2026-12-27T12:23:10Z`** - sn71 commit touches scoring: Require blinded Chat controls before grading miner improvements
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-27T04:19:13Z`** - sn132 commit touches scoring: Route ZDR overflow to approved same-model miners within shared seat l…
+- **`sn91:scoring_commit:2026-12-27T11:59:51Z`** - sn91 commit touches scoring: ops(entry-key): pin the validator's entry public key in chain.toml (#…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:readme_task_diff:1d3a3d145b81eeb4`** - sn71 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -44,9 +41,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
-| `sn56:scoring_commit:2026-12-20T12:57:32Z` | 56 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn56 commit touches scoring: Roadmap: Affine model compression task (#1558) |
-| `sn71:scoring_commit:2026-12-20T11:11:31Z` | 71 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn71 commit touches scoring: Pin both independently verified vault receipts and reject dummy signa… |
-| `sn116:scoring_commit:2026-12-20T11:14:50Z` | 116 | SCORING_COMMIT | 2026-12-20T14:54:02Z | sn116 commit touches scoring: Dual-Rail fees, miner side: signer gamma_spend op, submitter auto-pre… |
 | `sn28:release:v0.6.19-dev` | 28 | RELEASE | 2026-12-20T19:16:20Z | sn28 released v0.6.19-dev |
 | `sn28:scoring_commit:2026-12-20T18:53:07Z` | 28 | SCORING_COMMIT | 2026-12-20T19:16:20Z | sn28 commit touches scoring: Add a Bedrock Runtime setup checklist for new miners (#536) |
 | `sn90:release:v1.7.1` | 90 | RELEASE | 2026-12-20T19:16:20Z | sn90 released v1.7.1 |
@@ -204,7 +198,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn61:scoring_commit:2026-12-26T23:45:21Z` | 61 | SCORING_COMMIT | 2026-12-27T01:59:47Z | sn61 commit touches scoring: fix: move bot_virus challenge to inactive challenges section |
 | `sn70:release:mech0-routerarena-v5.5` | 70 | RELEASE | 2026-12-27T01:59:47Z | sn70 released mech0-routerarena-v5.5 |
 | `sn71:scoring_commit:2026-12-27T01:10:59Z` | 71 | SCORING_COMMIT | 2026-12-27T01:59:47Z | sn71 commit touches scoring: Index frozen sales offers once per verified study |
-| `sn116:readme_task_diff:ecce92b9785d15d8` | 116 | README_TASK_DIFF | 2026-12-20T14:54:02Z | sn116 README task/scoring sections changed |
+| `sn3:scoring_commit:2026-12-27T02:27:26Z` | 3 | SCORING_COMMIT | 2026-12-27T08:43:00Z | sn3 commit touches scoring: SN3: scorer slots only take unscored heads whose predecessor has a cr… |
+| `sn25:release:v2026.12.26-1135523790` | 25 | RELEASE | 2026-12-27T08:43:00Z | sn25 released v2026.12.26-1135523790 |
+| `sn71:scoring_commit:2026-12-27T07:41:58Z` | 71 | SCORING_COMMIT | 2026-12-27T08:43:00Z | sn71 commit touches scoring: Merge pull request #2368 from leadpoet/codex/sn71-miner-journey-6349 |
+| `sn132:scoring_commit:2026-12-27T04:19:13Z` | 132 | SCORING_COMMIT | 2026-12-27T08:43:00Z | sn132 commit touches scoring: Route ZDR overflow to approved same-model miners within shared seat l… |
 | `sn28:readme_task_diff:2f1aa9c60bdd6fcf` | 28 | README_TASK_DIFF | 2026-12-20T19:16:20Z | sn28 README task/scoring sections changed |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
@@ -220,6 +217,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
+| `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

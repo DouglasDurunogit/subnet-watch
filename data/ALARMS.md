@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-28T00:06:41Z, block 9817662
+# ALARMS - generated 2026-12-28T06:19:35Z, block 9819527
 
-window: first_seen in [2026-12-27T22:52:04Z, 2026-12-28T00:07:04Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-28T05:04:58Z, 2026-12-28T06:19:58Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,33 +9,30 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn3:scoring_commit:2026-12-27T20:21:08Z` | 3 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn3 commit touches scoring: SN3 Run 6: resume epochs stuck in evaluating status after error/restar |
-| `sn25:release:v2026.12.27-1136121590` | 25 | RELEASE | P1 | 2026-12-28T00:07:04Z | sn25 released v2026.12.27-1136121590 |
-| `sn71:scoring_commit:2026-12-27T22:19:36Z` | 71 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn71 commit touches scoring: Merge pull request #2389 from leadpoet/codex/sn71-verify-before-compl… |
-| `sn90:scoring_commit:2026-12-27T22:27:14Z` | 90 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9 |
-| `sn132:scoring_commit:2026-12-27T21:56:37Z` | 132 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro… |
-| `sn142:scoring_commit:2026-12-27T19:22:33Z` | 142 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_… |
-| `sn71:readme_task_diff:1de945264990e30f` | 71 | README_TASK_DIFF | P2 | 2026-12-28T00:07:04Z | sn71 README task/scoring sections changed |
-| `sn90:readme_task_diff:ab453bc453538ce5` | 90 | README_TASK_DIFF | P2 | 2026-12-28T00:07:04Z | sn90 README task/scoring sections changed |
+| `sn51:scoring_commit:2026-12-28T05:01:12Z` | 51 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn51 commit touches scoring: NO-TICKET - [P2] Validator: a file open on an encrypted volume no lon… |
+| `sn56:scoring_commit:2026-12-28T04:51:14Z` | 56 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn56 commit touches scoring: Roadmap: drop the text-task sentences from more archs (#1587) |
+| `sn70:release:validator-v0.17.2` | 70 | RELEASE | P1 | 2026-12-28T06:19:58Z | sn70 released validator-v0.17.2 |
+| `sn70:scoring_commit:2026-12-28T01:32:58Z` | 70 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn70 commit touches scoring: 0.17.2: v6 miners and followers read the public reveal bucket (image-… |
+| `sn71:scoring_commit:2026-12-28T04:03:51Z` | 71 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn71 commit touches scoring: Validate each captured exchange before advancing the expected slot |
+| `sn116:scoring_commit:2026-12-28T00:39:41Z` | 116 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn116 commit touches scoring: brand: consolidate scientific ML & physics validation ownership under… |
+| `sn132:scoring_commit:2026-12-28T01:15:57Z` | 132 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn132 commit touches scoring: Recognize reviewed confirmed verifier failures for temporary vacancy … |
 
 ### detail
 
-- **`sn3:scoring_commit:2026-12-27T20:21:08Z`** - sn3 commit touches scoring: SN3 Run 6: resume epochs stuck in evaluating status after error/restar
+- **`sn51:scoring_commit:2026-12-28T05:01:12Z`** - sn51 commit touches scoring: NO-TICKET - [P2] Validator: a file open on an encrypted volume no lon…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:release:v2026.12.27-1136121590`** - sn25 released v2026.12.27-1136121590
-  - published 2026-12-27T23:08:08Z (was v2026.12.26-1135523790)
-- **`sn71:scoring_commit:2026-12-27T22:19:36Z`** - sn71 commit touches scoring: Merge pull request #2389 from leadpoet/codex/sn71-verify-before-compl…
+- **`sn56:scoring_commit:2026-12-28T04:51:14Z`** - sn56 commit touches scoring: Roadmap: drop the text-task sentences from more archs (#1587)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn90:scoring_commit:2026-12-27T22:27:14Z`** - sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9
+- **`sn70:release:validator-v0.17.2`** - sn70 released validator-v0.17.2
+  - published 2026-12-28T01:38:54Z (was mech0-routerarena-v5.5)
+- **`sn70:scoring_commit:2026-12-28T01:32:58Z`** - sn70 commit touches scoring: 0.17.2: v6 miners and followers read the public reveal bucket (image-…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-27T21:56:37Z`** - sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro…
+- **`sn71:scoring_commit:2026-12-28T04:03:51Z`** - sn71 commit touches scoring: Validate each captured exchange before advancing the expected slot
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn142:scoring_commit:2026-12-27T19:22:33Z`** - sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_…
+- **`sn116:scoring_commit:2026-12-28T00:39:41Z`** - sn116 commit touches scoring: brand: consolidate scientific ML & physics validation ownership under…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:readme_task_diff:1de945264990e30f`** - sn71 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn90:readme_task_diff:ab453bc453538ce5`** - sn90 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn132:scoring_commit:2026-12-28T01:15:57Z`** - sn132 commit touches scoring: Recognize reviewed confirmed verifier failures for temporary vacancy …
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -53,10 +50,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
-| `sn8:scoring_commit:2026-12-20T07:14:57Z` | 8 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn8 commit touches scoring: Read miners' burns on the collateral node first, and on the archive n… |
-| `sn51:scoring_commit:2026-12-21T01:10:11Z` | 51 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn51 commit touches scoring: DAH-8464: validator keeps saved check measurements across a restart (… |
-| `sn56:scoring_commit:2026-12-21T01:17:32Z` | 56 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn56 commit touches scoring: Boss round: release the next task 10 min into an evaluation; cancel t… |
-| `sn132:scoring_commit:2026-12-21T01:34:14Z` | 132 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn132 commit touches scoring: Open verified DeepSeek traffic and start a seven-day Open roster laun… |
 | `sn51:scoring_commit:2026-12-21T05:50:05Z` | 51 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn51 commit touches scoring: Validator: log the task time left as each all-cards proof starts (#285 |
 | `sn56:scoring_commit:2026-12-21T07:15:47Z` | 56 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn56 commit touches scoring: Roadmap: Affine compression task to testing (#1565) |
 | `sn70:release:validator-v0.16.2` | 70 | RELEASE | 2026-12-21T07:57:14Z | sn70 released validator-v0.16.2 |
@@ -217,6 +210,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:scoring_commit:2026-12-27T19:01:18Z` | 76 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn76 commit touches scoring: release: v0.0.8 — sync 2026-12-27.1 (sha256:7148cdbb) Go 302 verifier… |
 | `sn81:scoring_commit:2026-12-27T17:49:40Z` | 81 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn81 commit touches scoring: feat(market): the cheapest miners that finish on time come first |
 | `sn120:scoring_commit:2026-12-27T17:26:56Z` | 120 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn120 commit touches scoring: Show projected training rewards per day and settled earnings this run |
+| `sn3:scoring_commit:2026-12-27T20:21:08Z` | 3 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn3 commit touches scoring: SN3 Run 6: resume epochs stuck in evaluating status after error/restar |
+| `sn25:release:v2026.12.27-1136121590` | 25 | RELEASE | 2026-12-28T00:07:04Z | sn25 released v2026.12.27-1136121590 |
+| `sn71:scoring_commit:2026-12-27T22:19:36Z` | 71 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn71 commit touches scoring: Merge pull request #2389 from leadpoet/codex/sn71-verify-before-compl… |
+| `sn90:scoring_commit:2026-12-27T22:27:14Z` | 90 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9 |
+| `sn132:scoring_commit:2026-12-27T21:56:37Z` | 132 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro… |
+| `sn142:scoring_commit:2026-12-27T19:22:33Z` | 142 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_… |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
 | `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
@@ -233,6 +232,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 | `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
 | `sn120:readme_task_diff:6bc9d9cc4385c9f4` | 120 | README_TASK_DIFF | 2026-12-27T20:08:47Z | sn120 README task/scoring sections changed |
+| `sn71:readme_task_diff:1de945264990e30f` | 71 | README_TASK_DIFF | 2026-12-28T00:07:04Z | sn71 README task/scoring sections changed |
+| `sn90:readme_task_diff:ab453bc453538ce5` | 90 | README_TASK_DIFF | 2026-12-28T00:07:04Z | sn90 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

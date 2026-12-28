@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-28T06:19:35Z, block 9819527
+# ALARMS - generated 2026-12-28T17:04:26Z, block 9822751
 
-window: first_seen in [2026-12-28T05:04:58Z, 2026-12-28T06:19:58Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-28T15:49:55Z, 2026-12-28T17:04:55Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,66 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn51:scoring_commit:2026-12-28T05:01:12Z` | 51 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn51 commit touches scoring: NO-TICKET - [P2] Validator: a file open on an encrypted volume no lon… |
-| `sn56:scoring_commit:2026-12-28T04:51:14Z` | 56 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn56 commit touches scoring: Roadmap: drop the text-task sentences from more archs (#1587) |
-| `sn70:release:validator-v0.17.2` | 70 | RELEASE | P1 | 2026-12-28T06:19:58Z | sn70 released validator-v0.17.2 |
-| `sn70:scoring_commit:2026-12-28T01:32:58Z` | 70 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn70 commit touches scoring: 0.17.2: v6 miners and followers read the public reveal bucket (image-… |
-| `sn71:scoring_commit:2026-12-28T04:03:51Z` | 71 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn71 commit touches scoring: Validate each captured exchange before advancing the expected slot |
-| `sn116:scoring_commit:2026-12-28T00:39:41Z` | 116 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn116 commit touches scoring: brand: consolidate scientific ML & physics validation ownership under… |
-| `sn132:scoring_commit:2026-12-28T01:15:57Z` | 132 | SCORING_COMMIT | P1 | 2026-12-28T06:19:58Z | sn132 commit touches scoring: Recognize reviewed confirmed verifier failures for temporary vacancy … |
+| `sn93:burn_drop:0.020` | 93 | BURN_DROP | P0 | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
+| `sn21:scoring_commit:2026-12-28T13:39:14Z` | 21 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn21 commit touches scoring: docs(rewards): the operator-run miners are UIDs 56, 57 and 221 |
+| `sn25:scoring_commit:2026-12-28T09:47:33Z` | 25 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn25 commit touches scoring: The validator's authentication and proof tests wait for what they chec |
+| `sn42:scoring_commit:2026-12-28T16:44:15Z` | 42 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn42 commit touches scoring: docs: miner docs and reference prompts for Watt language 0.35 and the… |
+| `sn51:release:miner-v1.014` | 51 | RELEASE | P1 | 2026-12-28T17:04:55Z | sn51 released miner-v1.014 |
+| `sn51:scoring_commit:2026-12-28T08:27:25Z` | 51 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn51 commit touches scoring: DAH-9023 - [P2] Validator: a good node keeps its score, its result an… |
+| `sn56:scoring_commit:2026-12-28T10:25:43Z` | 56 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn56 commit touches scoring: Miner docs: current validator hotkey (#1590) |
+| `sn67:scoring_commit:2026-12-28T02:27:42Z` | 67 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261228.post2 |
+| `sn71:scoring_commit:2026-12-28T16:28:11Z` | 71 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn71 commit touches scoring: Bind 1252 to its original batch and verify private requests behind th… |
+| `sn76:release:v0.0.9 — Non-fatal verifying progress he` | 76 | RELEASE | P1 | 2026-12-28T17:04:55Z | sn76 released v0.0.9 — Non-fatal verifying progress heartbeats |
+| `sn76:scoring_commit:2026-12-28T16:48:45Z` | 76 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn76 commit touches scoring: release: v0.0.9 — make renew=False verifying progress heartbeats retr… |
+| `sn81:scoring_commit:2026-12-28T14:15:35Z` | 81 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn81 commit touches scoring: fix(market): one engine counts once, whatever its keys; the base task… |
+| `sn90:scoring_commit:2026-12-28T12:21:03Z` | 90 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn90 commit touches scoring: docs: correct the validator, release and attestation texts (#94) |
+| `sn91:scoring_commit:2026-12-28T11:19:38Z` | 91 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn91 commit touches scoring: scoring: treat near-zero-target channels as zero-target (owner 2026-1… |
+| `sn97:scoring_commit:2026-12-28T15:32:12Z` | 97 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn97 commit touches scoring: feat(web): a Models page; benchmark scores show their run-to-run sprea |
+| `sn116:scoring_commit:2026-12-28T12:08:23Z` | 116 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn116 commit touches scoring: Tests: acceptance tests for the three new challenges |
+| `sn120:scoring_commit:2026-12-28T14:04:59Z` | 120 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn120 commit touches scoring: SN120 sync: exclude withdrawn (quality-rejected) tasks from new round… |
+| `sn129:scoring_commit:2026-12-28T10:34:17Z` | 129 | SCORING_COMMIT | P1 | 2026-12-28T17:04:55Z | sn129 commit touches scoring: Score schema extraction with the pinned ExtractBench code |
+| `sn116:readme_task_diff:8ce441653689211c` | 116 | README_TASK_DIFF | P2 | 2026-12-28T17:04:55Z | sn116 README task/scoring sections changed |
 
 ### detail
 
-- **`sn51:scoring_commit:2026-12-28T05:01:12Z`** - sn51 commit touches scoring: NO-TICKET - [P2] Validator: a file open on an encrypted volume no lon…
+- **`sn93:burn_drop:0.020`** - sn93 burn fell 1.000 -> 0.020 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn21:scoring_commit:2026-12-28T13:39:14Z`** - sn21 commit touches scoring: docs(rewards): the operator-run miners are UIDs 56, 57 and 221
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-28T04:51:14Z`** - sn56 commit touches scoring: Roadmap: drop the text-task sentences from more archs (#1587)
+- **`sn25:scoring_commit:2026-12-28T09:47:33Z`** - sn25 commit touches scoring: The validator's authentication and proof tests wait for what they chec
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn70:release:validator-v0.17.2`** - sn70 released validator-v0.17.2
-  - published 2026-12-28T01:38:54Z (was mech0-routerarena-v5.5)
-- **`sn70:scoring_commit:2026-12-28T01:32:58Z`** - sn70 commit touches scoring: 0.17.2: v6 miners and followers read the public reveal bucket (image-…
+- **`sn42:scoring_commit:2026-12-28T16:44:15Z`** - sn42 commit touches scoring: docs: miner docs and reference prompts for Watt language 0.35 and the…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-28T04:03:51Z`** - sn71 commit touches scoring: Validate each captured exchange before advancing the expected slot
+- **`sn51:release:miner-v1.014`** - sn51 released miner-v1.014
+  - published 2026-12-28T10:31:39Z (was executor-v1.234)
+- **`sn51:scoring_commit:2026-12-28T08:27:25Z`** - sn51 commit touches scoring: DAH-9023 - [P2] Validator: a good node keeps its score, its result an…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-28T00:39:41Z`** - sn116 commit touches scoring: brand: consolidate scientific ML & physics validation ownership under…
+- **`sn56:scoring_commit:2026-12-28T10:25:43Z`** - sn56 commit touches scoring: Miner docs: current validator hotkey (#1590)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-28T01:15:57Z`** - sn132 commit touches scoring: Recognize reviewed confirmed verifier failures for temporary vacancy …
+- **`sn67:scoring_commit:2026-12-28T02:27:42Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261228.post2
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn71:scoring_commit:2026-12-28T16:28:11Z`** - sn71 commit touches scoring: Bind 1252 to its original batch and verify private requests behind th…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn76:release:v0.0.9 — Non-fatal verifying progress he`** - sn76 released v0.0.9 — Non-fatal verifying progress heartbeats
+  - published 2026-12-28T16:48:49Z (was ormas-subnet v0.0.8)
+- **`sn76:scoring_commit:2026-12-28T16:48:45Z`** - sn76 commit touches scoring: release: v0.0.9 — make renew=False verifying progress heartbeats retr…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn81:scoring_commit:2026-12-28T14:15:35Z`** - sn81 commit touches scoring: fix(market): one engine counts once, whatever its keys; the base task…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn90:scoring_commit:2026-12-28T12:21:03Z`** - sn90 commit touches scoring: docs: correct the validator, release and attestation texts (#94)
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn91:scoring_commit:2026-12-28T11:19:38Z`** - sn91 commit touches scoring: scoring: treat near-zero-target channels as zero-target (owner 2026-1…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn97:scoring_commit:2026-12-28T15:32:12Z`** - sn97 commit touches scoring: feat(web): a Models page; benchmark scores show their run-to-run sprea
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:scoring_commit:2026-12-28T12:08:23Z`** - sn116 commit touches scoring: Tests: acceptance tests for the three new challenges
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn120:scoring_commit:2026-12-28T14:04:59Z`** - sn120 commit touches scoring: SN120 sync: exclude withdrawn (quality-rejected) tasks from new round…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn129:scoring_commit:2026-12-28T10:34:17Z`** - sn129 commit touches scoring: Score schema extraction with the pinned ExtractBench code
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:readme_task_diff:8ce441653689211c`** - sn116 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -50,11 +86,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
-| `sn51:scoring_commit:2026-12-21T05:50:05Z` | 51 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn51 commit touches scoring: Validator: log the task time left as each all-cards proof starts (#285 |
-| `sn56:scoring_commit:2026-12-21T07:15:47Z` | 56 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn56 commit touches scoring: Roadmap: Affine compression task to testing (#1565) |
-| `sn70:release:validator-v0.16.2` | 70 | RELEASE | 2026-12-21T07:57:14Z | sn70 released validator-v0.16.2 |
-| `sn70:scoring_commit:2026-12-21T03:41:41Z` | 70 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn70 commit touches scoring: v0.16.2: version bump (miner image + validators: cold-start fix, #261) |
-| `sn71:scoring_commit:2026-12-21T05:35:23Z` | 71 | SCORING_COMMIT | 2026-12-21T07:57:14Z | sn71 commit touches scoring: Verify installed Astra size references separately on migration recheck |
 | `sn28:release:v0.6.20-dev` | 28 | RELEASE | 2026-12-21T17:51:27Z | sn28 released v0.6.20-dev |
 | `sn28:scoring_commit:2026-12-21T16:37:46Z` | 28 | SCORING_COMMIT | 2026-12-21T17:51:27Z | sn28 commit touches scoring: Validate Bedrock stream usage and share SSE framing and JSON rewritin… |
 | `sn42:release:v0.6.64` | 42 | RELEASE | 2026-12-21T17:51:27Z | sn42 released v0.6.64 |
@@ -216,6 +247,13 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn90:scoring_commit:2026-12-27T22:27:14Z` | 90 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9 |
 | `sn132:scoring_commit:2026-12-27T21:56:37Z` | 132 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro… |
 | `sn142:scoring_commit:2026-12-27T19:22:33Z` | 142 | SCORING_COMMIT | 2026-12-28T00:07:04Z | sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_… |
+| `sn51:scoring_commit:2026-12-28T05:01:12Z` | 51 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn51 commit touches scoring: NO-TICKET - [P2] Validator: a file open on an encrypted volume no lon… |
+| `sn56:scoring_commit:2026-12-28T04:51:14Z` | 56 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn56 commit touches scoring: Roadmap: drop the text-task sentences from more archs (#1587) |
+| `sn70:release:validator-v0.17.2` | 70 | RELEASE | 2026-12-28T06:19:58Z | sn70 released validator-v0.17.2 |
+| `sn70:scoring_commit:2026-12-28T01:32:58Z` | 70 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn70 commit touches scoring: 0.17.2: v6 miners and followers read the public reveal bucket (image-… |
+| `sn71:scoring_commit:2026-12-28T04:03:51Z` | 71 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn71 commit touches scoring: Validate each captured exchange before advancing the expected slot |
+| `sn116:scoring_commit:2026-12-28T00:39:41Z` | 116 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn116 commit touches scoring: brand: consolidate scientific ML & physics validation ownership under… |
+| `sn132:scoring_commit:2026-12-28T01:15:57Z` | 132 | SCORING_COMMIT | 2026-12-28T06:19:58Z | sn132 commit touches scoring: Recognize reviewed confirmed verifier failures for temporary vacancy … |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
 | `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |

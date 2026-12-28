@@ -1,24 +1,24 @@
 # sn3 - Teutonic (γ)
 
-snapshot_utc: 2026-12-27T20:08:21Z  |  block: 9816471  |  row_status: ok
+snapshot_utc: 2026-12-28T00:06:41Z  |  block: 9817662  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
 - registration cost: 0.0 TAO (0.0 USD), open=True
-- tempo: 360.0  |  max_uids: 2500  |  active: 26  |  free: 1155
-- subnet age: 784.8 days  |  registered at block 4165565
+- tempo: 360.0  |  max_uids: 2500  |  active: 27  |  free: 1151
+- subnet age: 785.0 days  |  registered at block 4165565
 - weights_version: 2000  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 3227.4705882066264** (uid 273) <- the only figure quotable as achievable
-- median_miner_usd_day: 34.70093887350786
-- top_miner_usd_day: 3227.4705882066264 (uid 273, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 2318.6645922920206** (uid 275) <- the only figure quotable as achievable
+- median_miner_usd_day: 9.424082815836508
+- top_miner_usd_day: 2318.6645922920206 (uid 275, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 19  |  gini: 0.8429841163749474  |  top1_share: 0.6956163379937724  |  top10_share: 0.9824622992856706
+- earners: 20  |  gini: 0.8551728611768297  |  top1_share: 0.5201251621766008  |  top10_share: 0.9930702892467373
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -28,21 +28,21 @@ snapshot_utc: 2026-12-27T20:08:21Z  |  block: 9816471  |  row_status: ok
 - status: **ok** 
 - README: 5802 bytes, sha 6a0b5f4b0df2fc79
 - latest release: (none) 
-- last commit: 2026-12-27T19:47:13Z
-- scoring-related commit: SN3 Run 6: restore full validator.py with STREAM_RUNS_INDEX_KEY constant 2026-12-27T19:41:20Z
+- last commit: 2026-12-27T21:33:30Z
+- scoring-related commit: SN3 Run 6: resume epochs stuck in evaluating status after error/restart 2026-12-27T20:21:08Z
 
 ## Resources
 
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 26.4818 USD/day  |  payback on registration: 0.0 days
+- net margin: 1.2049 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 58.9 (rank 12), confidence 0.85 - hardware requirement unknown
-- components: income 13.09 / freshness 35.0 / resource 11.25 / registration 10.0
+- score: 50.5 (rank 22), confidence 0.85 - hardware requirement unknown
+- components: income 3.12 / freshness 35.0 / resource 11.25 / registration 10.0
 - freshness basis: SCORING_COMMIT 0.0d ago
 
 ## On-chain description

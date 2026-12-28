@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-27T20:08:21Z, block 9816471
+# ALARMS - generated 2026-12-28T00:06:41Z, block 9817662
 
-window: first_seen in [2026-12-27T18:53:47Z, 2026-12-27T20:08:47Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-27T22:52:04Z, 2026-12-28T00:07:04Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,32 +9,32 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | P0 | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
-| `sn3:scoring_commit:2026-12-27T19:41:20Z` | 3 | SCORING_COMMIT | P1 | 2026-12-27T20:08:47Z | sn3 commit touches scoring: SN3 Run 6: restore full validator.py with STREAM_RUNS_INDEX_KEY consta |
-| `sn71:scoring_commit:2026-12-27T18:00:48Z` | 71 | SCORING_COMMIT | P1 | 2026-12-27T20:08:47Z | sn71 commit touches scoring: Verify every Arena participant at the challenger cap |
-| `sn76:release:ormas-subnet v0.0.8` | 76 | RELEASE | P1 | 2026-12-27T20:08:47Z | sn76 released ormas-subnet v0.0.8 |
-| `sn76:scoring_commit:2026-12-27T19:01:18Z` | 76 | SCORING_COMMIT | P1 | 2026-12-27T20:08:47Z | sn76 commit touches scoring: release: v0.0.8 — sync 2026-12-27.1 (sha256:7148cdbb) Go 302 verifier… |
-| `sn81:scoring_commit:2026-12-27T17:49:40Z` | 81 | SCORING_COMMIT | P1 | 2026-12-27T20:08:47Z | sn81 commit touches scoring: feat(market): the cheapest miners that finish on time come first |
-| `sn120:scoring_commit:2026-12-27T17:26:56Z` | 120 | SCORING_COMMIT | P1 | 2026-12-27T20:08:47Z | sn120 commit touches scoring: Show projected training rewards per day and settled earnings this run |
-| `sn120:readme_task_diff:6bc9d9cc4385c9f4` | 120 | README_TASK_DIFF | P2 | 2026-12-27T20:08:47Z | sn120 README task/scoring sections changed |
+| `sn3:scoring_commit:2026-12-27T20:21:08Z` | 3 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn3 commit touches scoring: SN3 Run 6: resume epochs stuck in evaluating status after error/restar |
+| `sn25:release:v2026.12.27-1136121590` | 25 | RELEASE | P1 | 2026-12-28T00:07:04Z | sn25 released v2026.12.27-1136121590 |
+| `sn71:scoring_commit:2026-12-27T22:19:36Z` | 71 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn71 commit touches scoring: Merge pull request #2389 from leadpoet/codex/sn71-verify-before-compl… |
+| `sn90:scoring_commit:2026-12-27T22:27:14Z` | 90 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9 |
+| `sn132:scoring_commit:2026-12-27T21:56:37Z` | 132 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro… |
+| `sn142:scoring_commit:2026-12-27T19:22:33Z` | 142 | SCORING_COMMIT | P1 | 2026-12-28T00:07:04Z | sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_… |
+| `sn71:readme_task_diff:1de945264990e30f` | 71 | README_TASK_DIFF | P2 | 2026-12-28T00:07:04Z | sn71 README task/scoring sections changed |
+| `sn90:readme_task_diff:ab453bc453538ce5` | 90 | README_TASK_DIFF | P2 | 2026-12-28T00:07:04Z | sn90 README task/scoring sections changed |
 
 ### detail
 
-- **`sn145:new_subnet:b9816471`** - NEW SUBNET sn145 "glagolitic_djerv" first seen
-  - burn=0.0 reg=0.311962303 TAO repo=NONE
-- **`sn3:scoring_commit:2026-12-27T19:41:20Z`** - sn3 commit touches scoring: SN3 Run 6: restore full validator.py with STREAM_RUNS_INDEX_KEY consta
+- **`sn3:scoring_commit:2026-12-27T20:21:08Z`** - sn3 commit touches scoring: SN3 Run 6: resume epochs stuck in evaluating status after error/restar
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-27T18:00:48Z`** - sn71 commit touches scoring: Verify every Arena participant at the challenger cap
+- **`sn25:release:v2026.12.27-1136121590`** - sn25 released v2026.12.27-1136121590
+  - published 2026-12-27T23:08:08Z (was v2026.12.26-1135523790)
+- **`sn71:scoring_commit:2026-12-27T22:19:36Z`** - sn71 commit touches scoring: Merge pull request #2389 from leadpoet/codex/sn71-verify-before-compl…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn76:release:ormas-subnet v0.0.8`** - sn76 released ormas-subnet v0.0.8
-  - published 2026-12-27T19:01:22Z (was External Nitro host kit 0.0.19.4 (b604c8740b00))
-- **`sn76:scoring_commit:2026-12-27T19:01:18Z`** - sn76 commit touches scoring: release: v0.0.8 — sync 2026-12-27.1 (sha256:7148cdbb) Go 302 verifier…
+- **`sn90:scoring_commit:2026-12-27T22:27:14Z`** - sn90 commit touches scoring: docs(subnet): shorten the tokenomics page and the validator README (#9
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-27T17:49:40Z`** - sn81 commit touches scoring: feat(market): the cheapest miners that finish on time come first
+- **`sn132:scoring_commit:2026-12-27T21:56:37Z`** - sn132 commit touches scoring: Diversify Qwen3.8 verifier pairs and require blind controls for narro…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-27T17:26:56Z`** - sn120 commit touches scoring: Show projected training rewards per day and settled earnings this run
+- **`sn142:scoring_commit:2026-12-27T19:22:33Z`** - sn142 commit touches scoring: fix(scoring): enforce clinical_overtake_quality_only inside overtake_…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:readme_task_diff:6bc9d9cc4385c9f4`** - sn120 README task/scoring sections changed
+- **`sn71:readme_task_diff:1de945264990e30f`** - sn71 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn90:readme_task_diff:ab453bc453538ce5`** - sn90 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -52,9 +52,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
-| `sn25:release:v2026.12.20-1129941130` | 25 | RELEASE | 2026-12-20T22:39:22Z | sn25 released v2026.12.20-1129941130 |
-| `sn71:scoring_commit:2026-12-20T20:03:38Z` | 71 | SCORING_COMMIT | 2026-12-20T22:39:22Z | sn71 commit touches scoring: Validate each predecessor ID and check the expanded roster in PostgreS |
-| `sn90:scoring_commit:2026-12-20T19:39:59Z` | 90 | SCORING_COMMIT | 2026-12-20T22:39:22Z | sn90 commit touches scoring: docs(tokenomics): name no miner operator in the corporate structure (… |
+| `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn8:scoring_commit:2026-12-20T07:14:57Z` | 8 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn8 commit touches scoring: Read miners' burns on the collateral node first, and on the archive n… |
 | `sn51:scoring_commit:2026-12-21T01:10:11Z` | 51 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn51 commit touches scoring: DAH-8464: validator keeps saved check measurements across a restart (… |
 | `sn56:scoring_commit:2026-12-21T01:17:32Z` | 56 | SCORING_COMMIT | 2026-12-21T01:36:10Z | sn56 commit touches scoring: Boss round: release the next task 10 min into an evaluation; cancel t… |
@@ -213,6 +211,12 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn42:scoring_commit:2026-12-27T13:01:35Z` | 42 | SCORING_COMMIT | 2026-12-27T15:43:22Z | sn42 commit touches scoring: release 0.6.69: the validator's own spot check on a random share of s… |
 | `sn71:scoring_commit:2026-12-27T12:23:10Z` | 71 | SCORING_COMMIT | 2026-12-27T15:43:22Z | sn71 commit touches scoring: Require blinded Chat controls before grading miner improvements |
 | `sn91:scoring_commit:2026-12-27T11:59:51Z` | 91 | SCORING_COMMIT | 2026-12-27T15:43:22Z | sn91 commit touches scoring: ops(entry-key): pin the validator's entry public key in chain.toml (#… |
+| `sn3:scoring_commit:2026-12-27T19:41:20Z` | 3 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn3 commit touches scoring: SN3 Run 6: restore full validator.py with STREAM_RUNS_INDEX_KEY consta |
+| `sn71:scoring_commit:2026-12-27T18:00:48Z` | 71 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn71 commit touches scoring: Verify every Arena participant at the challenger cap |
+| `sn76:release:ormas-subnet v0.0.8` | 76 | RELEASE | 2026-12-27T20:08:47Z | sn76 released ormas-subnet v0.0.8 |
+| `sn76:scoring_commit:2026-12-27T19:01:18Z` | 76 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn76 commit touches scoring: release: v0.0.8 — sync 2026-12-27.1 (sha256:7148cdbb) Go 302 verifier… |
+| `sn81:scoring_commit:2026-12-27T17:49:40Z` | 81 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn81 commit touches scoring: feat(market): the cheapest miners that finish on time come first |
+| `sn120:scoring_commit:2026-12-27T17:26:56Z` | 120 | SCORING_COMMIT | 2026-12-27T20:08:47Z | sn120 commit touches scoring: Show projected training rewards per day and settled earnings this run |
 | `sn91:readme_task_diff:5797517eb10827bf` | 91 | README_TASK_DIFF | 2026-12-21T17:51:27Z | sn91 README task/scoring sections changed |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
 | `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
@@ -228,6 +232,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 | `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
+| `sn120:readme_task_diff:6bc9d9cc4385c9f4` | 120 | README_TASK_DIFF | 2026-12-27T20:08:47Z | sn120 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

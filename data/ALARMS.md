@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-29T01:02:54Z, block 9825143
+# ALARMS - generated 2026-12-29T08:14:33Z, block 9827302
 
-window: first_seen in [2026-12-28T23:48:20Z, 2026-12-29T01:03:20Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-29T06:59:58Z, 2026-12-29T08:14:58Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,60 +9,35 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn3:scoring_commit:2026-12-28T18:24:39Z` | 3 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn3 commit touches scoring: run-0007: token-level Fisher Gram-matrix joint merge & scoring + Run … |
-| `sn25:release:v2026.12.28-1136907510` | 25 | RELEASE | P1 | 2026-12-29T01:03:20Z | sn25 released v2026.12.28-1136907510 |
-| `sn25:scoring_commit:2026-12-28T09:49:44Z` | 25 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn25 commit touches scoring: Merge main: The validator's authentication and proof tests wait for w… |
-| `sn28:release:v0.6.24` | 28 | RELEASE | P1 | 2026-12-29T01:03:20Z | sn28 released v0.6.24 |
-| `sn39:scoring_commit:2026-12-28T19:03:18Z` | 39 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn39 commit touches scoring: document the seven-day skill reward |
-| `sn71:scoring_commit:2026-12-28T20:20:24Z` | 71 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn71 commit touches scoring: Explain how Gavin and Pranav verify Arena experiment registration acce |
-| `sn81:scoring_commit:2026-12-28T17:22:08Z` | 81 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn81 commit touches scoring: fix(market): a customer's job needs no room; the base task fills it |
-| `sn116:scoring_commit:2026-12-28T18:49:49Z` | 116 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn116 commit touches scoring: Dashboard: the actuator flow list shows a closed challenge's step onl… |
-| `sn120:scoring_commit:2026-12-28T18:24:04Z` | 120 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn120 commit touches scoring: Live: match the dashboard to the 1/k_t rarity scoring rule |
-| `sn128:scoring_commit:2026-12-28T19:00:25Z` | 128 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn128 commit touches scoring: Merge branch 'main' of https://github.com/byteleapai/byteleap-Miner |
-| `sn132:scoring_commit:2026-12-28T19:52:10Z` | 132 | SCORING_COMMIT | P1 | 2026-12-29T01:03:20Z | sn132 commit touches scoring: Bound SSH hardware reports and isolate verification from gateway traff |
-| `sn37:readme_task_diff:48afae84bdc8c890` | 37 | README_TASK_DIFF | P2 | 2026-12-29T01:03:20Z | sn37 README task/scoring sections changed |
-| `sn39:readme_task_diff:299758c031f52c4d` | 39 | README_TASK_DIFF | P2 | 2026-12-29T01:03:20Z | sn39 README task/scoring sections changed |
-| `sn116:readme_task_diff:25e3dbe440495bfe` | 116 | README_TASK_DIFF | P2 | 2026-12-29T01:03:20Z | sn116 README task/scoring sections changed |
-| `sn128:readme_task_diff:6bcfd7e50caa0494` | 128 | README_TASK_DIFF | P2 | 2026-12-29T01:03:20Z | sn128 README task/scoring sections changed |
+| `sn51:release:executor-v1.239` | 51 | RELEASE | P1 | 2026-12-29T08:14:58Z | sn51 released executor-v1.239 |
+| `sn51:scoring_commit:2026-12-29T06:40:27Z` | 51 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn51 commit touches scoring: DAH-9022 - [P4] Validator: a rented pod keeps its data, its login and… |
+| `sn67:scoring_commit:2026-12-29T06:41:07Z` | 67 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261229.post2 |
+| `sn71:scoring_commit:2026-12-29T07:21:15Z` | 71 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn71 commit touches scoring: Bind the 1315 evaluation to one original user message and a plain let… |
+| `sn91:scoring_commit:2026-12-29T07:06:07Z` | 91 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn91 commit touches scoring: disguise scoring: pre-enforce fixes (dry-run bugs, target leakage, ow… |
+| `sn120:scoring_commit:2026-12-29T02:07:00Z` | 120 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn120 commit touches scoring: SN120 sync: pooled z^2 miner weights with rarity-ledger fallback |
+| `sn132:scoring_commit:2026-12-29T05:03:28Z` | 132 | SCORING_COMMIT | P1 | 2026-12-29T08:14:58Z | sn132 commit touches scoring: Validate, normalize and moderate bounded free images before verified … |
 
 ### detail
 
-- **`sn3:scoring_commit:2026-12-28T18:24:39Z`** - sn3 commit touches scoring: run-0007: token-level Fisher Gram-matrix joint merge & scoring + Run …
+- **`sn51:release:executor-v1.239`** - sn51 released executor-v1.239
+  - published 2026-12-29T07:57:36Z (was miner-v1.014)
+- **`sn51:scoring_commit:2026-12-29T06:40:27Z`** - sn51 commit touches scoring: DAH-9022 - [P4] Validator: a rented pod keeps its data, its login and…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:release:v2026.12.28-1136907510`** - sn25 released v2026.12.28-1136907510
-  - published 2026-12-28T21:08:30Z (was v2026.12.27-1136121590)
-- **`sn25:scoring_commit:2026-12-28T09:49:44Z`** - sn25 commit touches scoring: Merge main: The validator's authentication and proof tests wait for w…
+- **`sn67:scoring_commit:2026-12-29T06:41:07Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261229.post2
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn28:release:v0.6.24`** - sn28 released v0.6.24
-  - published 2026-12-28T19:35:11Z (was v0.6.23)
-- **`sn39:scoring_commit:2026-12-28T19:03:18Z`** - sn39 commit touches scoring: document the seven-day skill reward
+- **`sn71:scoring_commit:2026-12-29T07:21:15Z`** - sn71 commit touches scoring: Bind the 1315 evaluation to one original user message and a plain let…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-28T20:20:24Z`** - sn71 commit touches scoring: Explain how Gavin and Pranav verify Arena experiment registration acce
+- **`sn91:scoring_commit:2026-12-29T07:06:07Z`** - sn91 commit touches scoring: disguise scoring: pre-enforce fixes (dry-run bugs, target leakage, ow…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn81:scoring_commit:2026-12-28T17:22:08Z`** - sn81 commit touches scoring: fix(market): a customer's job needs no room; the base task fills it
+- **`sn120:scoring_commit:2026-12-29T02:07:00Z`** - sn120 commit touches scoring: SN120 sync: pooled z^2 miner weights with rarity-ledger fallback
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:scoring_commit:2026-12-28T18:49:49Z`** - sn116 commit touches scoring: Dashboard: the actuator flow list shows a closed challenge's step onl…
+- **`sn132:scoring_commit:2026-12-29T05:03:28Z`** - sn132 commit touches scoring: Validate, normalize and moderate bounded free images before verified …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-28T18:24:04Z`** - sn120 commit touches scoring: Live: match the dashboard to the 1/k_t rarity scoring rule
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn128:scoring_commit:2026-12-28T19:00:25Z`** - sn128 commit touches scoring: Merge branch 'main' of https://github.com/byteleapai/byteleap-Miner
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-28T19:52:10Z`** - sn132 commit touches scoring: Bound SSH hardware reports and isolate verification from gateway traff
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn37:readme_task_diff:48afae84bdc8c890`** - sn37 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn39:readme_task_diff:299758c031f52c4d`** - sn39 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn116:readme_task_diff:25e3dbe440495bfe`** - sn116 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn128:readme_task_diff:6bcfd7e50caa0494`** - sn128 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn126:burn_drop:0.900` | 126 | BURN_DROP | 2026-12-22T06:57:52Z | sn126 burn fell 1.000 -> 0.900 - miners can earn again |
 | `sn46:burn_drop:0.593` | 46 | BURN_DROP | 2026-12-22T14:56:30Z | sn46 burn fell 0.999 -> 0.593 - miners can earn again |
 | `sn71:burn_drop:0.967` | 71 | BURN_DROP | 2026-12-22T14:56:30Z | sn71 burn fell 0.998 -> 0.967 - miners can earn again |
 | `sn140:burn_drop:0.637` | 140 | BURN_DROP | 2026-12-22T14:56:30Z | sn140 burn fell 1.000 -> 0.637 - miners can earn again |
@@ -74,12 +49,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn93:burn_drop:0.020` | 93 | BURN_DROP | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
-| `sn8:scoring_commit:2026-12-22T02:57:30Z` | 8 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn8 commit touches scoring: Update Miner Cap (#1023) |
-| `sn51:release:executor-v1.221` | 51 | RELEASE | 2026-12-22T06:57:52Z | sn51 released executor-v1.221 |
-| `sn51:scoring_commit:2026-12-22T06:40:35Z` | 51 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn51 commit touches scoring: DAH-8593, validator: Secure floor is 0.8x Default Job earnings, Spot … |
-| `sn56:scoring_commit:2026-12-22T02:02:02Z` | 56 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn56 commit touches scoring: Roadmap: link the Affine task prize PR (#1578) |
-| `sn71:scoring_commit:2026-12-22T03:03:21Z` | 71 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn71 commit touches scoring: Validate facility source packets against assigned requests in every sl |
-| `sn132:scoring_commit:2026-12-22T01:15:20Z` | 132 | SCORING_COMMIT | 2026-12-22T06:57:52Z | sn132 commit touches scoring: Protect active GPU proofs and Open-to-ZDR challenges; corroborate sha… |
 | `sn51:release:executor-v1.223` | 51 | RELEASE | 2026-12-22T14:56:30Z | sn51 released executor-v1.223 |
 | `sn51:scoring_commit:2026-12-22T11:11:16Z` | 51 | SCORING_COMMIT | 2026-12-22T14:56:30Z | sn51 commit touches scoring: DAH-8556 - [P4] Validator: idle disk write also measures sustained wr… |
 | `sn56:scoring_commit:2026-12-22T08:32:37Z` | 56 | SCORING_COMMIT | 2026-12-22T14:56:30Z | sn56 commit touches scoring: Release tournament task data once the winner is recorded (#1581) |
@@ -241,6 +210,17 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:scoring_commit:2026-12-28T12:08:23Z` | 116 | SCORING_COMMIT | 2026-12-28T17:04:55Z | sn116 commit touches scoring: Tests: acceptance tests for the three new challenges |
 | `sn120:scoring_commit:2026-12-28T14:04:59Z` | 120 | SCORING_COMMIT | 2026-12-28T17:04:55Z | sn120 commit touches scoring: SN120 sync: exclude withdrawn (quality-rejected) tasks from new round… |
 | `sn129:scoring_commit:2026-12-28T10:34:17Z` | 129 | SCORING_COMMIT | 2026-12-28T17:04:55Z | sn129 commit touches scoring: Score schema extraction with the pinned ExtractBench code |
+| `sn3:scoring_commit:2026-12-28T18:24:39Z` | 3 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn3 commit touches scoring: run-0007: token-level Fisher Gram-matrix joint merge & scoring + Run … |
+| `sn25:release:v2026.12.28-1136907510` | 25 | RELEASE | 2026-12-29T01:03:20Z | sn25 released v2026.12.28-1136907510 |
+| `sn25:scoring_commit:2026-12-28T09:49:44Z` | 25 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn25 commit touches scoring: Merge main: The validator's authentication and proof tests wait for w… |
+| `sn28:release:v0.6.24` | 28 | RELEASE | 2026-12-29T01:03:20Z | sn28 released v0.6.24 |
+| `sn39:scoring_commit:2026-12-28T19:03:18Z` | 39 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn39 commit touches scoring: document the seven-day skill reward |
+| `sn71:scoring_commit:2026-12-28T20:20:24Z` | 71 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn71 commit touches scoring: Explain how Gavin and Pranav verify Arena experiment registration acce |
+| `sn81:scoring_commit:2026-12-28T17:22:08Z` | 81 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn81 commit touches scoring: fix(market): a customer's job needs no room; the base task fills it |
+| `sn116:scoring_commit:2026-12-28T18:49:49Z` | 116 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn116 commit touches scoring: Dashboard: the actuator flow list shows a closed challenge's step onl… |
+| `sn120:scoring_commit:2026-12-28T18:24:04Z` | 120 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn120 commit touches scoring: Live: match the dashboard to the 1/k_t rarity scoring rule |
+| `sn128:scoring_commit:2026-12-28T19:00:25Z` | 128 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn128 commit touches scoring: Merge branch 'main' of https://github.com/byteleapai/byteleap-Miner |
+| `sn132:scoring_commit:2026-12-28T19:52:10Z` | 132 | SCORING_COMMIT | 2026-12-29T01:03:20Z | sn132 commit touches scoring: Bound SSH hardware reports and isolate verification from gateway traff |
 | `sn91:readme_task_diff:c67a385728f55cff` | 91 | README_TASK_DIFF | 2026-12-22T14:56:30Z | sn91 README task/scoring sections changed |
 | `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
 | `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
@@ -259,6 +239,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:readme_task_diff:1de945264990e30f` | 71 | README_TASK_DIFF | 2026-12-28T00:07:04Z | sn71 README task/scoring sections changed |
 | `sn90:readme_task_diff:ab453bc453538ce5` | 90 | README_TASK_DIFF | 2026-12-28T00:07:04Z | sn90 README task/scoring sections changed |
 | `sn116:readme_task_diff:8ce441653689211c` | 116 | README_TASK_DIFF | 2026-12-28T17:04:55Z | sn116 README task/scoring sections changed |
+| `sn37:readme_task_diff:48afae84bdc8c890` | 37 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn37 README task/scoring sections changed |
+| `sn39:readme_task_diff:299758c031f52c4d` | 39 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn39 README task/scoring sections changed |
+| `sn116:readme_task_diff:25e3dbe440495bfe` | 116 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn116 README task/scoring sections changed |
+| `sn128:readme_task_diff:6bcfd7e50caa0494` | 128 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn128 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

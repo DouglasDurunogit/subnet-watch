@@ -1,13 +1,13 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-28T17:04:26Z · block 9822751 · run_status **ok**_
+_snapshot 2026-12-29T01:02:54Z · block 9825143 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
 
 ## The one number
 
-# 52 of 145
+# 53 of 145
 
 subnets are worth looking at: not 100% burned, registration open, and the
 competitive miner out-earns the cheapest machine that meets the requirement.
@@ -17,8 +17,8 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | Total subnets | 145 | everything on chain |
 | Pays miners at all | 116 | `miner_burn` < 0.99 |
 | Ranked | 116 | passed every gate |
-| **Positive margin** | **52** | income beats machine cost |
-| New events this window | 19 | see ALARMS.md |
+| **Positive margin** | **53** | income beats machine cost |
+| New events this window | 15 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -32,9 +32,9 @@ There is very little middle ground, which is why burn is a gate and not a score.
 | 0 (none) | 88 | `████████████████████████████` |
 | 0–0.2 | 5 | `██` |
 | 0.2–0.4 | 5 | `██` |
-| 0.4–0.6 | 5 | `██` |
+| 0.4–0.6 | 6 | `██` |
 | 0.6–0.8 | 7 | `██` |
-| 0.8–0.99 | 6 | `██` |
+| 0.8–0.99 | 5 | `██` |
 | ≥0.99 dead | 29 | `█████████` |
 
 ![burn distribution](charts/burn.svg)
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.6 | 110 | 184 | cpu-small | 8 | 19% |
-| 2 | sn120 Affine | 72.7 | 1,661 | 3,473 | rtx4090* | 5 | 44% |
-| 3 | sn35 TTedu | 71 | 386 | 439 | cpu-small | 9 | 63% |
-| 4 | sn116 Carbon | 69.8 | 690 | 2,415 | rtx4090* | 5 | 37% |
-| 5 | sn67 Harnyx | 69 | 8.79 | 47.92 | cpu-small | 61 | 31% |
-| 6 | sn34 Yugos | 68.8 | 525 | 4,526 | rtx4090* | 3 | 85% |
-| 7 | sn91 cascade | 66.1 | 234 | 448 | rtx4090* | 5 | 40% |
-| 8 | sn137 Prexon AI | 64.1 | 129 | 188 | rtx4090* | 4 | 70% |
-| 9 | sn107 Minos | 62.9 | 84.15 | 7,204 | cpu-small | 20 | 80% |
-| 10 | sn97 Ingot | 61.2 | 53.08 | 1,426 | rtx4090* | 18 | 34% |
-| 11 | sn53 engy | 60 | 1,297 | 2,686 | rtx4090 | 6 | 50% |
-| 12 | sn127 Zils | 59.1 | 27.62 | 96.37 | rtx4090 | 7 | 69% |
-| 13 | sn28 SayGM | 58.3 | 24.55 | 754 | rtx4090* | 140 | 8% |
-| 14 | sn39 Kokoah | 57.1 | 548 | 1,287 | rtx4090* | 9 | 32% |
-| 15 | sn3 Teutonic | 56.4 | 12.00 | 1,802 | rtx4090* | 18 | 44% |
-| 16 | sn2 DaniLabs | 56.2 | 11.06 | 88.03 | rtx4090* | 6 | 81% |
-| 17 | sn141 TensorArx | 54.3 | 5,738 | 8,265 | rtx4090* | 2 | 72% |
-| 18 | sn1 Apex | 54.1 | 223 | 458 | rtx4090* | 4 | 65% |
-| 19 | sn11 TrajectoryRL | 53.6 | 193 | 505 | rtx4090* | 26 | 10% |
-| 20 | sn135 Layer 1 | 53.2 | 3,608 | 3,608 = | rtx4090* | 2 | 76% |
+| 1 | sn42 CADmind | 78.6 | 110 | 185 | cpu-small | 8 | 20% |
+| 2 | sn35 TTedu | 72.6 | 626 | 626 = | cpu-small | 5 | 65% |
+| 3 | sn116 Carbon | 69.8 | 704 | 2,859 | rtx4090* | 6 | 44% |
+| 4 | sn39 Kokoah | 68.9 | 538 | 1,263 | rtx4090* | 9 | 32% |
+| 5 | sn120 Affine | 66.9 | 292 | 1,086 | rtx4090* | 19 | 14% |
+| 6 | sn67 Harnyx | 66.7 | 4.41 | 220 | cpu-small | 60 | 21% |
+| 7 | sn137 Prexon AI | 63.7 | 115 | 168 | rtx4090* | 4 | 70% |
+| 8 | sn107 Minos | 62.8 | 83.05 | 7,111 | cpu-small | 20 | 80% |
+| 9 | sn91 cascade | 62.7 | 83.54 | 481 | rtx4090* | 5 | 40% |
+| 10 | sn97 Ingot | 61.2 | 54.27 | 1,454 | rtx4090* | 18 | 34% |
+| 11 | sn56 Gradients | 60 | 249 | 2,480 | a100-80 | 6 | 34% |
+| 12 | sn53 engy | 59.9 | 1,281 | 2,653 | rtx4090 | 6 | 50% |
+| 13 | sn2 DaniLabs | 59.9 | 35.60 | 74.53 | rtx4090* | 6 | 80% |
+| 14 | sn127 Zils | 59.1 | 27.68 | 96.48 | rtx4090 | 7 | 69% |
+| 15 | sn1 Apex | 56.7 | 483 | 492 | rtx4090* | 4 | 52% |
+| 16 | sn141 TensorArx | 54 | 5,144 | 5,354 | rtx4090* | 2 | 52% |
+| 17 | sn11 TrajectoryRL | 53.6 | 191 | 500 | rtx4090* | 26 | 10% |
+| 18 | sn114 bitts.io | 52.4 | 71.91 | 4,685 | cpu-small | 10 | 54% |
+| 19 | sn102 ConnitoAI | 51.9 | 115 | 115 = | rtx4090* | 7 | 25% |
+| 20 | sn92 REAX | 51.5 | 110 | 728 | rtx4090 | 13 | 60% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,10 +85,10 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 21 |
+| wide (<30%) | 24 |
 | concentrated (30–60%) | 26 |
-| dominated (60–90%) | 26 |
-| captured (>90%) | 37 |
+| dominated (60–90%) | 22 |
+| captured (>90%) | 38 |
 
 ## Hardware evidence quality
 
@@ -97,8 +97,8 @@ margin assumes a default box. Treat those as indicative.
 
 | basis | subnets |
 |---|---:|
-| no evidence | 110 |
-| README keywords (GUESS) | 14 |
+| no evidence | 109 |
+| README keywords (GUESS) | 15 |
 | min_compute.yml (curated) | 13 |
 | code-submission (validator runs it) | 8 |
 
@@ -106,21 +106,21 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
-| 2026-12-28T17:04 | sn21 | SCORING_COMMIT | sn21 commit touches scoring: docs(rewards): the operator-run miners ar |
-| 2026-12-28T17:04 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: The validator's authentication and proof  |
-| 2026-12-28T17:04 | sn42 | SCORING_COMMIT | sn42 commit touches scoring: docs: miner docs and reference prompts fo |
-| 2026-12-28T17:04 | sn51 | RELEASE | sn51 released miner-v1.014 |
-| 2026-12-28T17:04 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-9023 - [P2] Validator: a good node ke |
-| 2026-12-28T17:04 | sn56 | SCORING_COMMIT | sn56 commit touches scoring: Miner docs: current validator hotkey (#15 |
-| 2026-12-28T17:04 | sn67 | SCORING_COMMIT | sn67 commit touches scoring: chore(validator): bump repo-owned validat |
-| 2026-12-28T17:04 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Bind 1252 to its original batch and verif |
-| 2026-12-28T17:04 | sn76 | RELEASE | sn76 released v0.0.9 — Non-fatal verifying progress heartbeats |
-| 2026-12-28T17:04 | sn76 | SCORING_COMMIT | sn76 commit touches scoring: release: v0.0.9 — make renew=False verify |
-| 2026-12-28T17:04 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: fix(market): one engine counts once, what |
-| 2026-12-28T17:04 | sn90 | SCORING_COMMIT | sn90 commit touches scoring: docs: correct the validator, release and  |
-| 2026-12-28T17:04 | sn91 | SCORING_COMMIT | sn91 commit touches scoring: scoring: treat near-zero-target channels  |
-| 2026-12-28T17:04 | sn93 | BURN_DROP | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
-| 2026-12-28T17:04 | sn97 | SCORING_COMMIT | sn97 commit touches scoring: feat(web): a Models page; benchmark score |
+| 2026-12-29T01:03 | sn3 | SCORING_COMMIT | sn3 commit touches scoring: run-0007: token-level Fisher Gram-matrix j |
+| 2026-12-29T01:03 | sn25 | RELEASE | sn25 released v2026.12.28-1136907510 |
+| 2026-12-29T01:03 | sn25 | SCORING_COMMIT | sn25 commit touches scoring: Merge main: The validator's authenticatio |
+| 2026-12-29T01:03 | sn28 | RELEASE | sn28 released v0.6.24 |
+| 2026-12-29T01:03 | sn37 | README_TASK_DIFF | sn37 README task/scoring sections changed |
+| 2026-12-29T01:03 | sn39 | SCORING_COMMIT | sn39 commit touches scoring: document the seven-day skill reward |
+| 2026-12-29T01:03 | sn39 | README_TASK_DIFF | sn39 README task/scoring sections changed |
+| 2026-12-29T01:03 | sn71 | SCORING_COMMIT | sn71 commit touches scoring: Explain how Gavin and Pranav verify Arena |
+| 2026-12-29T01:03 | sn81 | SCORING_COMMIT | sn81 commit touches scoring: fix(market): a customer's job needs no ro |
+| 2026-12-29T01:03 | sn116 | SCORING_COMMIT | sn116 commit touches scoring: Dashboard: the actuator flow list shows  |
+| 2026-12-29T01:03 | sn116 | README_TASK_DIFF | sn116 README task/scoring sections changed |
+| 2026-12-29T01:03 | sn120 | SCORING_COMMIT | sn120 commit touches scoring: Live: match the dashboard to the 1/k_t r |
+| 2026-12-29T01:03 | sn128 | SCORING_COMMIT | sn128 commit touches scoring: Merge branch 'main' of https://github.co |
+| 2026-12-29T01:03 | sn128 | README_TASK_DIFF | sn128 README task/scoring sections changed |
+| 2026-12-29T01:03 | sn132 | SCORING_COMMIT | sn132 commit touches scoring: Bound SSH hardware reports and isolate v |
 
 ---
 

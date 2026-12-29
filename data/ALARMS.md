@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-29T16:41:41Z, block 9829837
+# ALARMS - generated 2026-12-29T22:27:39Z, block 9831567
 
-window: first_seen in [2026-12-29T15:27:13Z, 2026-12-29T16:42:13Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-29T21:13:08Z, 2026-12-29T22:28:08Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,26 +9,29 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.29-1137533580` | 25 | RELEASE | P1 | 2026-12-29T16:42:13Z | sn25 released v2026.12.29-1137533580 |
-| `sn51:release:executor-v1.240` | 51 | RELEASE | P1 | 2026-12-29T16:42:13Z | sn51 released executor-v1.240 |
-| `sn51:scoring_commit:2026-12-29T13:09:12Z` | 51 | SCORING_COMMIT | P1 | 2026-12-29T16:42:13Z | sn51 commit touches scoring: VerifyX: a shorter wait for the speed test (DAH-8879) (#3058) |
-| `sn56:scoring_commit:2026-12-29T09:40:01Z` | 56 | SCORING_COMMIT | P1 | 2026-12-29T16:42:13Z | sn56 commit touches scoring: Roadmap: Affine task IFEval and 15-point prize (#1599) |
-| `sn120:scoring_commit:2026-12-29T16:09:36Z` | 120 | SCORING_COMMIT | P1 | 2026-12-29T16:42:13Z | sn120 commit touches scoring: Fold Live tables and compare settled miner earnings with finalized fe… |
-| `sn116:readme_task_diff:fea9b47e966eaf56` | 116 | README_TASK_DIFF | P2 | 2026-12-29T16:42:13Z | sn116 README task/scoring sections changed |
+| `sn70:burn_drop:0.834` | 70 | BURN_DROP | P0 | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
+| `sn38:scoring_commit:2026-12-29T17:12:34Z` | 38 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn38 commit touches scoring: Run the validator with a certificate the backend pins (#34) |
+| `sn71:scoring_commit:2026-12-29T19:09:18Z` | 71 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event… |
+| `sn120:scoring_commit:2026-12-29T16:54:42Z` | 120 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro… |
+| `sn140:scoring_commit:2026-12-29T21:05:24Z` | 140 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a… |
+| `sn116:readme_task_diff:55e3e70db4776eab` | 116 | README_TASK_DIFF | P2 | 2026-12-29T22:28:08Z | sn116 README task/scoring sections changed |
+| `sn140:readme_task_diff:af592e765a273a6c` | 140 | README_TASK_DIFF | P2 | 2026-12-29T22:28:08Z | sn140 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.29-1137533580`** - sn25 released v2026.12.29-1137533580
-  - published 2026-12-29T14:23:52Z (was v2026.12.28-1136907510)
-- **`sn51:release:executor-v1.240`** - sn51 released executor-v1.240
-  - published 2026-12-29T09:02:29Z (was executor-v1.239)
-- **`sn51:scoring_commit:2026-12-29T13:09:12Z`** - sn51 commit touches scoring: VerifyX: a shorter wait for the speed test (DAH-8879) (#3058)
+- **`sn70:burn_drop:0.834`** - sn70 burn fell 1.000 -> 0.834 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn38:scoring_commit:2026-12-29T17:12:34Z`** - sn38 commit touches scoring: Run the validator with a certificate the backend pins (#34)
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-29T09:40:01Z`** - sn56 commit touches scoring: Roadmap: Affine task IFEval and 15-point prize (#1599)
+- **`sn71:scoring_commit:2026-12-29T19:09:18Z`** - sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-29T16:09:36Z`** - sn120 commit touches scoring: Fold Live tables and compare settled miner earnings with finalized fe…
+- **`sn120:scoring_commit:2026-12-29T16:54:42Z`** - sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:fea9b47e966eaf56`** - sn116 README task/scoring sections changed
+- **`sn140:scoring_commit:2026-12-29T21:05:24Z`** - sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn116:readme_task_diff:55e3e70db4776eab`** - sn116 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn140:readme_task_diff:af592e765a273a6c`** - sn140 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -43,14 +46,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn93:burn_drop:0.020` | 93 | BURN_DROP | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
-| `sn28:release:v0.6.21` | 28 | RELEASE | 2026-12-22T20:49:27Z | sn28 released v0.6.21 |
-| `sn28:scoring_commit:2026-12-22T18:22:01Z` | 28 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn28 commit touches scoring: Render Phala's managed init script into the miner compose (#545) |
-| `sn41:scoring_commit:2026-12-22T17:46:17Z` | 41 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn41 commit touches scoring: Merge pull request #75 from corvxai/market-scoring-v3 |
-| `sn51:release:watchtower-v1.2.6` | 51 | RELEASE | 2026-12-22T20:49:27Z | sn51 released watchtower-v1.2.6 |
-| `sn51:scoring_commit:2026-12-22T16:18:36Z` | 51 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn51 commit touches scoring: DAH-6590 release builds check validator messages against the release … |
-| `sn76:release:External Nitro host kit 0.0.19.4 (b604c8` | 76 | RELEASE | 2026-12-22T20:49:27Z | sn76 released External Nitro host kit 0.0.19.4 (b604c8740b00) |
-| `sn76:scoring_commit:2026-12-22T18:02:07Z` | 76 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn76 commit touches scoring: Add Nitro idle autoscaler.py alongside 0.0.19.4 protected miner manife |
-| `sn137:scoring_commit:2026-12-22T15:34:25Z` | 137 | SCORING_COMMIT | 2026-12-22T20:49:27Z | sn137 commit touches scoring: feat(scoring): score acceptance divided by a step cost table, open th… |
 | `sn34:scoring_commit:2026-12-22T21:25:21Z` | 34 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards |
 | `sn42:release:v0.6.65` | 42 | RELEASE | 2026-12-23T01:17:17Z | sn42 released v0.6.65 |
 | `sn42:scoring_commit:2026-12-23T00:03:48Z` | 42 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo… |
@@ -210,7 +205,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:scoring_commit:2026-12-29T07:06:07Z` | 91 | SCORING_COMMIT | 2026-12-29T08:14:58Z | sn91 commit touches scoring: disguise scoring: pre-enforce fixes (dry-run bugs, target leakage, ow… |
 | `sn120:scoring_commit:2026-12-29T02:07:00Z` | 120 | SCORING_COMMIT | 2026-12-29T08:14:58Z | sn120 commit touches scoring: SN120 sync: pooled z^2 miner weights with rarity-ledger fallback |
 | `sn132:scoring_commit:2026-12-29T05:03:28Z` | 132 | SCORING_COMMIT | 2026-12-29T08:14:58Z | sn132 commit touches scoring: Validate, normalize and moderate bounded free images before verified … |
-| `sn41:readme_task_diff:6cab0f82b58b241b` | 41 | README_TASK_DIFF | 2026-12-22T20:49:27Z | sn41 README task/scoring sections changed |
+| `sn25:release:v2026.12.29-1137533580` | 25 | RELEASE | 2026-12-29T16:42:13Z | sn25 released v2026.12.29-1137533580 |
+| `sn51:release:executor-v1.240` | 51 | RELEASE | 2026-12-29T16:42:13Z | sn51 released executor-v1.240 |
+| `sn51:scoring_commit:2026-12-29T13:09:12Z` | 51 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn51 commit touches scoring: VerifyX: a shorter wait for the speed test (DAH-8879) (#3058) |
+| `sn56:scoring_commit:2026-12-29T09:40:01Z` | 56 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn56 commit touches scoring: Roadmap: Affine task IFEval and 15-point prize (#1599) |
+| `sn120:scoring_commit:2026-12-29T16:09:36Z` | 120 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn120 commit touches scoring: Fold Live tables and compare settled miner earnings with finalized fe… |
 | `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
 | `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
@@ -231,6 +230,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn39:readme_task_diff:299758c031f52c4d` | 39 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn39 README task/scoring sections changed |
 | `sn116:readme_task_diff:25e3dbe440495bfe` | 116 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn116 README task/scoring sections changed |
 | `sn128:readme_task_diff:6bcfd7e50caa0494` | 128 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn128 README task/scoring sections changed |
+| `sn116:readme_task_diff:fea9b47e966eaf56` | 116 | README_TASK_DIFF | 2026-12-29T16:42:13Z | sn116 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

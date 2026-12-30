@@ -1,4 +1,4 @@
-# RANKING - generated 2026-12-30T18:07:22Z, block 9836334
+# RANKING - generated 2026-12-30T23:37:04Z, block 9837982
 
 Weights: income 40 / new-challenge freshness 35 / resource cost 15 / registration 10.
 Incentive structure is weight ZERO by explicit decision - it is reported per subnet
@@ -14,89 +14,89 @@ ceiling ranked winner-take-all subnets above genuinely open ones.
 
 | # | netuid | name | score | conf | net $/day (median) | ceiling $/day | machine | burn | earners | top1% | freshness |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 42 | CADmind | 78.1 | 1.0 | 96.86 | 166 | cpu-small | 0.000 | 8 | 20% | RELEASE 0.0d ago |
-| 2 | 35 | TTedu | 74.0 | 0.85 | 946 | 1,342 | cpu-small | 0.000 | 8 | 31% | SCORING_COMMIT 6.9d ago |
-| 3 | 67 | Harnyx | 70.9 | 1.0 | 14.91 | 167 | cpu-small | 0.000 | 35 | 18% | SCORING_COMMIT 0.3d ago |
-| 4 | 116 | Carbon | 70.0 | 0.85 | 730 | 2,141 | rtx4090 | 0.000 | 6 | 38% | README_TASK_DIFF 0.8d ago |
-| 5 | 39 | Kokoah | 68.0 | 0.85 | 402 | 853 | rtx4090 | 0.000 | 9 | 25% | SCORING_COMMIT 1.7d ago |
-| 6 | 91 | cascade | 65.4 | 0.85 | 190 | 455 | rtx4090 | 0.000 | 5 | 42% | SCORING_COMMIT 0.3d ago |
-| 7 | 56 | Gradients | 64.9 | 0.85 | 1,072 | 2,119 | a100-80 | 0.300 | 5 | 34% | SCORING_COMMIT 0.3d ago |
-| 8 | 120 | Affine | 64.3 | 0.85 | 134 | 2,544 | rtx4090 | 0.000 | 14 | 38% | SCORING_COMMIT 0.8d ago |
-| 9 | 53 | engy | 60.4 | 0.85 | 1,492 | 2,335 | rtx4090 | 0.000 | 6 | 50% | RELEASE 14d ago |
-| 10 | 127 | Zils | 59.4 | 0.85 | 30.88 | 56.95 | rtx4090 | 0.622 | 8 | 62% | RELEASE 5.7d ago |
-| 11 | 2 | DaniLabs | 59.3 | 0.85 | 29.33 | 36.91 | rtx4090 | 0.804 | 7 | 80% | SCORING_COMMIT 5.9d ago |
-| 12 | 3 | Teutonic | 58.2 | 0.85 | 21.35 | 991 | rtx4090 | 0.000 | 16 | 28% | SCORING_COMMIT 1.7d ago |
-| 13 | 1 | Apex | 55.8 | 0.85 | 369 | 406 | rtx4090 | 0.543 | 4 | 54% | RELEASE 19d ago |
-| 14 | 97 | Ingot | 54.7 | 0.85 | 8.18 | 1,265 | rtx4090 | 0.000 | 20 | 34% | SCORING_COMMIT 2.0d ago |
-| 15 | 141 | TensorArx | 53.3 | 0.6 | 3,896 | 5,614 | rtx4090 | 0.000 | 2 | 72% | subnet is 11 days old |
-| 16 | 114 | bitts.io | 52.6 | 1.0 | 75.96 | 4,997 | cpu-small | 0.000 | 10 | 54% | SCORING_COMMIT 43d ago |
-| 17 | 102 | ConnitoAI | 51.9 | 0.85 | 117 | 117 | rtx4090 | 0.250 | 6 | 25% | RELEASE 26d ago |
-| 18 | 107 | Minos | 51.7 | 1.0 | 71.21 | 6,095 | cpu-small | 0.000 | 20 | 80% | MECHANISM_ADDED 31d ago |
-| 19 | 92 | REAX | 51.0 | 0.85 | 93.62 | 93.62 | rtx4090 | 0.903 | 8 | 90% | RELEASE 19d ago |
-| 20 | 108 | ChipForge | 50.5 | 0.85 | 77.11 | 161 | rtx4090 | 0.576 | 4 | 58% | SCORING_COMMIT 13d ago |
-| 21 | 129 | Microtensor | 50.0 | 1.0 | n/a | n/a | cpu-small | 0.000 | 1 | 100% | SCORING_COMMIT 2.0d ago |
-| 22 | 133 | signet | 50.0 | 1.0 | n/a | n/a | cpu-small | 0.000 | 1 | 100% | subnet is 26 days old |
-| 23 | 61 | RedTeam | 49.3 | 0.85 | 1.88 | 56.29 | rtx4090 | 0.000 | 130 | 4% | RELEASE 3.7d ago |
-| 24 | 4 | Targon | 47.9 | 0.6 | 13,450 | 13,450 | rtx4090 | 0.000 | 4 | 67% | RELEASE 25d ago |
-| 25 | 111 | Claims | 45.6 | 0.85 | 17.41 | 81.51 | rtx4090 | 0.891 | 4 | 89% | SCORING_COMMIT 13d ago |
+| 1 | 42 | CADmind | 78.7 | 1.0 | 113 | 181 | cpu-small | 0.000 | 7 | 22% | RELEASE 0.2d ago |
+| 2 | 35 | TTedu | 73.4 | 1.0 | 1,039 | 2,532 | cpu-small | 0.000 | 7 | 33% | SCORING_COMMIT 7d ago |
+| 3 | 53 | engy | 71.5 | 0.85 | 1,162 | 2,500 | rtx4090 | 0.000 | 7 | 41% | SCORING_COMMIT 0.0d ago |
+| 4 | 67 | Harnyx | 71.1 | 1.0 | 15.55 | 189 | cpu-small | 0.000 | 35 | 20% | SCORING_COMMIT 0.5d ago |
+| 5 | 116 | Carbon | 70.0 | 0.85 | 745 | 2,183 | rtx4090 | 0.000 | 6 | 38% | README_TASK_DIFF 1.0d ago |
+| 6 | 120 | Affine | 68.0 | 0.85 | 412 | 1,856 | rtx4090 | 0.001 | 15 | 27% | SCORING_COMMIT 1.0d ago |
+| 7 | 39 | Kokoah | 68.0 | 0.85 | 402 | 854 | rtx4090 | 0.000 | 9 | 25% | SCORING_COMMIT 1.9d ago |
+| 8 | 91 | cascade | 66.8 | 0.85 | 288 | 428 | rtx4090 | 0.025 | 5 | 38% | SCORING_COMMIT 0.5d ago |
+| 9 | 56 | Gradients | 64.9 | 0.85 | 1,098 | 2,169 | a100-80 | 0.300 | 5 | 34% | SCORING_COMMIT 0.5d ago |
+| 10 | 127 | Zils | 60.0 | 0.85 | 37.27 | 67.60 | rtx4090 | 0.672 | 7 | 67% | RELEASE 5.9d ago |
+| 11 | 2 | DaniLabs | 59.4 | 0.85 | 30.44 | 43.05 | rtx4090 | 0.800 | 7 | 80% | SCORING_COMMIT 6.1d ago |
+| 12 | 1 | Apex | 55.6 | 0.85 | 346 | 434 | rtx4090 | 0.556 | 4 | 56% | RELEASE 19d ago |
+| 13 | 5 | Hone | 54.8 | 0.85 | 11.95 | 29.21 | rtx4090 | 0.000 | 245 | 1% | SCORING_COMMIT 0.0d ago |
+| 14 | 97 | Ingot | 54.8 | 0.85 | 8.38 | 1,284 | rtx4090 | 0.000 | 20 | 34% | SCORING_COMMIT 2.3d ago |
+| 15 | 141 | TensorArx | 53.5 | 0.6 | 4,147 | 4,648 | rtx4090 | 0.000 | 2 | 56% | subnet is 11 days old |
+| 16 | 114 | bitts.io | 52.7 | 1.0 | 77.44 | 5,093 | cpu-small | 0.000 | 10 | 54% | SCORING_COMMIT 43d ago |
+| 17 | 107 | Minos | 51.7 | 1.0 | 72.10 | 6,184 | cpu-small | 0.000 | 20 | 80% | MECHANISM_ADDED 31d ago |
+| 18 | 102 | ConnitoAI | 51.4 | 0.85 | 101 | 101 | rtx4090 | 0.250 | 7 | 25% | RELEASE 26d ago |
+| 19 | 92 | REAX | 51.0 | 0.85 | 95.80 | 95.80 | rtx4090 | 0.903 | 8 | 90% | RELEASE 19d ago |
+| 20 | 129 | Microtensor | 50.0 | 1.0 | n/a | n/a | cpu-small | 0.000 | 1 | 100% | SCORING_COMMIT 2.3d ago |
+| 21 | 133 | signet | 50.0 | 1.0 | n/a | n/a | cpu-small | 0.000 | 1 | 100% | subnet is 26 days old |
+| 22 | 61 | RedTeam | 49.3 | 0.85 | 1.76 | 54.56 | rtx4090 | 0.000 | 148 | 4% | RELEASE 3.9d ago |
+| 23 | 4 | Targon | 47.9 | 0.6 | 13,704 | 13,704 | rtx4090 | 0.000 | 4 | 67% | RELEASE 25d ago |
+| 24 | 89 | InfiniteQuant | 46.2 | 0.85 | 0.41 | 6.62 | rtx4090 | 0.000 | 49 | 66% | README_TASK_DIFF 6.1d ago |
+| 25 | 111 | Claims | 45.7 | 0.85 | 18.00 | 83.60 | rtx4090 | 0.891 | 4 | 89% | SCORING_COMMIT 14d ago |
 
 ## BELOW COST (ranked, but the cheapest satisfying machine costs more than the
 competitive miner earns - listed so the information is not destroyed)
 
 | netuid | name | net $/day | machine | competitive $/day |
 |---|---|---|---|---|
-| 81 | Reliquary | -5.30 | rtx4090 | 19.517968852691826 |
-| 25 | UR | -7.44 | rtx4090 | 3.369947984019376 |
-| 30 | Endure Network | -7.51 | rtx4090 | 0.9048466442324063 |
-| 41 | Almanac | -0.62 | cpu-small | 482.7148820006619 |
-| 132 | kitani | -6.40 | a100-80 | 102.40920078925035 |
-| 54 | Yanez | -4.22 | a4000 | 48.37443446061601 |
-| 45 | AlphaRidge.ai | -0.77 | cpu-small | 25.63297007668537 |
-| 51 | lium.io | -30.04 | h200-141 | 1940.8067049740343 |
-| 24 | ms.computer | -4.52 | rtx4090 | 4.493841350106385 |
-| 13 | Data Universe | -5.33 | rtx4090 | 2.944950630529781 |
-| 32 | ItsAI | -5.41 | rtx4090 | 323.8276831289336 |
-| 117 | everyframe.studio | -6.00 | rtx4090 | 33.1511189221589 |
-| 8 | Vanta | -7.57 | rtx4090 | 0.9751366385422914 |
-| 75 | Hippius | -8.11 | rtx4090 | 0.6307789071662016 |
-| 63 | Enigma | -8.17 | rtx4090 | 1453.085891730975 |
-| 125 | Refinery | -5.15 | rtx4090 | 9.510923609413053 |
-| 88 | Investing | -7.12 | rtx4090 | 76.80576111858068 |
-| 18 | Zeus | -7.52 | rtx4090 | 674.0642079672665 |
-| 123 | MANTIS | -7.61 | rtx4090 | 16.374048390895197 |
-| 6 | Numinous | -8.13 | rtx4090 | 41.704071749049845 |
+| 3 | Teutonic | -1.79 | rtx4090 | 1926.1424088340516 |
+| 28 | SayGM | -3.50 | rtx4090 | 1126.7885176453005 |
+| 76 | Ormas | -4.55 | rtx4090 | 106.38425182246165 |
+| 25 | UR | -7.38 | rtx4090 | 3.7156070580273552 |
+| 30 | Endure Network | -7.49 | rtx4090 | 0.9309531723301249 |
+| 81 | Reliquary | -7.71 | rtx4090 | 86.08481590269126 |
+| 6 | Numinous | -8.12 | rtx4090 | 43.18460002368826 |
+| 41 | Almanac | -0.61 | cpu-small | 418.1318769919678 |
+| 54 | Yanez | -4.19 | a4000 | 49.846987838140315 |
+| 45 | AlphaRidge.ai | -0.78 | cpu-small | 30.82963434737929 |
+| 51 | lium.io | -40.79 | h200-141 | 1488.4914166691885 |
+| 117 | everyframe.studio | -2.42 | rtx4090 | 105.18738617634499 |
+| 24 | ms.computer | -3.19 | rtx4090 | 6.972385963195562 |
+| 32 | ItsAI | -5.12 | rtx4090 | 356.4841565543867 |
+| 13 | Data Universe | -5.39 | rtx4090 | 2.9162617562261954 |
+| 8 | Vanta | -7.56 | rtx4090 | 0.991137535761621 |
+| 75 | Hippius | -8.11 | rtx4090 | 7021.961759476793 |
+| 63 | Enigma | -8.17 | rtx4090 | 1483.6454149770182 |
+| 125 | Refinery | -5.15 | rtx4090 | 9.516638863679432 |
+| 88 | Investing | -7.33 | rtx4090 | 79.80727111756855 |
 
 ## GATED (excluded from the ranking)
 
-- **BLOCKED:burn** - 32 subnets: sn10, sn12, sn14, sn15, sn21, sn27, sn37, sn43, sn46, sn47, sn52, sn57, sn62, sn70, sn71, sn72, sn74, sn76, sn78, sn86, sn87, sn90, sn95, sn100, sn115, sn119, sn121, sn124, sn126, sn134, sn136, sn137
+- **BLOCKED:burn** - 32 subnets: sn10, sn12, sn14, sn15, sn21, sn27, sn37, sn43, sn46, sn47, sn52, sn57, sn62, sn70, sn71, sn72, sn74, sn78, sn86, sn87, sn90, sn95, sn100, sn108, sn115, sn119, sn121, sn124, sn126, sn134, sn136, sn137
 - **BLOCKED:closed** - 1 subnets: sn146
 
 ## COMPONENT POINTS (for re-weighting without re-deriving)
 
 | netuid | income_pts | freshness_pts | resource_pts | registration_pts | confidence |
 |---|---|---|---|---|---|
-| 42 | 18.1 | 35.0 | 15.0 | 10.0 | 1.0 |
-| 35 | 27.07 | 35.0 | 15.0 | 9.99 | 0.85 |
-| 67 | 10.93 | 35.0 | 15.0 | 10.0 | 1.0 |
-| 116 | 26.05 | 35.0 | 11.25 | 10.0 | 0.85 |
-| 39 | 23.69 | 35.0 | 11.25 | 10.0 | 0.85 |
-| 91 | 20.75 | 35.0 | 11.25 | 9.97 | 0.85 |
-| 56 | 27.57 | 35.0 | 3.75 | 10.0 | 0.85 |
-| 120 | 19.37 | 35.0 | 11.25 | 9.97 | 0.85 |
-| 53 | 28.87 | 21.0 | 11.25 | 9.99 | 0.85 |
-| 127 | 13.67 | 35.0 | 11.25 | 10.0 | 0.85 |
-| 2 | 13.48 | 35.0 | 11.25 | 10.0 | 0.85 |
-| 3 | 12.27 | 35.0 | 11.25 | 10.0 | 0.85 |
-| 1 | 23.36 | 21.0 | 11.25 | 10.0 | 0.85 |
-| 97 | 8.76 | 35.0 | 11.25 | 9.4 | 0.85 |
-| 141 | 32.66 | 35.0 | 11.25 | 9.99 | 0.6 |
-| 114 | 17.16 | 10.5 | 15.0 | 9.99 | 1.0 |
-| 102 | 18.85 | 21.0 | 11.25 | 10.0 | 0.85 |
-| 107 | 16.9 | 10.5 | 15.0 | 9.29 | 1.0 |
-| 92 | 17.97 | 21.0 | 11.25 | 9.73 | 0.85 |
-| 108 | 17.21 | 21.0 | 11.25 | 9.97 | 0.85 |
+| 42 | 18.7 | 35.0 | 15.0 | 10.0 | 1.0 |
+| 35 | 27.44 | 21.0 | 15.0 | 9.99 | 1.0 |
+| 53 | 27.88 | 35.0 | 11.25 | 9.99 | 0.85 |
+| 67 | 11.09 | 35.0 | 15.0 | 10.0 | 1.0 |
+| 116 | 26.13 | 35.0 | 11.25 | 10.0 | 0.85 |
+| 120 | 23.8 | 35.0 | 11.25 | 9.99 | 0.85 |
+| 39 | 23.7 | 35.0 | 11.25 | 10.0 | 0.85 |
+| 91 | 22.39 | 35.0 | 11.25 | 9.98 | 0.85 |
+| 56 | 27.66 | 35.0 | 3.75 | 10.0 | 0.85 |
+| 127 | 14.4 | 35.0 | 11.25 | 10.0 | 0.85 |
+| 2 | 13.62 | 35.0 | 11.25 | 10.0 | 0.85 |
+| 1 | 23.11 | 21.0 | 11.25 | 10.0 | 0.85 |
+| 5 | 10.12 | 35.0 | 11.25 | 8.09 | 0.85 |
+| 97 | 8.84 | 35.0 | 11.25 | 9.32 | 0.85 |
+| 141 | 32.9 | 35.0 | 11.25 | 9.99 | 0.6 |
+| 114 | 17.23 | 10.5 | 15.0 | 9.99 | 1.0 |
+| 107 | 16.95 | 10.5 | 15.0 | 9.28 | 1.0 |
+| 102 | 18.25 | 21.0 | 11.25 | 10.0 | 0.85 |
+| 92 | 18.06 | 21.0 | 11.25 | 9.73 | 0.85 |
 | 129 | 0.0 | 35.0 | 15.0 | 0.0 | 1.0 |
 | 133 | 0.0 | 35.0 | 15.0 | 0.0 | 1.0 |
-| 61 | 4.18 | 35.0 | 11.25 | 7.58 | 0.85 |
-| 4 | 37.55 | 21.0 | 11.25 | 10.0 | 0.6 |
-| 111 | 11.51 | 21.0 | 11.25 | 9.85 | 0.85 |
+| 61 | 4.02 | 35.0 | 11.25 | 7.76 | 0.85 |
+| 4 | 37.63 | 21.0 | 11.25 | 10.0 | 0.6 |
+| 89 | 1.36 | 35.0 | 11.25 | 6.73 | 0.85 |
+| 111 | 11.63 | 21.0 | 11.25 | 9.86 | 0.85 |

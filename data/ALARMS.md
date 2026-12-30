@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-30T18:07:22Z, block 9836334
+# ALARMS - generated 2026-12-30T23:37:04Z, block 9837982
 
-window: first_seen in [2026-12-30T16:52:53Z, 2026-12-30T18:07:53Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-30T22:22:33Z, 2026-12-30T23:37:33Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,21 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn25:release:v2026.12.30-1138333630` | 25 | RELEASE | P1 | 2026-12-30T18:07:53Z | sn25 released v2026.12.30-1138333630 |
-| `sn42:release:v0.6.70` | 42 | RELEASE | P1 | 2026-12-30T18:07:53Z | sn42 released v0.6.70 |
-| `sn42:scoring_commit:2026-12-30T10:25:58Z` | 42 | SCORING_COMMIT | P1 | 2026-12-30T18:07:53Z | sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe… |
-| `sn51:scoring_commit:2026-12-30T14:41:09Z` | 51 | SCORING_COMMIT | P1 | 2026-12-30T18:07:53Z | sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti… |
+| `sn76:burn_drop:0.655` | 76 | BURN_DROP | P0 | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
+| `sn5:scoring_commit:2026-12-29T02:34:39Z` | 5 | SCORING_COMMIT | P1 | 2026-12-30T23:37:33Z | sn5 commit touches scoring: Do not score a round that no miner passed |
+| `sn53:scoring_commit:2026-12-30T22:04:21Z` | 53 | SCORING_COMMIT | P1 | 2026-12-30T23:37:33Z | sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context |
+| `sn6:readme_task_diff:2eb08d0ddad83c66` | 6 | README_TASK_DIFF | P2 | 2026-12-30T23:37:33Z | sn6 README task/scoring sections changed |
 
 ### detail
 
-- **`sn25:release:v2026.12.30-1138333630`** - sn25 released v2026.12.30-1138333630
-  - published 2026-12-30T12:36:11Z (was v2026.12.29-1137904310)
-- **`sn42:release:v0.6.70`** - sn42 released v0.6.70
-  - published 2026-12-30T11:07:59Z (was v0.6.69)
-- **`sn42:scoring_commit:2026-12-30T10:25:58Z`** - sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe…
+- **`sn76:burn_drop:0.655`** - sn76 burn fell 0.999 -> 0.655 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn5:scoring_commit:2026-12-29T02:34:39Z`** - sn5 commit touches scoring: Do not score a round that no miner passed
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-30T14:41:09Z`** - sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti…
+- **`sn53:scoring_commit:2026-12-30T22:04:21Z`** - sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn6:readme_task_diff:2eb08d0ddad83c66`** - sn6 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -39,13 +39,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:burn_drop:0.834` | 70 | BURN_DROP | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
-| `sn35:scoring_commit:2026-12-23T16:04:43Z` | 35 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn35 commit touches scoring: The dataset keeps the lectures a decision takes out of scoring (no ne… |
-| `sn42:release:v0.6.67` | 42 | RELEASE | 2026-12-23T20:50:34Z | sn42 released v0.6.67 |
-| `sn42:scoring_commit:2026-12-23T18:59:09Z` | 42 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn42 commit touches scoring: release 0.6.67: the validators judge with cadmind-judge/1.3g, which r… |
-| `sn71:scoring_commit:2026-12-23T18:28:21Z` | 71 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn71 commit touches scoring: 1117: Verify four zero-send Sales 1000 Haiku replacements (#2192) |
-| `sn116:scoring_commit:2026-12-23T19:55:51Z` | 116 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn116 commit touches scoring: Dashboard: no equal-share percentages (the feed has no per-challenge … |
-| `sn120:scoring_commit:2026-12-23T17:23:46Z` | 120 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn120 commit touches scoring: Make small miner score differences visible with recent views, symmetr… |
-| `sn135:scoring_commit:2026-12-23T16:26:02Z` | 135 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn135 commit touches scoring: Audit guide, ledger verify script and B300 node guide |
 | `sn30:release:v0.1.5 — Treasury emission routing, prot` | 30 | RELEASE | 2026-12-24T01:23:17Z | sn30 released v0.1.5 — Treasury emission routing, protocol 2046 |
 | `sn30:scoring_commit:2026-11-16T16:19:54Z` | 30 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn30 commit touches scoring: docs(mainnet): stop the old validator with no open vote at a key cuto… |
 | `sn71:scoring_commit:2026-12-23T21:15:57Z` | 71 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn71 commit touches scoring: Merge pull request #2196 from leadpoet/codex/close-after-verified-bill |
@@ -193,7 +186,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn56:scoring_commit:2026-12-30T05:56:42Z` | 56 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594) |
 | `sn67:scoring_commit:2026-12-30T08:43:58Z` | 67 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0 |
 | `sn91:scoring_commit:2026-12-30T08:27:08Z` | 91 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply… |
-| `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
+| `sn25:release:v2026.12.30-1138333630` | 25 | RELEASE | 2026-12-30T18:07:53Z | sn25 released v2026.12.30-1138333630 |
+| `sn42:release:v0.6.70` | 42 | RELEASE | 2026-12-30T18:07:53Z | sn42 released v0.6.70 |
+| `sn42:scoring_commit:2026-12-30T10:25:58Z` | 42 | SCORING_COMMIT | 2026-12-30T18:07:53Z | sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe… |
+| `sn51:scoring_commit:2026-12-30T14:41:09Z` | 51 | SCORING_COMMIT | 2026-12-30T18:07:53Z | sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti… |
 | `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |

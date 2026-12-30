@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-30T10:35:27Z, block 9833943
+# ALARMS - generated 2026-12-30T18:07:22Z, block 9836334
 
-window: first_seen in [2026-12-30T09:20:55Z, 2026-12-30T10:35:55Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-30T16:52:53Z, 2026-12-30T18:07:53Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,27 +9,26 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn51:scoring_commit:2026-12-30T08:11:43Z` | 51 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn51 commit touches scoring: DAH-9019 - [P1] Validator keeps the last good miner pool value across… |
-| `sn56:scoring_commit:2026-12-30T05:56:42Z` | 56 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594) |
-| `sn67:scoring_commit:2026-12-30T08:43:58Z` | 67 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0 |
-| `sn91:scoring_commit:2026-12-30T08:27:08Z` | 91 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply… |
+| `sn25:release:v2026.12.30-1138333630` | 25 | RELEASE | P1 | 2026-12-30T18:07:53Z | sn25 released v2026.12.30-1138333630 |
+| `sn42:release:v0.6.70` | 42 | RELEASE | P1 | 2026-12-30T18:07:53Z | sn42 released v0.6.70 |
+| `sn42:scoring_commit:2026-12-30T10:25:58Z` | 42 | SCORING_COMMIT | P1 | 2026-12-30T18:07:53Z | sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe… |
+| `sn51:scoring_commit:2026-12-30T14:41:09Z` | 51 | SCORING_COMMIT | P1 | 2026-12-30T18:07:53Z | sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti… |
 
 ### detail
 
-- **`sn51:scoring_commit:2026-12-30T08:11:43Z`** - sn51 commit touches scoring: DAH-9019 - [P1] Validator keeps the last good miner pool value across…
+- **`sn25:release:v2026.12.30-1138333630`** - sn25 released v2026.12.30-1138333630
+  - published 2026-12-30T12:36:11Z (was v2026.12.29-1137904310)
+- **`sn42:release:v0.6.70`** - sn42 released v0.6.70
+  - published 2026-12-30T11:07:59Z (was v0.6.69)
+- **`sn42:scoring_commit:2026-12-30T10:25:58Z`** - sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2026-12-30T05:56:42Z`** - sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-30T08:43:58Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-30T08:27:08Z`** - sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply…
+- **`sn51:scoring_commit:2026-12-30T14:41:09Z`** - sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn71:burn_drop:0.880` | 71 | BURN_DROP | 2026-12-23T15:15:11Z | sn71 burn fell 1.000 -> 0.880 - miners can earn again |
 | `sn143:new_subnet:b9791136` | 143 | NEW_SUBNET | 2026-12-24T07:41:51Z | NEW SUBNET sn143 "glagolitic_initial_izhe" first seen |
 | `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
@@ -40,15 +39,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:burn_drop:0.834` | 70 | BURN_DROP | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
-| `sn38:scoring_commit:2026-12-23T08:40:01Z` | 38 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn38 commit touches scoring: Run the validator on a CPU TEE (#33) |
-| `sn42:release:v0.6.66` | 42 | RELEASE | 2026-12-23T15:15:11Z | sn42 released v0.6.66 |
-| `sn42:scoring_commit:2026-12-23T09:10:21Z` | 42 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn42 commit touches scoring: release 0.6.66: the reference miner writes the plan first where Watt … |
-| `sn51:release:miner-v1.013` | 51 | RELEASE | 2026-12-23T15:15:11Z | sn51 released miner-v1.013 |
-| `sn51:scoring_commit:2026-12-23T10:51:30Z` | 51 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn51 commit touches scoring: DAH-6394 - [P4] Validator: one helper-record read per check wave (#224 |
-| `sn71:scoring_commit:2026-12-23T13:33:02Z` | 71 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn71 commit touches scoring: Continue five linked Haiku evaluations only from authenticated parent… |
-| `sn81:scoring_commit:2026-12-23T07:33:41Z` | 81 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn81 commit touches scoring: fix(docker): keep the tasksets' OpenTelemetry out of the service image |
-| `sn120:scoring_commit:2026-12-23T14:24:58Z` | 120 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn120 commit touches scoring: Document current king fetch, signed URL refresh and verified checkpoi… |
-| `sn137:scoring_commit:2026-12-23T12:13:43Z` | 137 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn137 commit touches scoring: fix(evaluation): read a measurement's step cost in a way mypy can chec |
 | `sn35:scoring_commit:2026-12-23T16:04:43Z` | 35 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn35 commit touches scoring: The dataset keeps the lectures a decision takes out of scoring (no ne… |
 | `sn42:release:v0.6.67` | 42 | RELEASE | 2026-12-23T20:50:34Z | sn42 released v0.6.67 |
 | `sn42:scoring_commit:2026-12-23T18:59:09Z` | 42 | SCORING_COMMIT | 2026-12-23T20:50:34Z | sn42 commit touches scoring: release 0.6.67: the validators judge with cadmind-judge/1.3g, which r… |
@@ -199,8 +189,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn51:release:executor-v1.241` | 51 | RELEASE | 2026-12-30T02:57:19Z | sn51 released executor-v1.241 |
 | `sn70:release:validator-v0.17.3` | 70 | RELEASE | 2026-12-30T02:57:19Z | sn70 released validator-v0.17.3 |
 | `sn70:scoring_commit:2026-12-29T23:32:04Z` | 70 | SCORING_COMMIT | 2026-12-30T02:57:19Z | sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0… |
-| `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
-| `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
+| `sn51:scoring_commit:2026-12-30T08:11:43Z` | 51 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn51 commit touches scoring: DAH-9019 - [P1] Validator keeps the last good miner pool value across… |
+| `sn56:scoring_commit:2026-12-30T05:56:42Z` | 56 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594) |
+| `sn67:scoring_commit:2026-12-30T08:43:58Z` | 67 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0 |
+| `sn91:scoring_commit:2026-12-30T08:27:08Z` | 91 | SCORING_COMMIT | 2026-12-30T10:35:55Z | sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply… |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
 | `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-30T02:56:51Z, block 9832913
+# ALARMS - generated 2026-12-30T10:35:27Z, block 9833943
 
-window: first_seen in [2026-12-30T01:42:19Z, 2026-12-30T02:57:19Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-30T09:20:55Z, 2026-12-30T10:35:55Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,30 +9,21 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn76:burn_drop:0.859` | 76 | BURN_DROP | P0 | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
-| `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | P0 | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
-| `sn25:release:v2026.12.29-1137904310` | 25 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn25 released v2026.12.29-1137904310 |
-| `sn51:release:executor-v1.241` | 51 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn51 released executor-v1.241 |
-| `sn70:release:validator-v0.17.3` | 70 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn70 released validator-v0.17.3 |
-| `sn70:scoring_commit:2026-12-29T23:32:04Z` | 70 | SCORING_COMMIT | P1 | 2026-12-30T02:57:19Z | sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0… |
-| `sn91:readme_task_diff:a7a6865121549b6c` | 91 | README_TASK_DIFF | P2 | 2026-12-30T02:57:19Z | sn91 README task/scoring sections changed |
+| `sn51:scoring_commit:2026-12-30T08:11:43Z` | 51 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn51 commit touches scoring: DAH-9019 - [P1] Validator keeps the last good miner pool value across… |
+| `sn56:scoring_commit:2026-12-30T05:56:42Z` | 56 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594) |
+| `sn67:scoring_commit:2026-12-30T08:43:58Z` | 67 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0 |
+| `sn91:scoring_commit:2026-12-30T08:27:08Z` | 91 | SCORING_COMMIT | P1 | 2026-12-30T10:35:55Z | sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply… |
 
 ### detail
 
-- **`sn76:burn_drop:0.859`** - sn76 burn fell 1.000 -> 0.859 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn146:new_subnet:b9832913`** - NEW SUBNET sn146 "glagolitic_kako" first seen
-  - burn=0.0 reg=0.261319708 TAO repo=NONE
-- **`sn25:release:v2026.12.29-1137904310`** - sn25 released v2026.12.29-1137904310
-  - published 2026-12-30T00:40:47Z (was v2026.12.29-1137533580)
-- **`sn51:release:executor-v1.241`** - sn51 released executor-v1.241
-  - published 2026-12-30T02:16:08Z (was executor-v1.240)
-- **`sn70:release:validator-v0.17.3`** - sn70 released validator-v0.17.3
-  - published 2026-12-30T00:48:21Z (was validator-v0.17.2)
-- **`sn70:scoring_commit:2026-12-29T23:32:04Z`** - sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0…
+- **`sn51:scoring_commit:2026-12-30T08:11:43Z`** - sn51 commit touches scoring: DAH-9019 - [P1] Validator keeps the last good miner pool value across…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:readme_task_diff:a7a6865121549b6c`** - sn91 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
+- **`sn56:scoring_commit:2026-12-30T05:56:42Z`** - sn56 commit touches scoring: Log eval progress and running scores for every eval type (#1594)
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn67:scoring_commit:2026-12-30T08:43:58Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261230.post0
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn91:scoring_commit:2026-12-30T08:27:08Z`** - sn91 commit touches scoring: lane B: memory-bounded reply scoring + rescue of a pulled retro reply…
+  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -47,12 +38,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn93:burn_drop:0.020` | 93 | BURN_DROP | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
 | `sn70:burn_drop:0.834` | 70 | BURN_DROP | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
-| `sn25:release:v2026.12.22-1131888770` | 25 | RELEASE | 2026-12-23T07:36:49Z | sn25 released v2026.12.22-1131888770 |
-| `sn25:scoring_commit:2026-12-23T01:12:23Z` | 25 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t |
-| `sn51:release:executor-v1.227` | 51 | RELEASE | 2026-12-23T07:36:49Z | sn51 released executor-v1.227 |
-| `sn51:scoring_commit:2026-12-23T04:11:28Z` | 51 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn51 commit touches scoring: DAH-8729 - [P4] Validator: power limit, dropped SSH session, early we… |
-| `sn67:scoring_commit:2026-12-23T07:08:43Z` | 67 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261223.post1 |
-| `sn71:scoring_commit:2026-12-23T05:31:41Z` | 71 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn71 commit touches scoring: Verify private error receipts and reject ambiguous provider bills at … |
+| `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
+| `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
 | `sn38:scoring_commit:2026-12-23T08:40:01Z` | 38 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn38 commit touches scoring: Run the validator on a CPU TEE (#33) |
 | `sn42:release:v0.6.66` | 42 | RELEASE | 2026-12-23T15:15:11Z | sn42 released v0.6.66 |
 | `sn42:scoring_commit:2026-12-23T09:10:21Z` | 42 | SCORING_COMMIT | 2026-12-23T15:15:11Z | sn42 commit touches scoring: release 0.6.66: the reference miner writes the plan first where Watt … |
@@ -208,6 +195,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:scoring_commit:2026-12-29T19:09:18Z` | 71 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event… |
 | `sn120:scoring_commit:2026-12-29T16:54:42Z` | 120 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro… |
 | `sn140:scoring_commit:2026-12-29T21:05:24Z` | 140 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a… |
+| `sn25:release:v2026.12.29-1137904310` | 25 | RELEASE | 2026-12-30T02:57:19Z | sn25 released v2026.12.29-1137904310 |
+| `sn51:release:executor-v1.241` | 51 | RELEASE | 2026-12-30T02:57:19Z | sn51 released executor-v1.241 |
+| `sn70:release:validator-v0.17.3` | 70 | RELEASE | 2026-12-30T02:57:19Z | sn70 released validator-v0.17.3 |
+| `sn70:scoring_commit:2026-12-29T23:32:04Z` | 70 | SCORING_COMMIT | 2026-12-30T02:57:19Z | sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0… |
 | `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
 | `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
@@ -231,6 +222,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:fea9b47e966eaf56` | 116 | README_TASK_DIFF | 2026-12-29T16:42:13Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:55e3e70db4776eab` | 116 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn116 README task/scoring sections changed |
 | `sn140:readme_task_diff:af592e765a273a6c` | 140 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn140 README task/scoring sections changed |
+| `sn91:readme_task_diff:a7a6865121549b6c` | 91 | README_TASK_DIFF | 2026-12-30T02:57:19Z | sn91 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

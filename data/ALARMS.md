@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-29T22:27:39Z, block 9831567
+# ALARMS - generated 2026-12-30T02:56:51Z, block 9832913
 
-window: first_seen in [2026-12-29T21:13:08Z, 2026-12-29T22:28:08Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-30T01:42:19Z, 2026-12-30T02:57:19Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,29 +9,29 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn70:burn_drop:0.834` | 70 | BURN_DROP | P0 | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
-| `sn38:scoring_commit:2026-12-29T17:12:34Z` | 38 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn38 commit touches scoring: Run the validator with a certificate the backend pins (#34) |
-| `sn71:scoring_commit:2026-12-29T19:09:18Z` | 71 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event… |
-| `sn120:scoring_commit:2026-12-29T16:54:42Z` | 120 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro… |
-| `sn140:scoring_commit:2026-12-29T21:05:24Z` | 140 | SCORING_COMMIT | P1 | 2026-12-29T22:28:08Z | sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a… |
-| `sn116:readme_task_diff:55e3e70db4776eab` | 116 | README_TASK_DIFF | P2 | 2026-12-29T22:28:08Z | sn116 README task/scoring sections changed |
-| `sn140:readme_task_diff:af592e765a273a6c` | 140 | README_TASK_DIFF | P2 | 2026-12-29T22:28:08Z | sn140 README task/scoring sections changed |
+| `sn76:burn_drop:0.859` | 76 | BURN_DROP | P0 | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
+| `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | P0 | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
+| `sn25:release:v2026.12.29-1137904310` | 25 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn25 released v2026.12.29-1137904310 |
+| `sn51:release:executor-v1.241` | 51 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn51 released executor-v1.241 |
+| `sn70:release:validator-v0.17.3` | 70 | RELEASE | P1 | 2026-12-30T02:57:19Z | sn70 released validator-v0.17.3 |
+| `sn70:scoring_commit:2026-12-29T23:32:04Z` | 70 | SCORING_COMMIT | P1 | 2026-12-30T02:57:19Z | sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0… |
+| `sn91:readme_task_diff:a7a6865121549b6c` | 91 | README_TASK_DIFF | P2 | 2026-12-30T02:57:19Z | sn91 README task/scoring sections changed |
 
 ### detail
 
-- **`sn70:burn_drop:0.834`** - sn70 burn fell 1.000 -> 0.834 - miners can earn again
+- **`sn76:burn_drop:0.859`** - sn76 burn fell 1.000 -> 0.859 - miners can earn again
   - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn38:scoring_commit:2026-12-29T17:12:34Z`** - sn38 commit touches scoring: Run the validator with a certificate the backend pins (#34)
+- **`sn146:new_subnet:b9832913`** - NEW SUBNET sn146 "glagolitic_kako" first seen
+  - burn=0.0 reg=0.261319708 TAO repo=NONE
+- **`sn25:release:v2026.12.29-1137904310`** - sn25 released v2026.12.29-1137904310
+  - published 2026-12-30T00:40:47Z (was v2026.12.29-1137533580)
+- **`sn51:release:executor-v1.241`** - sn51 released executor-v1.241
+  - published 2026-12-30T02:16:08Z (was executor-v1.240)
+- **`sn70:release:validator-v0.17.3`** - sn70 released validator-v0.17.3
+  - published 2026-12-30T00:48:21Z (was validator-v0.17.2)
+- **`sn70:scoring_commit:2026-12-29T23:32:04Z`** - sn70 commit touches scoring: 0.17.3: validators approve relay image 4 beside image 3 (validator-v0…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn71:scoring_commit:2026-12-29T19:09:18Z`** - sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn120:scoring_commit:2026-12-29T16:54:42Z`** - sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn140:scoring_commit:2026-12-29T21:05:24Z`** - sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn116:readme_task_diff:55e3e70db4776eab`** - sn116 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
-- **`sn140:readme_task_diff:af592e765a273a6c`** - sn140 README task/scoring sections changed
+- **`sn91:readme_task_diff:a7a6865121549b6c`** - sn91 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -46,13 +46,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn93:burn_drop:0.020` | 93 | BURN_DROP | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
-| `sn34:scoring_commit:2026-12-22T21:25:21Z` | 34 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn34 commit touches scoring: Resolve Sybil Chat and namespaced model IDs in local evaluation cards |
-| `sn42:release:v0.6.65` | 42 | RELEASE | 2026-12-23T01:17:17Z | sn42 released v0.6.65 |
-| `sn42:scoring_commit:2026-12-23T00:03:48Z` | 42 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn42 commit touches scoring: validator: the gate takes a spot check's record, and runs its own spo… |
-| `sn71:scoring_commit:2026-12-22T23:33:47Z` | 71 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn71 commit touches scoring: Merge pull request #2171 from leadpoet/codex/424-scored-22 |
-| `sn120:scoring_commit:2026-12-22T21:22:13Z` | 120 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn120 commit touches scoring: Align miner documentation with continuous SN120 evaluation and epoch … |
-| `sn132:scoring_commit:2026-12-23T00:45:37Z` | 132 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn132 commit touches scoring: Keep sparse-traffic eligibility for one renewal after a verified rese… |
-| `sn142:scoring_commit:2026-12-22T22:36:51Z` | 142 | SCORING_COMMIT | 2026-12-23T01:17:17Z | sn142 commit touches scoring: fix(security): isolate miner venv, harden wheel scan, 2-stage HF pin,… |
+| `sn70:burn_drop:0.834` | 70 | BURN_DROP | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
 | `sn25:release:v2026.12.22-1131888770` | 25 | RELEASE | 2026-12-23T07:36:49Z | sn25 released v2026.12.22-1131888770 |
 | `sn25:scoring_commit:2026-12-23T01:12:23Z` | 25 | SCORING_COMMIT | 2026-12-23T07:36:49Z | sn25 commit touches scoring: miner: the systemd unit test clears the Top 200 auto-signing opt-out t |
 | `sn51:release:executor-v1.227` | 51 | RELEASE | 2026-12-23T07:36:49Z | sn51 released executor-v1.227 |
@@ -210,6 +204,10 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn51:scoring_commit:2026-12-29T13:09:12Z` | 51 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn51 commit touches scoring: VerifyX: a shorter wait for the speed test (DAH-8879) (#3058) |
 | `sn56:scoring_commit:2026-12-29T09:40:01Z` | 56 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn56 commit touches scoring: Roadmap: Affine task IFEval and 15-point prize (#1599) |
 | `sn120:scoring_commit:2026-12-29T16:09:36Z` | 120 | SCORING_COMMIT | 2026-12-29T16:42:13Z | sn120 commit touches scoring: Fold Live tables and compare settled miner earnings with finalized fe… |
+| `sn38:scoring_commit:2026-12-29T17:12:34Z` | 38 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn38 commit touches scoring: Run the validator with a certificate the backend pins (#34) |
+| `sn71:scoring_commit:2026-12-29T19:09:18Z` | 71 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn71 commit touches scoring: Register measured Finney runtime 604 and verify SN71 transition event… |
+| `sn120:scoring_commit:2026-12-29T16:54:42Z` | 120 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn120 commit touches scoring: Simplify the Live miner table header and remove inline timestamps fro… |
+| `sn140:scoring_commit:2026-12-29T21:05:24Z` | 140 | SCORING_COMMIT | 2026-12-29T22:28:08Z | sn140 commit touches scoring: Update miner setup docs and .env.example for full-lane datasets and a… |
 | `sn137:readme_task_diff:3e1cb8d833a83156` | 137 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn137 README task/scoring sections changed |
 | `sn142:readme_task_diff:d91ea4563034e7a9` | 142 | README_TASK_DIFF | 2026-12-23T15:15:11Z | sn142 README task/scoring sections changed |
 | `sn116:readme_task_diff:9886c09d8751901e` | 116 | README_TASK_DIFF | 2026-12-23T20:50:34Z | sn116 README task/scoring sections changed |
@@ -231,6 +229,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:25e3dbe440495bfe` | 116 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn116 README task/scoring sections changed |
 | `sn128:readme_task_diff:6bcfd7e50caa0494` | 128 | README_TASK_DIFF | 2026-12-29T01:03:20Z | sn128 README task/scoring sections changed |
 | `sn116:readme_task_diff:fea9b47e966eaf56` | 116 | README_TASK_DIFF | 2026-12-29T16:42:13Z | sn116 README task/scoring sections changed |
+| `sn116:readme_task_diff:55e3e70db4776eab` | 116 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn116 README task/scoring sections changed |
+| `sn140:readme_task_diff:af592e765a273a6c` | 140 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn140 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

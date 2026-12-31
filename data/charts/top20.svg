@@ -34,83 +34,83 @@
 <text class="ink2 t-lab" x="158" y="88" text-anchor="end">1. sn42 CADmind</text>
 <path class="accent" d="M168.0,74.0 H606.0 a4.0,4.0 0 0 1 4.0,4.0 V90.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
 <text class="ink t-val" x="618.0" y="88">79</text>
-<text class="muted t-tick" x="740" y="88" text-anchor="end">$114/day</text>
-<text class="ink2 t-lab" x="158" y="115" text-anchor="end">2. sn35 TTedu</text>
-<path class="accent" d="M168.0,101.0 H575.7 a4.0,4.0 0 0 1 4.0,4.0 V117.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="587.7" y="115">73</text>
-<text class="muted t-tick" x="740" y="115" text-anchor="end">$1,015/day</text>
+<text class="muted t-tick" x="740" y="88" text-anchor="end">$112/day</text>
+<text class="ink2 t-lab" x="158" y="115" text-anchor="end">2. sn129 Microtensor</text>
+<path class="accent" d="M168.0,101.0 H589.7 a4.0,4.0 0 0 1 4.0,4.0 V117.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="601.7" y="115">76</text>
+<text class="muted t-tick" x="740" y="115" text-anchor="end">$1,610/day</text>
 <text class="ink2 t-lab" x="158" y="142" text-anchor="end">3. sn53 engy</text>
-<path class="accent" d="M168.0,128.0 H565.6 a4.0,4.0 0 0 1 4.0,4.0 V144.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="577.6" y="142">72</text>
-<text class="muted t-tick" x="740" y="142" text-anchor="end">$1,175/day</text>
+<path class="accent" d="M168.0,128.0 H565.0 a4.0,4.0 0 0 1 4.0,4.0 V144.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="577.0" y="142">71</text>
+<text class="muted t-tick" x="740" y="142" text-anchor="end">$1,141/day</text>
 <text class="ink2 t-lab" x="158" y="169" text-anchor="end">4. sn67 Harnyx</text>
-<path class="accent" d="M168.0,155.0 H563.3 a4.0,4.0 0 0 1 4.0,4.0 V171.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="575.3" y="169">71</text>
-<text class="muted t-tick" x="740" y="169" text-anchor="end">$16/day</text>
-<text class="ink2 t-lab" x="158" y="196" text-anchor="end">5. sn116 Carbon</text>
-<path class="accent" d="M168.0,182.0 H556.0 a4.0,4.0 0 0 1 4.0,4.0 V198.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="568.0" y="196">70</text>
-<text class="muted t-tick" x="740" y="196" text-anchor="end">$696/day</text>
-<text class="ink2 t-lab" x="158" y="223" text-anchor="end">6. sn120 Affine</text>
-<path class="accent" d="M168.0,209.0 H542.5 a4.0,4.0 0 0 1 4.0,4.0 V225.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="554.5" y="223">67</text>
-<text class="muted t-tick" x="740" y="223" text-anchor="end">$346/day</text>
+<path class="accent" d="M168.0,155.0 H565.0 a4.0,4.0 0 0 1 4.0,4.0 V171.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="577.0" y="169">71</text>
+<text class="muted t-tick" x="740" y="169" text-anchor="end">$17/day</text>
+<text class="ink2 t-lab" x="158" y="196" text-anchor="end">5. sn120 Affine</text>
+<path class="accent" d="M168.0,182.0 H555.5 a4.0,4.0 0 0 1 4.0,4.0 V198.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="567.5" y="196">70</text>
+<text class="muted t-tick" x="740" y="196" text-anchor="end">$673/day</text>
+<text class="ink2 t-lab" x="158" y="223" text-anchor="end">6. sn116 Carbon</text>
+<path class="accent" d="M168.0,209.0 H551.0 a4.0,4.0 0 0 1 4.0,4.0 V225.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="563.0" y="223">69</text>
+<text class="muted t-tick" x="740" y="223" text-anchor="end">$541/day</text>
 <text class="ink2 t-lab" x="158" y="250" text-anchor="end">7. sn39 Kokoah</text>
-<path class="accent" d="M168.0,236.0 H540.9 a4.0,4.0 0 0 1 4.0,4.0 V252.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="552.9" y="250">67</text>
-<text class="muted t-tick" x="740" y="250" text-anchor="end">$312/day</text>
+<path class="accent" d="M168.0,236.0 H545.3 a4.0,4.0 0 0 1 4.0,4.0 V252.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="557.3" y="250">68</text>
+<text class="muted t-tick" x="740" y="250" text-anchor="end">$393/day</text>
 <text class="ink2 t-lab" x="158" y="277" text-anchor="end">8. sn56 Gradients</text>
 <path class="accent" d="M168.0,263.0 H528.5 a4.0,4.0 0 0 1 4.0,4.0 V279.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
 <text class="ink t-val" x="540.5" y="277">65</text>
-<text class="muted t-tick" x="740" y="277" text-anchor="end">$1,092/day</text>
+<text class="muted t-tick" x="740" y="277" text-anchor="end">$1,097/day</text>
 <text class="ink2 t-lab" x="158" y="304" text-anchor="end">9. sn91 cascade</text>
 <path class="accent" d="M168.0,290.0 H528.5 a4.0,4.0 0 0 1 4.0,4.0 V306.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
 <text class="ink t-val" x="540.5" y="304">65</text>
 <text class="muted t-tick" x="740" y="304" text-anchor="end">$162/day</text>
 <text class="ink2 t-lab" x="158" y="331" text-anchor="end">10. sn3 Teutonic</text>
-<path class="accent" d="M168.0,317.0 H505.5 a4.0,4.0 0 0 1 4.0,4.0 V333.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="517.5" y="331">61</text>
-<text class="muted t-tick" x="740" y="331" text-anchor="end">$46/day</text>
+<path class="accent" d="M168.0,317.0 H512.2 a4.0,4.0 0 0 1 4.0,4.0 V333.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="524.2" y="331">62</text>
+<text class="muted t-tick" x="740" y="331" text-anchor="end">$67/day</text>
 <text class="ink2 t-lab" x="158" y="358" text-anchor="end">11. sn127 Zils</text>
-<path class="accent" d="M168.0,344.0 H501.0 a4.0,4.0 0 0 1 4.0,4.0 V360.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="513.0" y="358">60</text>
-<text class="muted t-tick" x="740" y="358" text-anchor="end">$36/day</text>
-<text class="ink2 t-lab" x="158" y="385" text-anchor="end">12. sn1 Apex</text>
-<path class="accent" d="M168.0,371.0 H475.7 a4.0,4.0 0 0 1 4.0,4.0 V387.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="487.7" y="385">56</text>
-<text class="muted t-tick" x="740" y="385" text-anchor="end">$337/day</text>
-<text class="ink2 t-lab" x="158" y="412" text-anchor="end">13. sn2 DaniLabs</text>
-<path class="accent" d="M168.0,398.0 H472.9 a4.0,4.0 0 0 1 4.0,4.0 V414.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="484.9" y="412">55</text>
-<text class="muted t-tick" x="740" y="412" text-anchor="end">$8/day</text>
-<text class="ink2 t-lab" x="158" y="439" text-anchor="end">14. sn97 Ingot</text>
-<path class="accent" d="M168.0,425.0 H472.3 a4.0,4.0 0 0 1 4.0,4.0 V441.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="484.3" y="439">55</text>
-<text class="muted t-tick" x="740" y="439" text-anchor="end">$8/day</text>
-<text class="ink2 t-lab" x="158" y="466" text-anchor="end">15. sn5 Hone</text>
-<path class="accent" d="M168.0,452.0 H469.0 a4.0,4.0 0 0 1 4.0,4.0 V468.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="481.0" y="466">54</text>
-<text class="muted t-tick" x="740" y="466" text-anchor="end">$12/day</text>
-<text class="ink2 t-lab" x="158" y="493" text-anchor="end">16. sn141 TensorArx</text>
-<path class="accent" d="M168.0,479.0 H463.9 a4.0,4.0 0 0 1 4.0,4.0 V495.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="475.9" y="493">53</text>
-<text class="muted t-tick" x="740" y="493" text-anchor="end">$4,057/day</text>
-<text class="ink2 t-lab" x="158" y="520" text-anchor="end">17. sn114 bitts.io</text>
-<path class="accent" d="M168.0,506.0 H460.0 a4.0,4.0 0 0 1 4.0,4.0 V522.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="472.0" y="520">53</text>
-<text class="muted t-tick" x="740" y="520" text-anchor="end">$77/day</text>
-<text class="ink2 t-lab" x="158" y="547" text-anchor="end">18. sn107 Minos</text>
-<path class="accent" d="M168.0,533.0 H454.4 a4.0,4.0 0 0 1 4.0,4.0 V549.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="466.4" y="547">52</text>
-<text class="muted t-tick" x="740" y="547" text-anchor="end">$72/day</text>
-<text class="ink2 t-lab" x="158" y="574" text-anchor="end">19. sn102 ConnitoAI</text>
-<path class="accent" d="M168.0,560.0 H452.7 a4.0,4.0 0 0 1 4.0,4.0 V576.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="464.7" y="574">51</text>
-<text class="muted t-tick" x="740" y="574" text-anchor="end">$101/day</text>
-<text class="ink2 t-lab" x="158" y="601" text-anchor="end">20. sn92 REAX</text>
-<path class="accent" d="M168.0,587.0 H450.4 a4.0,4.0 0 0 1 4.0,4.0 V603.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
-<text class="ink t-val" x="462.4" y="601">51</text>
-<text class="muted t-tick" x="740" y="601" text-anchor="end">$96/day</text>
+<path class="accent" d="M168.0,344.0 H499.9 a4.0,4.0 0 0 1 4.0,4.0 V360.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="511.9" y="358">60</text>
+<text class="muted t-tick" x="740" y="358" text-anchor="end">$34/day</text>
+<text class="ink2 t-lab" x="158" y="385" text-anchor="end">12. sn2 DaniLabs</text>
+<path class="accent" d="M168.0,371.0 H495.9 a4.0,4.0 0 0 1 4.0,4.0 V387.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="507.9" y="385">59</text>
+<text class="muted t-tick" x="740" y="385" text-anchor="end">$28/day</text>
+<text class="ink2 t-lab" x="158" y="412" text-anchor="end">13. sn35 TTedu</text>
+<path class="accent" d="M168.0,398.0 H478.5 a4.0,4.0 0 0 1 4.0,4.0 V414.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="490.5" y="412">56</text>
+<text class="muted t-tick" x="740" y="412" text-anchor="end">$154/day</text>
+<text class="ink2 t-lab" x="158" y="439" text-anchor="end">14. sn1 Apex</text>
+<path class="accent" d="M168.0,425.0 H474.6 a4.0,4.0 0 0 1 4.0,4.0 V441.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="486.6" y="439">55</text>
+<text class="muted t-tick" x="740" y="439" text-anchor="end">$324/day</text>
+<text class="ink2 t-lab" x="158" y="466" text-anchor="end">15. sn97 Ingot</text>
+<path class="accent" d="M168.0,452.0 H472.3 a4.0,4.0 0 0 1 4.0,4.0 V468.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="484.3" y="466">55</text>
+<text class="muted t-tick" x="740" y="466" text-anchor="end">$8/day</text>
+<text class="ink2 t-lab" x="158" y="493" text-anchor="end">16. sn5 Hone</text>
+<path class="accent" d="M168.0,479.0 H470.1 a4.0,4.0 0 0 1 4.0,4.0 V495.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="482.1" y="493">54</text>
+<text class="muted t-tick" x="740" y="493" text-anchor="end">$12/day</text>
+<text class="ink2 t-lab" x="158" y="520" text-anchor="end">17. sn141 TensorArx</text>
+<path class="accent" d="M168.0,506.0 H463.9 a4.0,4.0 0 0 1 4.0,4.0 V522.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="475.9" y="520">53</text>
+<text class="muted t-tick" x="740" y="520" text-anchor="end">$4,023/day</text>
+<text class="ink2 t-lab" x="158" y="547" text-anchor="end">18. sn114 bitts.io</text>
+<path class="accent" d="M168.0,533.0 H460.5 a4.0,4.0 0 0 1 4.0,4.0 V549.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="472.5" y="547">53</text>
+<text class="muted t-tick" x="740" y="547" text-anchor="end">$79/day</text>
+<text class="ink2 t-lab" x="158" y="574" text-anchor="end">19. sn107 Minos</text>
+<path class="accent" d="M168.0,560.0 H454.4 a4.0,4.0 0 0 1 4.0,4.0 V576.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="466.4" y="574">52</text>
+<text class="muted t-tick" x="740" y="574" text-anchor="end">$71/day</text>
+<text class="ink2 t-lab" x="158" y="601" text-anchor="end">20. sn102 ConnitoAI</text>
+<path class="accent" d="M168.0,587.0 H453.2 a4.0,4.0 0 0 1 4.0,4.0 V603.0 a4.0,4.0 0 0 1 -4.0,4.0 H168.0 Z"/>
+<text class="ink t-val" x="465.2" y="601">52</text>
+<text class="muted t-tick" x="740" y="601" text-anchor="end">$102/day</text>
 <line class="axis" x1="168" y1="68" x2="168" y2="609" stroke-width="1"/>
 <text class="muted t-tick" x="20" y="642">Income is the best NON-owner, NON-validator miner - not the headline top earner.</text>
 </svg>

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-30T23:37:04Z, block 9837982
+# ALARMS - generated 2026-12-31T03:54:56Z, block 9839272
 
-window: first_seen in [2026-12-30T22:22:33Z, 2026-12-30T23:37:33Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-31T02:40:25Z, 2026-12-31T03:55:25Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,20 +9,17 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn76:burn_drop:0.655` | 76 | BURN_DROP | P0 | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
-| `sn5:scoring_commit:2026-12-29T02:34:39Z` | 5 | SCORING_COMMIT | P1 | 2026-12-30T23:37:33Z | sn5 commit touches scoring: Do not score a round that no miner passed |
-| `sn53:scoring_commit:2026-12-30T22:04:21Z` | 53 | SCORING_COMMIT | P1 | 2026-12-30T23:37:33Z | sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context |
-| `sn6:readme_task_diff:2eb08d0ddad83c66` | 6 | README_TASK_DIFF | P2 | 2026-12-30T23:37:33Z | sn6 README task/scoring sections changed |
+| `sn25:scoring_commit:2026-12-31T02:51:49Z` | 25 | SCORING_COMMIT | P1 | 2026-12-31T03:55:25Z | sn25 commit touches scoring: Merge the validator's repair for votes and gaps after a restart |
+| `sn91:scoring_commit:2026-12-31T03:47:09Z` | 91 | SCORING_COMMIT | P1 | 2026-12-31T03:55:25Z | sn91 commit touches scoring: disguise real-data guard: the challenger against itself on real paren… |
+| `sn91:readme_task_diff:b5baee2dec3986c3` | 91 | README_TASK_DIFF | P2 | 2026-12-31T03:55:25Z | sn91 README task/scoring sections changed |
 
 ### detail
 
-- **`sn76:burn_drop:0.655`** - sn76 burn fell 0.999 -> 0.655 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn5:scoring_commit:2026-12-29T02:34:39Z`** - sn5 commit touches scoring: Do not score a round that no miner passed
+- **`sn25:scoring_commit:2026-12-31T02:51:49Z`** - sn25 commit touches scoring: Merge the validator's repair for votes and gaps after a restart
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn53:scoring_commit:2026-12-30T22:04:21Z`** - sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context
+- **`sn91:scoring_commit:2026-12-31T03:47:09Z`** - sn91 commit touches scoring: disguise real-data guard: the challenger against itself on real paren…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn6:readme_task_diff:2eb08d0ddad83c66`** - sn6 README task/scoring sections changed
+- **`sn91:readme_task_diff:b5baee2dec3986c3`** - sn91 README task/scoring sections changed
   - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -39,11 +36,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:burn_drop:0.834` | 70 | BURN_DROP | 2026-12-29T22:28:08Z | sn70 burn fell 1.000 -> 0.834 - miners can earn again |
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
-| `sn30:release:v0.1.5 — Treasury emission routing, prot` | 30 | RELEASE | 2026-12-24T01:23:17Z | sn30 released v0.1.5 — Treasury emission routing, protocol 2046 |
-| `sn30:scoring_commit:2026-11-16T16:19:54Z` | 30 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn30 commit touches scoring: docs(mainnet): stop the old validator with no open vote at a key cuto… |
-| `sn71:scoring_commit:2026-12-23T21:15:57Z` | 71 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn71 commit touches scoring: Merge pull request #2196 from leadpoet/codex/close-after-verified-bill |
-| `sn120:scoring_commit:2026-12-23T22:24:33Z` | 120 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn120 commit touches scoring: Show cumulative miner earnings in TAO and USD using current Affine qu… |
-| `sn132:scoring_commit:2026-12-23T21:49:16Z` | 132 | SCORING_COMMIT | 2026-12-24T01:23:17Z | sn132 commit touches scoring: Let verified operators opt individual hotkeys into Open-only paid ros… |
+| `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
 | `sn51:release:executor-v1.228` | 51 | RELEASE | 2026-12-24T07:41:51Z | sn51 released executor-v1.228 |
 | `sn51:scoring_commit:2026-12-24T07:33:18Z` | 51 | SCORING_COMMIT | 2026-12-24T07:41:51Z | sn51 commit touches scoring: Revert "DAH-8642 - Name a pod the validator holds stopped" (#2882) (#… |
 | `sn70:scoring_commit:2026-12-24T04:15:32Z` | 70 | SCORING_COMMIT | 2026-12-24T07:41:51Z | sn70 commit touches scoring: Merge pull request #273 from fugal-ai/docs/miner-promo-bonus |
@@ -190,7 +183,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn42:release:v0.6.70` | 42 | RELEASE | 2026-12-30T18:07:53Z | sn42 released v0.6.70 |
 | `sn42:scoring_commit:2026-12-30T10:25:58Z` | 42 | SCORING_COMMIT | 2026-12-30T18:07:53Z | sn42 commit touches scoring: validator: chain calls on their own thread -- a halted chain no longe… |
 | `sn51:scoring_commit:2026-12-30T14:41:09Z` | 51 | SCORING_COMMIT | 2026-12-30T18:07:53Z | sn51 commit touches scoring: DAH-9244 - [P2] Validator: command output cannot end the SSH connecti… |
-| `sn120:readme_task_diff:9dadde2ef5dbb209` | 120 | README_TASK_DIFF | 2026-12-24T01:23:17Z | sn120 README task/scoring sections changed |
+| `sn5:scoring_commit:2026-12-29T02:34:39Z` | 5 | SCORING_COMMIT | 2026-12-30T23:37:33Z | sn5 commit touches scoring: Do not score a round that no miner passed |
+| `sn53:scoring_commit:2026-12-30T22:04:21Z` | 53 | SCORING_COMMIT | 2026-12-30T23:37:33Z | sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context |
 | `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 | `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
@@ -211,6 +205,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn116:readme_task_diff:55e3e70db4776eab` | 116 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn116 README task/scoring sections changed |
 | `sn140:readme_task_diff:af592e765a273a6c` | 140 | README_TASK_DIFF | 2026-12-29T22:28:08Z | sn140 README task/scoring sections changed |
 | `sn91:readme_task_diff:a7a6865121549b6c` | 91 | README_TASK_DIFF | 2026-12-30T02:57:19Z | sn91 README task/scoring sections changed |
+| `sn6:readme_task_diff:2eb08d0ddad83c66` | 6 | README_TASK_DIFF | 2026-12-30T23:37:33Z | sn6 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-31T12:10:33Z, block 9841749
+# ALARMS - generated 2026-12-31T20:03:08Z, block 9844112
 
-window: first_seen in [2026-12-31T10:55:54Z, 2026-12-31T12:10:54Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2026-12-31T18:48:33Z, 2026-12-31T20:03:33Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,33 +9,18 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn26:release:Pocket 0.1.2 for macOS` | 26 | RELEASE | P1 | 2026-12-31T12:10:54Z | sn26 released Pocket 0.1.2 for macOS |
-| `sn28:release:v0.6.25-dev` | 28 | RELEASE | P1 | 2026-12-31T12:10:54Z | sn28 released v0.6.25-dev |
-| `sn28:scoring_commit:2026-12-31T11:28:24Z` | 28 | SCORING_COMMIT | P1 | 2026-12-31T12:10:54Z | sn28 commit touches scoring: Verify Chutes sek8s v1.6 workload-bound evidence (#557) |
-| `sn51:release:executor-v1.242` | 51 | RELEASE | P1 | 2026-12-31T12:10:54Z | sn51 released executor-v1.242 |
-| `sn51:scoring_commit:2026-12-31T12:00:23Z` | 51 | SCORING_COMMIT | P1 | 2026-12-31T12:10:54Z | sn51 commit touches scoring: DAH-9293 - Validator: the log of a slow idle job names what its threa… |
-| `sn67:scoring_commit:2026-12-31T04:52:12Z` | 67 | SCORING_COMMIT | P1 | 2026-12-31T12:10:54Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261231.post1 |
-| `sn91:scoring_commit:2026-12-31T07:34:41Z` | 91 | SCORING_COMMIT | P1 | 2026-12-31T12:10:54Z | sn91 commit touches scoring: fix(laneb): harden the judge-pod transport (resumable verified pull, … |
-| `sn132:scoring_commit:2026-12-31T05:00:38Z` | 132 | SCORING_COMMIT | P1 | 2026-12-31T12:10:54Z | sn132 commit touches scoring: Patch gateway, provider, registry and TLS runtimes, verify GPU claims… |
+| `sn32:scoring_commit:2026-12-31T12:07:30Z` | 32 | SCORING_COMMIT | P1 | 2026-12-31T20:03:33Z | sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur… |
+| `sn51:scoring_commit:2026-12-31T12:22:04Z` | 51 | SCORING_COMMIT | P1 | 2026-12-31T20:03:33Z | sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus… |
+| `sn25:readme_task_diff:a739f9cb04fb28b2` | 25 | README_TASK_DIFF | P2 | 2026-12-31T20:03:33Z | sn25 README task/scoring sections changed |
 
 ### detail
 
-- **`sn26:release:Pocket 0.1.2 for macOS`** - sn26 released Pocket 0.1.2 for macOS
-  - published 2026-12-31T10:07:41Z (was Pocket 0.1.1 for macOS)
-- **`sn28:release:v0.6.25-dev`** - sn28 released v0.6.25-dev
-  - published 2026-12-31T12:06:25Z (was v0.6.24)
-- **`sn28:scoring_commit:2026-12-31T11:28:24Z`** - sn28 commit touches scoring: Verify Chutes sek8s v1.6 workload-bound evidence (#557)
+- **`sn32:scoring_commit:2026-12-31T12:07:30Z`** - sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:release:executor-v1.242`** - sn51 released executor-v1.242
-  - published 2026-12-31T10:51:04Z (was executor-v1.241)
-- **`sn51:scoring_commit:2026-12-31T12:00:23Z`** - sn51 commit touches scoring: DAH-9293 - Validator: the log of a slow idle job names what its threa…
+- **`sn51:scoring_commit:2026-12-31T12:22:04Z`** - sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn67:scoring_commit:2026-12-31T04:52:12Z`** - sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261231.post1
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn91:scoring_commit:2026-12-31T07:34:41Z`** - sn91 commit touches scoring: fix(laneb): harden the judge-pod transport (resumable verified pull, …
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn132:scoring_commit:2026-12-31T05:00:38Z`** - sn132 commit touches scoring: Patch gateway, provider, registry and TLS runtimes, verify GPU claims…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn25:readme_task_diff:a739f9cb04fb28b2`** - sn25 README task/scoring sections changed
+  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -51,11 +36,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
-| `sn25:release:v2026.12.24-1133129840` | 25 | RELEASE | 2026-12-24T15:08:53Z | sn25 released v2026.12.24-1133129840 |
-| `sn51:release:executor-v1.229` | 51 | RELEASE | 2026-12-24T15:08:53Z | sn51 released executor-v1.229 |
-| `sn51:scoring_commit:2026-12-24T13:32:22Z` | 51 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn51 commit touches scoring: DAH-8578 - Validator: a hung Docker cannot hold the port check, and G… |
-| `sn120:scoring_commit:2026-12-24T13:04:35Z` | 120 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn120 commit touches scoring: Add official SN120 FLOP checker matching the validator's admission che |
-| `sn142:scoring_commit:2026-12-24T15:00:02Z` | 142 | SCORING_COMMIT | 2026-12-24T15:08:53Z | sn142 commit touches scoring: fix(scoring,datahive): harden anchor pool, auditor eligibility, decay… |
 | `sn2:scoring_commit:2026-12-24T16:20:52Z` | 2 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn2 commit touches scoring: Score verified video at 500 work units per second across models |
 | `sn28:release:v0.6.22-dev` | 28 | RELEASE | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
 | `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
@@ -196,7 +176,14 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn53:scoring_commit:2026-12-30T22:04:21Z` | 53 | SCORING_COMMIT | 2026-12-30T23:37:33Z | sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf/tee-miner-shared-tls-context |
 | `sn25:scoring_commit:2026-12-31T02:51:49Z` | 25 | SCORING_COMMIT | 2026-12-31T03:55:25Z | sn25 commit touches scoring: Merge the validator's repair for votes and gaps after a restart |
 | `sn91:scoring_commit:2026-12-31T03:47:09Z` | 91 | SCORING_COMMIT | 2026-12-31T03:55:25Z | sn91 commit touches scoring: disguise real-data guard: the challenger against itself on real paren… |
-| `sn37:readme_task_diff:25f17938460ebc0a` | 37 | README_TASK_DIFF | 2026-12-24T15:08:53Z | sn37 README task/scoring sections changed |
+| `sn26:release:Pocket 0.1.2 for macOS` | 26 | RELEASE | 2026-12-31T12:10:54Z | sn26 released Pocket 0.1.2 for macOS |
+| `sn28:release:v0.6.25-dev` | 28 | RELEASE | 2026-12-31T12:10:54Z | sn28 released v0.6.25-dev |
+| `sn28:scoring_commit:2026-12-31T11:28:24Z` | 28 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn28 commit touches scoring: Verify Chutes sek8s v1.6 workload-bound evidence (#557) |
+| `sn51:release:executor-v1.242` | 51 | RELEASE | 2026-12-31T12:10:54Z | sn51 released executor-v1.242 |
+| `sn51:scoring_commit:2026-12-31T12:00:23Z` | 51 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn51 commit touches scoring: DAH-9293 - Validator: the log of a slow idle job names what its threa… |
+| `sn67:scoring_commit:2026-12-31T04:52:12Z` | 67 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261231.post1 |
+| `sn91:scoring_commit:2026-12-31T07:34:41Z` | 91 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn91 commit touches scoring: fix(laneb): harden the judge-pod transport (resumable verified pull, … |
+| `sn132:scoring_commit:2026-12-31T05:00:38Z` | 132 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn132 commit touches scoring: Patch gateway, provider, registry and TLS runtimes, verify GPU claims… |
 | `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
 | `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
 | `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |

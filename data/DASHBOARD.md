@@ -1,6 +1,6 @@
 # Subnet watch — dashboard
 
-_snapshot 2026-12-31T12:10:33Z · block 9841749 · run_status **ok**_
+_snapshot 2026-12-31T20:03:08Z · block 9844112 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
@@ -15,10 +15,10 @@ competitive miner out-earns the cheapest machine that meets the requirement.
 | | count | meaning |
 |---|---:|---|
 | Total subnets | 146 | everything on chain |
-| Pays miners at all | 113 | `miner_burn` < 0.99 |
-| Ranked | 112 | passed every gate |
+| Pays miners at all | 112 | `miner_burn` < 0.99 |
+| Ranked | 111 | passed every gate |
 | **Positive margin** | **50** | income beats machine cost |
-| New events this window | 8 | see ALARMS.md |
+| New events this window | 3 | see ALARMS.md |
 
 ![viability funnel](charts/funnel.svg)
 
@@ -29,13 +29,13 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | miner_burn | subnets | |
 |---|---:|---|
-| 0 (none) | 90 | `████████████████████████████` |
+| 0 (none) | 88 | `████████████████████████████` |
 | 0–0.2 | 5 | `██` |
 | 0.2–0.4 | 4 | `█` |
-| 0.4–0.6 | 4 | `█` |
+| 0.4–0.6 | 5 | `██` |
 | 0.6–0.8 | 4 | `█` |
 | 0.8–0.99 | 6 | `██` |
-| ≥0.99 dead | 33 | `██████████` |
+| ≥0.99 dead | 34 | `███████████` |
 
 ![burn distribution](charts/burn.svg)
 
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.7 | 112 | 183 | cpu-small | 7 | 22% |
-| 2 | sn129 Microtensor | 75.8 | 1,610 | 1,610 = | cpu-small | 1 | 100% |
-| 3 | sn53 engy | 71.4 | 1,141 | 2,456 | rtx4090 | 7 | 41% |
-| 4 | sn67 Harnyx | 71.4 | 17.04 | 188 | cpu-small | 35 | 20% |
-| 5 | sn120 Affine | 69.7 | 673 | 2,074 | rtx4090* | 9 | 31% |
-| 6 | sn116 Carbon | 68.9 | 541 | 2,661 | rtx4090* | 7 | 47% |
-| 7 | sn39 Kokoah | 67.9 | 393 | 966 | rtx4090* | 8 | 28% |
-| 8 | sn56 Gradients | 64.9 | 1,097 | 2,167 | a100-80 | 5 | 34% |
-| 9 | sn91 cascade | 64.9 | 162 | 447 | rtx4090* | 5 | 40% |
-| 10 | sn3 Teutonic | 62 | 66.56 | 1,078 | rtx4090* | 11 | 31% |
-| 11 | sn127 Zils | 59.8 | 34.48 | 62.95 | rtx4090 | 8 | 62% |
-| 12 | sn2 DaniLabs | 59.1 | 28.07 | 70.53 | rtx4090* | 6 | 81% |
-| 13 | sn35 TTedu | 56 | 154 | 154 = | cpu-small | 5 | 40% |
-| 14 | sn1 Apex | 55.3 | 324 | 412 | rtx4090* | 4 | 58% |
-| 15 | sn97 Ingot | 54.9 | 8.43 | 1,288 | rtx4090* | 20 | 34% |
-| 16 | sn5 Hone | 54.5 | 12.14 | 29.27 | rtx4090* | 245 | 1% |
-| 17 | sn141 TensorArx | 53.4 | 4,023 | 5,150 | rtx4090* | 2 | 64% |
-| 18 | sn114 bitts.io | 52.8 | 79.44 | 5,182 | cpu-small | 10 | 54% |
-| 19 | sn107 Minos | 51.7 | 71.37 | 6,133 | cpu-small | 20 | 80% |
-| 20 | sn102 ConnitoAI | 51.5 | 102 | 102 = | rtx4090* | 7 | 25% |
+| 1 | sn42 CADmind | 78.6 | 109 | 181 | cpu-small | 7 | 22% |
+| 2 | sn129 Microtensor | 75.7 | 1,555 | 1,555 = | cpu-small | 1 | 100% |
+| 3 | sn53 engy | 71.4 | 1,119 | 2,409 | rtx4090 | 7 | 41% |
+| 4 | sn67 Harnyx | 71 | 15.36 | 97.03 | cpu-small | 36 | 20% |
+| 5 | sn116 Carbon | 69.4 | 619 | 3,478 | rtx4090* | 5 | 59% |
+| 6 | sn120 Affine | 69.1 | 571 | 1,719 | rtx4090* | 9 | 26% |
+| 7 | sn39 Kokoah | 67.8 | 381 | 937 | rtx4090* | 8 | 28% |
+| 8 | sn3 Teutonic | 66.9 | 296 | 1,272 | rtx4090* | 8 | 36% |
+| 9 | sn56 Gradients | 64.9 | 1,086 | 2,146 | a100-80 | 5 | 34% |
+| 10 | sn91 cascade | 64.8 | 158 | 436 | rtx4090* | 5 | 40% |
+| 11 | sn127 Zils | 59.7 | 33.49 | 61.29 | rtx4090 | 8 | 62% |
+| 12 | sn2 DaniLabs | 59.2 | 28.70 | 67.10 | rtx4090* | 6 | 80% |
+| 13 | sn35 TTedu | 56 | 156 | 156 = | cpu-small | 5 | 40% |
+| 14 | sn1 Apex | 55.2 | 309 | 437 | rtx4090* | 4 | 57% |
+| 15 | sn97 Ingot | 54.4 | 6.74 | 1,270 | rtx4090* | 21 | 34% |
+| 16 | sn5 Hone | 54.1 | 11.80 | 29.02 | rtx4090* | 245 | 1% |
+| 17 | sn141 TensorArx | 53.3 | 3,913 | 5,716 | rtx4090* | 2 | 73% |
+| 18 | sn114 bitts.io | 52.7 | 77.47 | 5,065 | cpu-small | 10 | 54% |
+| 19 | sn107 Minos | 51.6 | 69.30 | 5,947 | cpu-small | 20 | 80% |
+| 20 | sn102 ConnitoAI | 51.4 | 99.29 | 99.29 = | rtx4090* | 7 | 25% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,7 +85,7 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 24 |
+| wide (<30%) | 23 |
 | concentrated (30–60%) | 23 |
 | dominated (60–90%) | 22 |
 | captured (>90%) | 37 |
@@ -106,6 +106,9 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2026-12-31T20:03 | sn25 | README_TASK_DIFF | sn25 README task/scoring sections changed |
+| 2026-12-31T20:03 | sn32 | SCORING_COMMIT | sn32 commit touches scoring: validator: pin the detector leaderboard's |
+| 2026-12-31T20:03 | sn51 | SCORING_COMMIT | sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delet |
 | 2026-12-31T12:10 | sn26 | RELEASE | sn26 released Pocket 0.1.2 for macOS |
 | 2026-12-31T12:10 | sn28 | RELEASE | sn28 released v0.6.25-dev |
 | 2026-12-31T12:10 | sn28 | SCORING_COMMIT | sn28 commit touches scoring: Verify Chutes sek8s v1.6 workload-bound e |
@@ -118,9 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2026-12-31T03:55 | sn91 | SCORING_COMMIT | sn91 commit touches scoring: disguise real-data guard: the challenger  |
 | 2026-12-31T03:55 | sn91 | README_TASK_DIFF | sn91 README task/scoring sections changed |
 | 2026-12-30T23:37 | sn5 | SCORING_COMMIT | sn5 commit touches scoring: Do not score a round that no miner passed |
-| 2026-12-30T23:37 | sn6 | README_TASK_DIFF | sn6 README task/scoring sections changed |
-| 2026-12-30T23:37 | sn53 | SCORING_COMMIT | sn53 commit touches scoring: Merge pull request #79 from hanlinai/perf |
-| 2026-12-30T23:37 | sn76 | BURN_DROP | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
 
 ---
 

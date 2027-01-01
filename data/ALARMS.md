@@ -1,6 +1,6 @@
-# ALARMS - generated 2027-01-01T16:56:45Z, block 9850381
+# ALARMS - generated 2027-01-01T22:40:37Z, block 9852100
 
-window: first_seen in [2027-01-01T15:42:13Z, 2027-01-01T16:57:13Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2027-01-01T21:26:01Z, 2027-01-01T22:41:01Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,33 +9,20 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn147:new_subnet:b9850381` | 147 | NEW_SUBNET | P0 | 2027-01-01T16:57:13Z | NEW SUBNET sn147 "glagolitic_ljudije" first seen |
-| `sn11:release:v1.1.0` | 11 | RELEASE | P1 | 2027-01-01T16:57:13Z | sn11 released v1.1.0 |
-| `sn11:scoring_commit:2027-01-01T15:20:58Z` | 11 | SCORING_COMMIT | P1 | 2027-01-01T16:57:13Z | sn11 commit touches scoring: Validator v1.1.0: accepts rails v3 (the miners' pool is 10% of the em… |
-| `sn56:scoring_commit:2027-01-01T08:55:32Z` | 56 | SCORING_COMMIT | P1 | 2027-01-01T16:57:13Z | sn56 commit touches scoring: Roadmap: classification task in text round 3 (#1605) |
-| `sn83:release:v0.0.18` | 83 | RELEASE | P1 | 2027-01-01T16:57:13Z | sn83 released v0.0.18 |
-| `sn142:scoring_commit:2027-01-01T14:33:42Z` | 142 | SCORING_COMMIT | P1 | 2027-01-01T16:57:13Z | sn142 commit touches scoring: feat(sdk): retrain reference miner prototypes on commercial CXR datas… |
+| `sn11:scoring_commit:2027-01-01T15:18:44Z` | 11 | SCORING_COMMIT | P1 | 2027-01-01T22:41:01Z | sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl… |
+| `sn83:release:v0.0.19` | 83 | RELEASE | P1 | 2027-01-01T22:41:01Z | sn83 released v0.0.19 |
 
 ### detail
 
-- **`sn147:new_subnet:b9850381`** - NEW SUBNET sn147 "glagolitic_ljudije" first seen
-  - burn=0.0 reg=0.104305393 TAO repo=NONE
-- **`sn11:release:v1.1.0`** - sn11 released v1.1.0
-  - published 2027-01-01T15:20:58Z (was v1.0.1)
-- **`sn11:scoring_commit:2027-01-01T15:20:58Z`** - sn11 commit touches scoring: Validator v1.1.0: accepts rails v3 (the miners' pool is 10% of the em…
+- **`sn11:scoring_commit:2027-01-01T15:18:44Z`** - sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn56:scoring_commit:2027-01-01T08:55:32Z`** - sn56 commit touches scoring: Roadmap: classification task in text round 3 (#1605)
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn83:release:v0.0.18`** - sn83 released v0.0.18
-  - published 2027-01-01T11:53:14Z (was v0.0.13)
-- **`sn142:scoring_commit:2027-01-01T14:33:42Z`** - sn142 commit touches scoring: feat(sdk): retrain reference miner prototypes on commercial CXR datas…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
+- **`sn83:release:v0.0.19`** - sn83 released v0.0.19
+  - published 2027-01-01T17:38:05Z (was v0.0.18)
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
 | `sn145:new_subnet:b9816471` | 145 | NEW_SUBNET | 2026-12-27T20:08:47Z | NEW SUBNET sn145 "glagolitic_djerv" first seen |
 | `sn93:burn_drop:0.020` | 93 | BURN_DROP | 2026-12-28T17:04:55Z | sn93 burn fell 1.000 -> 0.020 - miners can earn again |
@@ -44,11 +31,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
 | `sn136:burn_drop:0.988` | 136 | BURN_DROP | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
-| `sn51:release:executor-v1.232` | 51 | RELEASE | 2026-12-25T20:45:08Z | sn51 released executor-v1.232 |
-| `sn71:scoring_commit:2026-12-25T16:58:12Z` | 71 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn71 commit touches scoring: Activate vault build 189bade7 and pin its verified boot |
-| `sn81:scoring_commit:2026-12-25T19:42:06Z` | 81 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn81 commit touches scoring: docs(market): complete what the guide says of a miner's delivery recor |
-| `sn132:scoring_commit:2026-12-25T18:56:12Z` | 132 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn132 commit touches scoring: Allow verified recovery after one transient hardware failure and bala… |
-| `sn137:scoring_commit:2026-12-25T16:22:54Z` | 137 | SCORING_COMMIT | 2026-12-25T20:45:08Z | sn137 commit touches scoring: fix(validator): count a head's hour from the pod's first report, not … |
+| `sn147:new_subnet:b9850381` | 147 | NEW_SUBNET | 2027-01-01T16:57:13Z | NEW SUBNET sn147 "glagolitic_ljudije" first seen |
 | `sn25:release:v2026.12.25-1134364690` | 25 | RELEASE | 2026-12-26T00:40:33Z | sn25 released v2026.12.25-1134364690 |
 | `sn51:release:executor-v1.234` | 51 | RELEASE | 2026-12-26T00:40:33Z | sn51 released executor-v1.234 |
 | `sn51:scoring_commit:2026-12-25T23:47:04Z` | 51 | SCORING_COMMIT | 2026-12-26T00:40:33Z | sn51 commit touches scoring: NO-TICKET - [P4] Miner README: update step for your own compose file … |
@@ -178,7 +161,11 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn70:scoring_commit:2027-01-01T00:05:35Z` | 70 | SCORING_COMMIT | 2027-01-01T01:21:34Z | sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed … |
 | `sn70:release:validator-v0.17.4` | 70 | RELEASE | 2027-01-01T08:43:04Z | sn70 released validator-v0.17.4 |
 | `sn91:scoring_commit:2027-01-01T07:47:10Z` | 91 | SCORING_COMMIT | 2027-01-01T08:43:04Z | sn91 commit touches scoring: fix(integrity): signed / miner-visible integrity reasons are typed co… |
-| `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
+| `sn11:release:v1.1.0` | 11 | RELEASE | 2027-01-01T16:57:13Z | sn11 released v1.1.0 |
+| `sn11:scoring_commit:2027-01-01T15:20:58Z` | 11 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn11 commit touches scoring: Validator v1.1.0: accepts rails v3 (the miners' pool is 10% of the em… |
+| `sn56:scoring_commit:2027-01-01T08:55:32Z` | 56 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn56 commit touches scoring: Roadmap: classification task in text round 3 (#1605) |
+| `sn83:release:v0.0.18` | 83 | RELEASE | 2027-01-01T16:57:13Z | sn83 released v0.0.18 |
+| `sn142:scoring_commit:2027-01-01T14:33:42Z` | 142 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn142 commit touches scoring: feat(sdk): retrain reference miner prototypes on commercial CXR datas… |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 | `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |

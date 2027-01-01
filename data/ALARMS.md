@@ -1,6 +1,6 @@
-# ALARMS - generated 2027-01-01T01:21:03Z, block 9845702
+# ALARMS - generated 2027-01-01T08:42:40Z, block 9847910
 
-window: first_seen in [2027-01-01T00:06:34Z, 2027-01-01T01:21:34Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2027-01-01T07:28:04Z, 2027-01-01T08:43:04Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,17 +9,14 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn136:burn_drop:0.988` | 136 | BURN_DROP | P0 | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
-| `sn25:release:v2026.12.31-1139544630` | 25 | RELEASE | P1 | 2027-01-01T01:21:34Z | sn25 released v2026.12.31-1139544630 |
-| `sn70:scoring_commit:2027-01-01T00:05:35Z` | 70 | SCORING_COMMIT | P1 | 2027-01-01T01:21:34Z | sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed … |
+| `sn70:release:validator-v0.17.4` | 70 | RELEASE | P1 | 2027-01-01T08:43:04Z | sn70 released validator-v0.17.4 |
+| `sn91:scoring_commit:2027-01-01T07:47:10Z` | 91 | SCORING_COMMIT | P1 | 2027-01-01T08:43:04Z | sn91 commit touches scoring: fix(integrity): signed / miner-visible integrity reasons are typed co… |
 
 ### detail
 
-- **`sn136:burn_drop:0.988`** - sn136 burn fell 0.992 -> 0.988 - miners can earn again
-  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
-- **`sn25:release:v2026.12.31-1139544630`** - sn25 released v2026.12.31-1139544630
-  - published 2026-12-31T22:15:09Z (was v2026.12.30-1138333630)
-- **`sn70:scoring_commit:2027-01-01T00:05:35Z`** - sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed …
+- **`sn70:release:validator-v0.17.4`** - sn70 released validator-v0.17.4
+  - published 2027-01-01T06:44:19Z (was validator-v0.17.3)
+- **`sn91:scoring_commit:2027-01-01T07:47:10Z`** - sn91 commit touches scoring: fix(integrity): signed / miner-visible integrity reasons are typed co…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -35,12 +32,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
-| `sn28:release:v0.6.23` | 28 | RELEASE | 2026-12-25T07:37:34Z | sn28 released v0.6.23 |
-| `sn51:release:executor-v1.230` | 51 | RELEASE | 2026-12-25T07:37:34Z | sn51 released executor-v1.230 |
-| `sn51:scoring_commit:2026-12-25T06:17:22Z` | 51 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef… |
-| `sn71:scoring_commit:2026-12-25T06:21:43Z` | 71 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn71 commit touches scoring: 756 and 757 | Admit two separately verified windows after the origina… |
-| `sn81:scoring_commit:2026-12-25T01:40:46Z` | 81 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn81 commit touches scoring: Merge pull request #827 from reliquadotai/fix/gpqa-reward |
-| `sn132:scoring_commit:2026-12-25T05:14:51Z` | 132 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn132 commit touches scoring: Rotate verifier owners and audit repeated disagreements with independ… |
+| `sn136:burn_drop:0.988` | 136 | BURN_DROP | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
 | `sn51:release:executor-v1.231` | 51 | RELEASE | 2026-12-25T15:15:16Z | sn51 released executor-v1.231 |
 | `sn51:scoring_commit:2026-12-25T13:24:00Z` | 51 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn51 commit touches scoring: VerifyX: run once per node and cycle (DAH-8878) (#2976) |
 | `sn71:scoring_commit:2026-12-25T14:17:43Z` | 71 | SCORING_COMMIT | 2026-12-25T15:15:16Z | sn71 commit touches scoring: Let the gateway approve evaluation models with no zero-retention prov… |
@@ -176,6 +168,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn132:scoring_commit:2026-12-31T05:00:38Z` | 132 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn132 commit touches scoring: Patch gateway, provider, registry and TLS runtimes, verify GPU claims… |
 | `sn32:scoring_commit:2026-12-31T12:07:30Z` | 32 | SCORING_COMMIT | 2026-12-31T20:03:33Z | sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur… |
 | `sn51:scoring_commit:2026-12-31T12:22:04Z` | 51 | SCORING_COMMIT | 2026-12-31T20:03:33Z | sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus… |
+| `sn25:release:v2026.12.31-1139544630` | 25 | RELEASE | 2027-01-01T01:21:34Z | sn25 released v2026.12.31-1139544630 |
+| `sn70:scoring_commit:2027-01-01T00:05:35Z` | 70 | SCORING_COMMIT | 2027-01-01T01:21:34Z | sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed … |
 | `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
 | `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |

@@ -1,6 +1,6 @@
-# ALARMS - generated 2026-12-31T20:03:08Z, block 9844112
+# ALARMS - generated 2027-01-01T01:21:03Z, block 9845702
 
-window: first_seen in [2026-12-31T18:48:33Z, 2026-12-31T20:03:33Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2027-01-01T00:06:34Z, 2027-01-01T01:21:34Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,24 +9,23 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn32:scoring_commit:2026-12-31T12:07:30Z` | 32 | SCORING_COMMIT | P1 | 2026-12-31T20:03:33Z | sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur… |
-| `sn51:scoring_commit:2026-12-31T12:22:04Z` | 51 | SCORING_COMMIT | P1 | 2026-12-31T20:03:33Z | sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus… |
-| `sn25:readme_task_diff:a739f9cb04fb28b2` | 25 | README_TASK_DIFF | P2 | 2026-12-31T20:03:33Z | sn25 README task/scoring sections changed |
+| `sn136:burn_drop:0.988` | 136 | BURN_DROP | P0 | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
+| `sn25:release:v2026.12.31-1139544630` | 25 | RELEASE | P1 | 2027-01-01T01:21:34Z | sn25 released v2026.12.31-1139544630 |
+| `sn70:scoring_commit:2027-01-01T00:05:35Z` | 70 | SCORING_COMMIT | P1 | 2027-01-01T01:21:34Z | sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed … |
 
 ### detail
 
-- **`sn32:scoring_commit:2026-12-31T12:07:30Z`** - sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur…
+- **`sn136:burn_drop:0.988`** - sn136 burn fell 0.992 -> 0.988 - miners can earn again
+  - This subnet paid miners nothing and now pays. Worth a look before the field fills up.
+- **`sn25:release:v2026.12.31-1139544630`** - sn25 released v2026.12.31-1139544630
+  - published 2026-12-31T22:15:09Z (was v2026.12.30-1138333630)
+- **`sn70:scoring_commit:2027-01-01T00:05:35Z`** - sn70 commit touches scoring: 0.17.3: v6 validators load a polluted backbone cache, retry a failed …
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn51:scoring_commit:2026-12-31T12:22:04Z`** - sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus…
-  - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn25:readme_task_diff:a739f9cb04fb28b2`** - sn25 README task/scoring sections changed
-  - Only the task-describing headings are hashed, so badge and typo edits do not trigger this.
 
 ## STILL OPEN (already reported - do not re-alarm)
 
 | event_id | netuid | class | first_seen_utc | one_line |
 |---|---|---|---|---|
-| `sn76:burn_drop:0.665` | 76 | BURN_DROP | 2026-12-25T00:55:08Z | sn76 burn fell 0.995 -> 0.665 - miners can earn again |
 | `sn71:burn_drop:0.936` | 71 | BURN_DROP | 2026-12-25T15:15:16Z | sn71 burn fell 1.000 -> 0.936 - miners can earn again |
 | `sn144:new_subnet:b9802252` | 144 | NEW_SUBNET | 2026-12-25T20:45:08Z | NEW SUBNET sn144 "glagolitic_i" first seen |
 | `sn71:burn_drop:0.937` | 71 | BURN_DROP | 2026-12-26T13:49:33Z | sn71 burn fell 1.000 -> 0.937 - miners can earn again |
@@ -36,15 +35,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.859` | 76 | BURN_DROP | 2026-12-30T02:57:19Z | sn76 burn fell 1.000 -> 0.859 - miners can earn again |
 | `sn146:new_subnet:b9832913` | 146 | NEW_SUBNET | 2026-12-30T02:57:19Z | NEW SUBNET sn146 "glagolitic_kako" first seen |
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
-| `sn2:scoring_commit:2026-12-24T16:20:52Z` | 2 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn2 commit touches scoring: Score verified video at 500 work units per second across models |
-| `sn28:release:v0.6.22-dev` | 28 | RELEASE | 2026-12-24T20:46:34Z | sn28 released v0.6.22-dev |
-| `sn81:scoring_commit:2026-12-24T16:45:32Z` | 81 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn81 commit touches scoring: Merge pull request #811 from reliquadotai/fix/miner-usd-offer |
-| `sn91:scoring_commit:2026-12-24T18:32:27Z` | 91 | SCORING_COMMIT | 2026-12-24T20:46:34Z | sn91 commit touches scoring: laned: guard-score held candidates on their re-gate (#1115) |
-| `sn28:release:v0.6.23-dev` | 28 | RELEASE | 2026-12-25T00:55:08Z | sn28 released v0.6.23-dev |
-| `sn51:scoring_commit:2026-12-24T23:52:27Z` | 51 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn51 commit touches scoring: DAH-8672 - [P1] The validator deploy waits only for protocol changes … |
-| `sn71:scoring_commit:2026-12-25T00:14:21Z` | 71 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn71 commit touches scoring: 750 | Verify both blind-reviewed controls before releasing their exac… |
-| `sn116:scoring_commit:2026-12-24T22:33:13Z` | 116 | SCORING_COMMIT | 2026-12-25T00:55:08Z | sn116 commit touches scoring: Add the high-speed centrifugal refrigerant impeller challenge (1.0) i… |
-| `sn127:release:Release bae4e3a` | 127 | RELEASE | 2026-12-25T00:55:08Z | sn127 released Release bae4e3a |
 | `sn28:release:v0.6.23` | 28 | RELEASE | 2026-12-25T07:37:34Z | sn28 released v0.6.23 |
 | `sn51:release:executor-v1.230` | 51 | RELEASE | 2026-12-25T07:37:34Z | sn51 released executor-v1.230 |
 | `sn51:scoring_commit:2026-12-25T06:17:22Z` | 51 | SCORING_COMMIT | 2026-12-25T07:37:34Z | sn51 commit touches scoring: DAH-7604 - [P2] Validator: a host-wide OOM stops a storage helper bef… |
@@ -184,8 +174,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn67:scoring_commit:2026-12-31T04:52:12Z` | 67 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn67 commit touches scoring: chore(validator): bump repo-owned validator version to 20261231.post1 |
 | `sn91:scoring_commit:2026-12-31T07:34:41Z` | 91 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn91 commit touches scoring: fix(laneb): harden the judge-pod transport (resumable verified pull, … |
 | `sn132:scoring_commit:2026-12-31T05:00:38Z` | 132 | SCORING_COMMIT | 2026-12-31T12:10:54Z | sn132 commit touches scoring: Patch gateway, provider, registry and TLS runtimes, verify GPU claims… |
-| `sn89:readme_task_diff:3c31d875807418c6` | 89 | README_TASK_DIFF | 2026-12-24T20:46:34Z | sn89 README task/scoring sections changed |
-| `sn116:readme_task_diff:2ebbe39bd1ffb40c` | 116 | README_TASK_DIFF | 2026-12-25T00:55:08Z | sn116 README task/scoring sections changed |
+| `sn32:scoring_commit:2026-12-31T12:07:30Z` | 32 | SCORING_COMMIT | 2026-12-31T20:03:33Z | sn32 commit touches scoring: validator: pin the detector leaderboard's public key (its half is bur… |
+| `sn51:scoring_commit:2026-12-31T12:22:04Z` | 51 | SCORING_COMMIT | 2026-12-31T20:03:33Z | sn51 commit touches scoring: DAH-9270 - [P2] Validator: a failed delete still names Docker's refus… |
 | `sn36:readme_task_diff:e130d6755a3a3a9e` | 36 | README_TASK_DIFF | 2026-12-25T15:15:16Z | sn36 README task/scoring sections changed |
 | `sn76:readme_task_diff:f9f2ed4d4a184b4f` | 76 | README_TASK_DIFF | 2026-12-25T20:45:08Z | sn76 README task/scoring sections changed |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
@@ -205,6 +195,7 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn91:readme_task_diff:a7a6865121549b6c` | 91 | README_TASK_DIFF | 2026-12-30T02:57:19Z | sn91 README task/scoring sections changed |
 | `sn6:readme_task_diff:2eb08d0ddad83c66` | 6 | README_TASK_DIFF | 2026-12-30T23:37:33Z | sn6 README task/scoring sections changed |
 | `sn91:readme_task_diff:b5baee2dec3986c3` | 91 | README_TASK_DIFF | 2026-12-31T03:55:25Z | sn91 README task/scoring sections changed |
+| `sn25:readme_task_diff:a739f9cb04fb28b2` | 25 | README_TASK_DIFF | 2026-12-31T20:03:33Z | sn25 README task/scoring sections changed |
 
 ## RESOLVED IN THIS WINDOW
 

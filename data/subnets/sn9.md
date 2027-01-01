@@ -1,24 +1,24 @@
 # sn9 - iota (ι)
 
-snapshot_utc: 2026-12-31T20:03:08Z  |  block: 9844112  |  row_status: ok
+snapshot_utc: 2027-01-01T01:21:03Z  |  block: 9845702  |  row_status: ok
 
 ## Chain row
 
 - miner_burn: **0.0**
-- registration cost: 0.0005 TAO (0.07775 USD), open=True
+- registration cost: 0.000518619 TAO (0.08019405597 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 14  |  free: 0
-- subnet age: 1160.3 days  |  registered at block 1489797
+- subnet age: 1160.5 days  |  registered at block 1489797
 - weights_version: 4062  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 635.7200006225645** (uid 171) <- the only figure quotable as achievable
-- median_miner_usd_day: 4962.038413625433
-- top_miner_usd_day: 9288.356826628302 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 632.8162535311709** (uid 171) <- the only figure quotable as achievable
+- median_miner_usd_day: 4937.021471299018
+- top_miner_usd_day: 9241.226689066865 (uid 128, owner=False, validator_permitted=True) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 2  |  gini: 0.4359416486098817  |  top1_share: 0.9359416486098818  |  top10_share: 1.0
+- earners: 2  |  gini: 0.43591113010040594  |  top1_share: 0.9359111301004059  |  top10_share: 1.0
 - owner_incentive_share: 0.0 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-31T20:03:08Z  |  block: 9844112  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 627.5008 USD/day  |  payback on registration: 0.0 days
+- net margin: 624.5971 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 40.6 (rank 36), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
-- components: income 25.45 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 40.6 (rank 34), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
+- components: income 25.43 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: RELEASE 21d ago
 
 ## On-chain description

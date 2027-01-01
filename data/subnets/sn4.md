@@ -1,24 +1,24 @@
 # sn4 - Targon (δ)
 
-snapshot_utc: 2026-12-31T20:03:08Z  |  block: 9844112  |  row_status: ok
+snapshot_utc: 2027-01-01T01:21:03Z  |  block: 9845702  |  row_status: ok
 
 ## Chain row
 
-- miner_burn: **3.0862633138895035e-05**
-- registration cost: 0.0005 TAO (0.07775 USD), open=True
+- miner_burn: **3.086240030825138e-05**
+- registration cost: 0.0005 TAO (0.077315 USD), open=True
 - tempo: 360.0  |  max_uids: 256  |  active: 16  |  free: 0
-- subnet age: 1171.2 days  |  registered at block 1411451
+- subnet age: 1171.4 days  |  registered at block 1411451
 - weights_version: 70001  |  mechanisms: 1
 
 ## Income (miner side)
 
-- **competitive_miner_usd_day: 13523.582445530528** (uid 156) <- the only figure quotable as achievable
-- median_miner_usd_day: 3266.8090354729
-- top_miner_usd_day: 13523.582445530528 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
+- **competitive_miner_usd_day: 13439.974788102387** (uid 156) <- the only figure quotable as achievable
+- median_miner_usd_day: 3246.6124454183728
+- top_miner_usd_day: 13439.974788102387 (uid 156, owner=False, validator_permitted=False) <- NOT achievable if owner or permitted
 
 ## Incentive structure (display only - never scored)
 
-- earners: 4  |  gini: 0.5481505783257545  |  top1_share: 0.6742301705984679  |  top10_share: 1.0
+- earners: 4  |  gini: 0.5481505783257545  |  top1_share: 0.674230170598468  |  top10_share: 1.0
 - owner_incentive_share: 3.051850947599719e-05 (independent check on miner_burn; disagreement 0.0)
 
 ## Repository
@@ -36,13 +36,13 @@ snapshot_utc: 2026-12-31T20:03:08Z  |  block: 9844112  |  row_status: ok
 - min_compute.yml present: False  |  unmodified template: False
 - required: unknown (~[UNKNOWN] GB VRAM)  |  basis: **no evidence**
 - cheapest satisfying machine: rtx4090 at 8.2192 USD/day  <- ASSUMED default box; no hardware evidence was found, so the margin below is indicative only
-- net margin: 13515.3633 USD/day  |  payback on registration: 0.0 days
+- net margin: 13431.7556 USD/day  |  payback on registration: 0.0 days
 
 ## Score
 
 - gate: **OK** 
-- score: 47.9 (rank 23), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
-- components: income 37.57 / freshness 21.0 / resource 11.25 / registration 10.0
+- score: 47.9 (rank 21), confidence 0.6 - hardware requirement unknown; income rests on 1 competitive miner (n<=2: not a distribution)
+- components: income 37.55 / freshness 21.0 / resource 11.25 / registration 10.0
 - freshness basis: RELEASE 26d ago
 
 ## On-chain description

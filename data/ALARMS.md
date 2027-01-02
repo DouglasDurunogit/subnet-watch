@@ -1,6 +1,6 @@
-# ALARMS - generated 2027-01-02T02:56:50Z, block 9853381
+# ALARMS - generated 2027-01-02T10:12:18Z, block 9855558
 
-window: first_seen in [2027-01-02T01:42:12Z, 2027-01-02T02:57:12Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2027-01-02T08:57:51Z, 2027-01-02T10:12:51Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,14 +9,11 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn76:release:v0.0.10 — 512 MiB Graded verifier catalo` | 76 | RELEASE | P1 | 2027-01-02T02:57:12Z | sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b4301) |
-| `sn76:scoring_commit:2027-01-01T23:46:33Z` | 76 | SCORING_COMMIT | P1 | 2027-01-02T02:57:12Z | sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded verifier catalog (sha256:4d4b4… |
+| `sn51:scoring_commit:2027-01-02T09:52:45Z` | 51 | SCORING_COMMIT | P1 | 2027-01-02T10:12:51Z | sn51 commit touches scoring: DAH-9336 - [P3] Validator: the rented Sysbox warning names the driver… |
 
 ### detail
 
-- **`sn76:release:v0.0.10 — 512 MiB Graded verifier catalo`** - sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b4301)
-  - published 2027-01-01T23:46:36Z (was v0.0.9 — Non-fatal verifying progress heartbeats)
-- **`sn76:scoring_commit:2027-01-01T23:46:33Z`** - sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded verifier catalog (sha256:4d4b4…
+- **`sn51:scoring_commit:2027-01-02T09:52:45Z`** - sn51 commit touches scoring: DAH-9336 - [P3] Validator: the rented Sysbox warning names the driver…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
 
 ## STILL OPEN (already reported - do not re-alarm)
@@ -32,11 +29,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
 | `sn136:burn_drop:0.988` | 136 | BURN_DROP | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
 | `sn147:new_subnet:b9850381` | 147 | NEW_SUBNET | 2027-01-01T16:57:13Z | NEW SUBNET sn147 "glagolitic_ljudije" first seen |
-| `sn71:scoring_commit:2026-12-26T05:56:30Z` | 71 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn71 commit touches scoring: Verify 120 pilot receipts and bind the first 30 EO main probes |
-| `sn78:scoring_commit:2026-12-26T03:23:30Z` | 78 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn78 commit touches scoring: Validator guide: add the random probe setting for sentinel-chat |
-| `sn81:scoring_commit:2026-12-26T02:39:37Z` | 81 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a… |
-| `sn91:scoring_commit:2026-12-26T04:37:41Z` | 91 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn91 commit touches scoring: feat(lane B): publish crowned lane B kings on Hippius + miner `lane-b… |
-| `sn132:scoring_commit:2026-12-26T01:16:11Z` | 132 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn132 commit touches scoring: Limit incoming seat protection to vested, live miners using only roll… |
 | `sn22:scoring_commit:2026-12-26T13:37:04Z` | 22 | SCORING_COMMIT | 2026-12-26T13:49:33Z | sn22 commit touches scoring: sandbox: pin a vetted S3 image by digest; docs say crawling rewards a… |
 | `sn25:release:v2026.12.25-1134702700` | 25 | RELEASE | 2026-12-26T13:49:33Z | sn25 released v2026.12.25-1134702700 |
 | `sn42:release:v0.6.68` | 42 | RELEASE | 2026-12-26T13:49:33Z | sn42 released v0.6.68 |
@@ -164,6 +156,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn142:scoring_commit:2027-01-01T14:33:42Z` | 142 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn142 commit touches scoring: feat(sdk): retrain reference miner prototypes on commercial CXR datas… |
 | `sn11:scoring_commit:2027-01-01T15:18:44Z` | 11 | SCORING_COMMIT | 2027-01-01T22:41:01Z | sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl… |
 | `sn83:release:v0.0.19` | 83 | RELEASE | 2027-01-01T22:41:01Z | sn83 released v0.0.19 |
+| `sn76:release:v0.0.10 — 512 MiB Graded verifier catalo` | 76 | RELEASE | 2027-01-02T02:57:12Z | sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b4301) |
+| `sn76:scoring_commit:2027-01-01T23:46:33Z` | 76 | SCORING_COMMIT | 2027-01-02T02:57:12Z | sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded verifier catalog (sha256:4d4b4… |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 | `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |

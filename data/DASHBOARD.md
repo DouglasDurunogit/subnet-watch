@@ -1,6 +1,6 @@
 # Subnet watch — dashboard
 
-_snapshot 2027-01-01T22:40:37Z · block 9852100 · run_status **ok**_
+_snapshot 2027-01-02T02:56:50Z · block 9853381 · run_status **ok**_
 
 > Numbers here are quotable. Income is always `competitive_miner_usd_day` —
 > the best miner that is neither the owner nor validator-permitted.
@@ -31,8 +31,8 @@ There is very little middle ground, which is why burn is a gate and not a score.
 |---|---:|---|
 | 0 (none) | 90 | `████████████████████████████` |
 | 0–0.2 | 3 | `█` |
-| 0.2–0.4 | 6 | `██` |
-| 0.4–0.6 | 2 | `█` |
+| 0.2–0.4 | 5 | `██` |
+| 0.4–0.6 | 3 | `█` |
 | 0.6–0.8 | 5 | `██` |
 | 0.8–0.99 | 8 | `██` |
 | ≥0.99 dead | 33 | `██████████` |
@@ -43,26 +43,26 @@ There is very little middle ground, which is why burn is a gate and not a score.
 
 | # | subnet | score | net $/day (median) | ceiling $/day | machine | earners | top-1 share |
 |---:|---|---:|---:|---:|---|---:|---:|
-| 1 | sn42 CADmind | 78.2 | 100 | 171 | cpu-small | 7 | 23% |
-| 2 | sn116 Carbon | 72.4 | 1,508 | 1,796 | rtx4090* | 5 | 34% |
-| 3 | sn53 engy | 72.2 | 1,428 | 2,296 | rtx4090 | 7 | 41% |
-| 4 | sn120 Affine | 69.9 | 716 | 1,299 | rtx4090* | 9 | 22% |
-| 5 | sn3 Teutonic | 67.5 | 349 | 1,150 | rtx4090* | 8 | 35% |
-| 6 | sn39 Kokoah | 67.2 | 320 | 839 | rtx4090* | 7 | 27% |
-| 7 | sn67 Harnyx | 66.4 | 4.03 | 246 | cpu-small | 118 | 29% |
-| 8 | sn56 Gradients | 64.5 | 970 | 1,888 | a100-80 | 5 | 32% |
-| 9 | sn91 cascade | 64.5 | 143 | 394 | rtx4090* | 5 | 40% |
-| 10 | sn35 TTedu | 62.4 | 1,025 | 1,830 | cpu-small | 8 | 26% |
-| 11 | sn81 Reliquary | 60.8 | 46.43 | 60.17 | rtx4090* | 5 | 90% |
-| 12 | sn32 ItsAI | 60.1 | 38.24 | 410 | rtx4090* | 5 | 45% |
-| 13 | sn11 Stator | 57.7 | 18.44 | 52.52 | rtx4090* | 22 | 90% |
-| 14 | sn5 Hone | 53.6 | 10.52 | 26.84 | rtx4090* | 246 | 1% |
-| 15 | sn141 TensorArx | 53.1 | 3,454 | 4,907 | rtx4090* | 2 | 71% |
-| 16 | sn114 bitts.io | 52.5 | 72.99 | 4,767 | cpu-small | 10 | 54% |
-| 17 | sn102 ConnitoAI | 51.8 | 112 | 112 = | rtx4090* | 6 | 25% |
-| 18 | sn107 Minos | 51.3 | 64.47 | 5,539 | cpu-small | 20 | 80% |
-| 19 | sn92 REAX | 50.6 | 85.53 | 88.14 | rtx4090 | 8 | 91% |
-| 20 | sn97 Ingot | 50.6 | 2.17 | 369 | rtx4090* | 21 | 34% |
+| 1 | sn42 CADmind | 78.3 | 103 | 172 | cpu-small | 7 | 22% |
+| 2 | sn116 Carbon | 72.3 | 1,478 | 1,798 | rtx4090* | 5 | 34% |
+| 3 | sn53 engy | 72.2 | 1,441 | 2,317 | rtx4090 | 7 | 41% |
+| 4 | sn39 Kokoah | 67.2 | 322 | 845 | rtx4090* | 7 | 27% |
+| 5 | sn120 Affine | 67 | 301 | 1,552 | rtx4090* | 11 | 26% |
+| 6 | sn67 Harnyx | 66.2 | 3.85 | 263 | cpu-small | 118 | 31% |
+| 7 | sn3 Teutonic | 65.7 | 204 | 965 | rtx4090* | 8 | 29% |
+| 8 | sn56 Gradients | 64.6 | 982 | 1,909 | a100-80 | 5 | 32% |
+| 9 | sn91 cascade | 64.4 | 141 | 389 | rtx4090* | 5 | 40% |
+| 10 | sn35 TTedu | 62.4 | 1,030 | 1,838 | cpu-small | 8 | 26% |
+| 11 | sn81 Reliquary | 57.9 | 19.00 | 26.08 | rtx4090* | 6 | 90% |
+| 12 | sn11 Stator | 57.8 | 18.90 | 53.50 | rtx4090* | 21 | 90% |
+| 13 | sn5 Hone | 53.7 | 10.98 | 27.20 | rtx4090* | 245 | 1% |
+| 14 | sn141 TensorArx | 53 | 3,426 | 3,493 | rtx4090* | 2 | 51% |
+| 15 | sn114 bitts.io | 52.5 | 73.91 | 4,826 | cpu-small | 10 | 54% |
+| 16 | sn102 ConnitoAI | 51.8 | 114 | 114 = | rtx4090* | 6 | 25% |
+| 17 | sn107 Minos | 51.3 | 65.11 | 5,593 | cpu-small | 20 | 80% |
+| 18 | sn97 Ingot | 50.9 | 2.28 | 373 | rtx4090* | 21 | 34% |
+| 19 | sn92 REAX | 50.8 | 89.20 | 89.20 = | rtx4090 | 8 | 90% |
+| 20 | sn129 Microtensor | 50 | n/a | n/a | cpu-small | 1 | 100% |
 
 `=` after the ceiling means it equals the median exactly - either one competitive
 miner exists, or they all earn the same. Both columns use identical precision;
@@ -85,9 +85,9 @@ single UID takes almost everything, so the headline income is not reachable.
 
 | top-1 share | subnets (of those that pay) |
 |---|---:|
-| wide (<30%) | 27 |
-| concentrated (30–60%) | 18 |
-| dominated (60–90%) | 22 |
+| wide (<30%) | 25 |
+| concentrated (30–60%) | 22 |
+| dominated (60–90%) | 20 |
 | captured (>90%) | 39 |
 
 ## Hardware evidence quality
@@ -106,6 +106,8 @@ margin assumes a default box. Treat those as indicative.
 
 | when | subnet | class | what |
 |---|---|---|---|
+| 2027-01-02T02:57 | sn76 | RELEASE | sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b43 |
+| 2027-01-02T02:57 | sn76 | SCORING_COMMIT | sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded ve |
 | 2027-01-01T22:41 | sn11 | SCORING_COMMIT | sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the  |
 | 2027-01-01T22:41 | sn83 | RELEASE | sn83 released v0.0.19 |
 | 2027-01-01T16:57 | sn11 | RELEASE | sn11 released v1.1.0 |
@@ -119,8 +121,6 @@ margin assumes a default box. Treat those as indicative.
 | 2027-01-01T01:21 | sn25 | RELEASE | sn25 released v2026.12.31-1139544630 |
 | 2027-01-01T01:21 | sn70 | SCORING_COMMIT | sn70 commit touches scoring: 0.17.3: v6 validators load a polluted bac |
 | 2027-01-01T01:21 | sn136 | BURN_DROP | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
-| 2026-12-31T20:03 | sn25 | README_TASK_DIFF | sn25 README task/scoring sections changed |
-| 2026-12-31T20:03 | sn32 | SCORING_COMMIT | sn32 commit touches scoring: validator: pin the detector leaderboard's |
 
 ---
 

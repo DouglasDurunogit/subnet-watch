@@ -1,6 +1,6 @@
-# ALARMS - generated 2027-01-01T22:40:37Z, block 9852100
+# ALARMS - generated 2027-01-02T02:56:50Z, block 9853381
 
-window: first_seen in [2027-01-01T21:26:01Z, 2027-01-01T22:41:01Z)  (60 min interval + 15 min overlap)
+window: first_seen in [2027-01-02T01:42:12Z, 2027-01-02T02:57:12Z)  (60 min interval + 15 min overlap)
 
 Report ONLY the rows under NEW SINCE LAST RUN. Rows under STILL OPEN were
 already reported in an earlier window and must not be re-alarmed.
@@ -9,15 +9,15 @@ already reported in an earlier window and must not be re-alarmed.
 
 | event_id | netuid | class | severity | first_seen_utc | one_line |
 |---|---|---|---|---|---|
-| `sn11:scoring_commit:2027-01-01T15:18:44Z` | 11 | SCORING_COMMIT | P1 | 2027-01-01T22:41:01Z | sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl… |
-| `sn83:release:v0.0.19` | 83 | RELEASE | P1 | 2027-01-01T22:41:01Z | sn83 released v0.0.19 |
+| `sn76:release:v0.0.10 — 512 MiB Graded verifier catalo` | 76 | RELEASE | P1 | 2027-01-02T02:57:12Z | sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b4301) |
+| `sn76:scoring_commit:2027-01-01T23:46:33Z` | 76 | SCORING_COMMIT | P1 | 2027-01-02T02:57:12Z | sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded verifier catalog (sha256:4d4b4… |
 
 ### detail
 
-- **`sn11:scoring_commit:2027-01-01T15:18:44Z`** - sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl…
+- **`sn76:release:v0.0.10 — 512 MiB Graded verifier catalo`** - sn76 released v0.0.10 — 512 MiB Graded verifier catalog (sha256:4d4b4301)
+  - published 2027-01-01T23:46:36Z (was v0.0.9 — Non-fatal verifying progress heartbeats)
+- **`sn76:scoring_commit:2027-01-01T23:46:33Z`** - sn76 commit touches scoring: release: v0.0.10 — sync 512 MiB Graded verifier catalog (sha256:4d4b4…
   - Matched on the commit MESSAGE, not a file diff - weaker evidence than a release; confirm before acting.
-- **`sn83:release:v0.0.19`** - sn83 released v0.0.19
-  - published 2027-01-01T17:38:05Z (was v0.0.18)
 
 ## STILL OPEN (already reported - do not re-alarm)
 
@@ -32,10 +32,6 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn76:burn_drop:0.655` | 76 | BURN_DROP | 2026-12-30T23:37:33Z | sn76 burn fell 0.999 -> 0.655 - miners can earn again |
 | `sn136:burn_drop:0.988` | 136 | BURN_DROP | 2027-01-01T01:21:34Z | sn136 burn fell 0.992 -> 0.988 - miners can earn again |
 | `sn147:new_subnet:b9850381` | 147 | NEW_SUBNET | 2027-01-01T16:57:13Z | NEW SUBNET sn147 "glagolitic_ljudije" first seen |
-| `sn25:release:v2026.12.25-1134364690` | 25 | RELEASE | 2026-12-26T00:40:33Z | sn25 released v2026.12.25-1134364690 |
-| `sn51:release:executor-v1.234` | 51 | RELEASE | 2026-12-26T00:40:33Z | sn51 released executor-v1.234 |
-| `sn51:scoring_commit:2026-12-25T23:47:04Z` | 51 | SCORING_COMMIT | 2026-12-26T00:40:33Z | sn51 commit touches scoring: NO-TICKET - [P4] Miner README: update step for your own compose file … |
-| `sn81:scoring_commit:2026-12-25T22:04:42Z` | 81 | SCORING_COMMIT | 2026-12-26T00:40:33Z | sn81 commit touches scoring: Merge pull request #837 from reliquadotai/fix/first-job-for-a-new-mine |
 | `sn71:scoring_commit:2026-12-26T05:56:30Z` | 71 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn71 commit touches scoring: Verify 120 pilot receipts and bind the first 30 EO main probes |
 | `sn78:scoring_commit:2026-12-26T03:23:30Z` | 78 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn78 commit touches scoring: Validator guide: add the random probe setting for sentinel-chat |
 | `sn81:scoring_commit:2026-12-26T02:39:37Z` | 81 | SCORING_COMMIT | 2026-12-26T06:46:10Z | sn81 commit touches scoring: Merge pull request #841 from reliquadotai/fix/wait-for-miners-after-a… |
@@ -166,6 +162,8 @@ already reported in an earlier window and must not be re-alarmed.
 | `sn56:scoring_commit:2027-01-01T08:55:32Z` | 56 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn56 commit touches scoring: Roadmap: classification task in text round 3 (#1605) |
 | `sn83:release:v0.0.18` | 83 | RELEASE | 2027-01-01T16:57:13Z | sn83 released v0.0.18 |
 | `sn142:scoring_commit:2027-01-01T14:33:42Z` | 142 | SCORING_COMMIT | 2027-01-01T16:57:13Z | sn142 commit touches scoring: feat(sdk): retrain reference miner prototypes on commercial CXR datas… |
+| `sn11:scoring_commit:2027-01-01T15:18:44Z` | 11 | SCORING_COMMIT | 2027-01-01T22:41:01Z | sn11 commit touches scoring: Rails v3: the miners' pool is 10% of the emission, the rest is recycl… |
+| `sn83:release:v0.0.19` | 83 | RELEASE | 2027-01-01T22:41:01Z | sn83 released v0.0.19 |
 | `sn116:readme_task_diff:3ad8bf210652e8ad` | 116 | README_TASK_DIFF | 2026-12-26T18:48:03Z | sn116 README task/scoring sections changed |
 | `sn116:readme_task_diff:d137bb0fa6455224` | 116 | README_TASK_DIFF | 2026-12-26T22:45:03Z | sn116 README task/scoring sections changed |
 | `sn71:readme_task_diff:1d3a3d145b81eeb4` | 71 | README_TASK_DIFF | 2026-12-27T08:43:00Z | sn71 README task/scoring sections changed |
